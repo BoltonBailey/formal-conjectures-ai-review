@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma (proved in the file) stating that `guePairKernel u = 1 - Real.sinc (Real.pi * u) ^ 2` is even and takes values in `[0, 1]`. Mathematically accurate and consistent with the definition and docstring."
+    }
+]

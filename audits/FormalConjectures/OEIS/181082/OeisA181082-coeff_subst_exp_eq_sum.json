@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained helper lemma (already proved in the file) stating that for a formal power series L over Q with constantCoeff L = 0, the n-th coefficient of exp(L) = subst L (exp Q) equals the finite sum over d in range (n + 1) of (1 / d!) * coeff n (L ^ d). Mathematically accurate and consistent with the definitions in the file."
+    }
+]

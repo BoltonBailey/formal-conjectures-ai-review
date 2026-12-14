@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Colton's (1999) Conjecture 2 that infinitely many positive integers `n` have both `n` and `n + 1` refactorable. `Nat.IsRefactorable` enforces `1 ≤ n`, and `@[category research solved]` matches the cited machine-checked Lean 4 proof registered at PALOMAR-2026-12-05-000017 (December 2026)."
+    }
+]

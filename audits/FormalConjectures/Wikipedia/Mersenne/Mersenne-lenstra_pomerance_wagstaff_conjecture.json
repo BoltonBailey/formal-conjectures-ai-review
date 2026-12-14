@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Lenstra–Pomerance–Wagstaff conjecture as stated on Wikipedia (Mersenne conjectures) and in Wagstaff (1983): `mersenneExponentCount y` counts exponents `p < y` with `2^p - 1` prime, and `~[atTop]` expresses its asymptotic equivalence to `e^γ * log₂ y` as `y → ∞` (which is equivalent to `(e^γ / ln 2) * ln(ln x)` for `M_p < x`). Category `@[category research open]` is accurate."
+    }
+]

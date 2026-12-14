@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma with a complete proof in `MonochromaticQuantumGraph.lean`. Correctly states that pulling back weights along a colour map `g : Fin D → Fin D'` and pushing forward along a semiring homomorphism `f : α →+* β` commutes with `pmSumListAux`. Consistent with the definitions of `WeightsN`, `mkEdge`, and `pmSumListAux` and accurately documented."
+    }
+]

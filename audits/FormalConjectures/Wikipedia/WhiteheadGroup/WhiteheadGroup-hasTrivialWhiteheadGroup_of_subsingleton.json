@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated textbook result (Milnor [Mi66], Cohen [Co73], Wikipedia: Whitehead torsion): a subsingleton group G is the trivial group, and `HasTrivialWhiteheadGroup G` accurately formalizes Wh(G) = GL(Z[G]) / <E(Z[G]), {±g : g ∈ G}> = 0 (including the trivial n = 0 case). Category `@[category textbook]` is appropriate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Dean's conjecture for tournaments (proved by Fisher 1996 and Havet–Thomassé 2000, cited on Wikipedia): using Digraph.IsTournament (irreflexive and complete asymmetric on distinct vertices), every finite nonempty tournament has a vertex v with |N⁺(v)| ≤ |N⁺⁺(v)|. Category @[category research solved] is accurate."
+    }
+]

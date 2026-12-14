@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated corollary of Gaschütz (1966): every finite p-group of cardinality `|G| > p` admits a non-inner automorphism (combining Gaschütz's theorem for non-abelian p-groups with the existence of nontrivial automorphisms for abelian p-groups of order at least `p^2`). Status `@[category research solved]` is accurate."
+    }
+]

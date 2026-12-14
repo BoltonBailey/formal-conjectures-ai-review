@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Niemenmaa's conjecture as stated on Wikipedia's \"List of problems in loop theory and quasigroup theory\": whether every (possibly infinite) loop with a nilpotent inner mapping group is centrally nilpotent. The definitions faithfully formalize all notions and the open research status is accurate."
+    }
+]

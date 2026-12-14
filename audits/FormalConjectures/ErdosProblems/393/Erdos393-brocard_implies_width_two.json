@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma, proved without `sorry`. Correctly states that any Brocard–Ramanujan solution `n! + 1 = b^2` (where `b ≥ 2` holds automatically since `n! + 1 ≥ 2`) yields `HasWidth n 2` via `n! = (b - 1)(b + 1)`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the theorem of Kaneko and Locke (2001) (\"The minimum degree approach for Paul Seymour's distance 2 conjecture\", Congr. Numer. 148, pp. 201–206, also noted on Wikipedia): every finite nonempty oriented graph with minimum out-degree at most 6 (equivalently ∃ v, |N⁺(v)| ≤ 6) contains a vertex with |N⁺(v)| ≤ |N⁺⁺(v)|. Category @[category research solved] is accurate."
+    }
+]

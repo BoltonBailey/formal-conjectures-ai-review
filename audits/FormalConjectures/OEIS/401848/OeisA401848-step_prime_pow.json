@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Mathematically correct and proved API lemma matching the definition of `step` and the cited OEIS A401848 description: for any prime `p` and `r > 0`, `p ^ r` has unique prime factor `p`, so `(p ^ r).primeFactors.card = 1` and `step (p ^ r) = (p ^ r) ^ 0 + 1 = 2`."
+    }
+]

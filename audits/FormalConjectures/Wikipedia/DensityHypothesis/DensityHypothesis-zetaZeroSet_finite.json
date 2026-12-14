@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Proved API lemma correctly showing finiteness of the set of zeros of `riemannZeta` in the counted rectangle via compactness, which ensures `Complex.zeroCountOn` (defined with `∑ᶠ`) has finite support."
+    }
+]

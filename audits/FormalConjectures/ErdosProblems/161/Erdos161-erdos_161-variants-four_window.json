@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the quantitative single-jump window for t = 4 on (343/838, 1/2) from [Ren26] (PALOMAR-2026-12-08-000005): for α, β ∈ (343/838, 1/2), F^{(4)}(n, α) = Θ(F^{(4)}(n, β)) as n → ∞. Real division 343/838 ≈ 0.4093 lies in (0, 1/2), and `@[category research solved]` is accurate."
+    }
+]

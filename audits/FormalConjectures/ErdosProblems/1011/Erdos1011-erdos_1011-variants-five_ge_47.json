@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the theorem registered at Palomar Registry entry `PALOMAR-2026-11-28-000008` (\"The five-colour triangle-forcing threshold from 47 vertices\"), which extends K. Kitamura's `r = 5` threshold from order 80 down to order 47: for every `n ≥ 47`, `IsLeast (thresholds 5 n) ((n - 6) ^ 2 / 4 + 6)` (with no natural-number subtraction underflow since `47 ≤ n`). The `@[category research solved]` tag and `formal_proof` attribute accurately match the verified source."
+    }
+]

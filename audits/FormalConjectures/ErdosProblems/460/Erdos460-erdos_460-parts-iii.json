@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the complementary subsum question of Erdős Problem #460 (erdosproblems.com/460; [Er77c] p. 64): whether the reciprocal subsum over those a_i ∈ selected true n where n - a_i has no prime divisor ≤ a_i (defined as Rough n := ¬ Proper n, cleanly handling n - a_i = 1 and partitioning selected true n with Proper n) tends to ∞ as n → ∞. Open status and @[question] convention match the source."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős [Er76e, Theorem 2]: for every `α > 1`, there exists `ε > 0` such that for all sufficiently large `k` and all `n > k^α - k`, `f(n, k) > k (1 - 1/α + ε)`. The quantifier order, filter `∀ᶠ k in atTop`, and `@[category research solved]` status match the cited theorem."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open question (erdosproblems.com/472; Erdős–Graham 1980, p. 94; OEIS A389713) of whether the strict-history ($1 \\le i < n$) greedy prime sequence starting from the seed $3, 5$ continues indefinitely. `InfiniteOrbit false 2 q ∧ q 0 = 3 ∧ q 1 = 5` fixes the 2-element seed to `3, 5` and enforces the strict-history greedy step `Allowed false i k` (`i < k`) for all `k ≥ 1`, producing `3, 5, 7, 11, 13, 17, ...`. Marked `@[category research open, question]`, matching the open status."
+    }
+]

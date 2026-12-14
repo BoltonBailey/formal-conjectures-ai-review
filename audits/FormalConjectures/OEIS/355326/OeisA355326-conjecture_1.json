@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Zhi-Wei Sun's Conjecture 1 from OEIS A355326 (proved by Sela Fried, arXiv:2606.09913). The matrix `mat 3 n` accurately represents $[(i-j)^3 + \\delta_{ij}]_{1 \\le i,j \\le n}$ (including $a(0) = 1$, matching OEIS A355326's offset 0), `poly` matches $P(x) = x^6 - 19x^5 + 123x^4 - 337x^3 + 12376x^2 - 44144x + 40000$ term-for-term, the rational closed form $1 + P(n^2)n^2(n^2-1)/672000$ holds for all $n \\in \\mathbb{N}$ (verified on $n = 0, 1, 2, 3$), and `@[category research solved]` accurately reflects its proved status."
+    }
+]

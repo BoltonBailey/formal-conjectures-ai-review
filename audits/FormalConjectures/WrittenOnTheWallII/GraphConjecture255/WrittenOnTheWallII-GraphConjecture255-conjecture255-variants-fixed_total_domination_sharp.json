@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes sharpness of the constant t/(t-1) in `fixed_total_domination` for every t ≥ 2: for any c > t/(t-1), there exists a finite connected graph G with γ_t(G) = t and t · max_e |N(e)| < c · |C|, matching the results of A. Manrique de Lara Martín (2026). Having γ_t(G) = t ≥ 2 automatically ensures |V| ≥ 2, and all real coercions and strict inequalities are exact."
+    }
+]

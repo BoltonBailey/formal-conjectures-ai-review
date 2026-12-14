@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research open, question]` statement matching K. Drakakis, \"Open problems in Costas arrays\" (arXiv:1102.5727) and OEIS A008404. `IsCostas` accurately captures the standard Costas array condition (distinct signed displacement vectors over `ℤ × ℤ` for all pairs `i < j`, equivalent to distinctness in the difference triangle), the open status for order 32 is accurate, and the existential proposition follows the `@[question]` convention."
+    }
+]

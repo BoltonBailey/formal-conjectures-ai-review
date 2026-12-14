@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open Alaoglu–Erdős prime-ratio conjecture from Wikipedia (\"Colossally abundant number\") and Alaoglu–Erdős (1944, p. 455): for any consecutive colossally abundant numbers `m < n`, `n = p * m` for some prime `p`. Because `IsColossallyAbundant` and `IsAlaogluErdosColossallyAbundant` have the same consecutive-prime-ratio property (both hold iff no two distinct primes share a critical `ε`), using `AreConsecutiveColossallyAbundant` is completely faithful and equivalent. Status `@[category research open]` is accurate."
+    }
+]

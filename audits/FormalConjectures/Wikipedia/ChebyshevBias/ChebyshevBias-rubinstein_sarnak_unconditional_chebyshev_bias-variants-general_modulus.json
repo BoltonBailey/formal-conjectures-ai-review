@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Matches the unconditional general-modulus version of Rubinstein and Sarnak's (1994, *Experiment. Math.* 3, 173–197) prime race theorem for a coprime quadratic nonresidue `b` vs. a coprime quadratic residue `a` modulo `q ≥ 3` (also discussed on Wikipedia and in Granville–Martin 2006). For `a, b` coprime to `q ≥ 3`, `IsSquare (a : ZMod q)` and `¬ IsSquare (b : ZMod q)` accurately characterize coprime quadratic residues and nonresidues, `n.primeCountingMod q a < n.primeCountingMod q b` has the right inequality direction (`π(n; q, b) > π(n; q, a)`), `Set.HasLogDensity` is equivalent to the continuous logarithmic density, and `@[category research open]` is accurate."
+    }
+]

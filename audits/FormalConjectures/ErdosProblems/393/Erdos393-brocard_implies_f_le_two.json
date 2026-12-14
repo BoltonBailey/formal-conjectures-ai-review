@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma, proved without `sorry`. Correctly states that any Brocard–Ramanujan solution `n! + 1 = b^2` with `2 ≤ b` implies `f n ≤ 2`, following immediately from `brocard_implies_width_two` and `f_le_of_hasWidth`."
+    }
+]

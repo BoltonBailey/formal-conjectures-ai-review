@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Ben Green's Open Problem 56 (Polynomial Gowers Inverse Conjecture from [Gr24, Problem 56]): for every s >= 1 there is an exponent C > 0 depending only on s such that for every prime p > s, there is c > 0 (depending on s and p, as transparently documented) such that any 1-bounded f : F_p^n -> C with ||f||_{U^{s+1}} >= delta (expressed equivalently via the 2^{s+1}-th power `gowersNormPow (s + 1) f`, where `^` is right-associative) correlates with a degree <= s polynomial phase over F_p by at least c * delta^C. Helper definitions (`iterDeriv`, `gowersNormPow`, `phaseCorrelation`, `multiplicativeDerivative`, `𝔽`) are all accurate, and `@[category research open]` is correct (open for s >= 3 and also for s = 2 with p-independent exponent)."
+    }
+]

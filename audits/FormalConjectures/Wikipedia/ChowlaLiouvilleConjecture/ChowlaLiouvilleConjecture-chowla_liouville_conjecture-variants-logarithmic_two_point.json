@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states Tao's logarithmically averaged two-point Chowla theorem [Ta16]: for every shift `a ≥ 1`, `(1 / log N) ∑_{n=1}^N λ(n)λ(n+a) / n → 0` as `N → ∞`. Properly avoids `n = 0` via `Finset.Icc 1 N` and excludes `a = 0` via `1 ≤ a`. Correctly tagged `@[category research solved]`."
+    }
+]

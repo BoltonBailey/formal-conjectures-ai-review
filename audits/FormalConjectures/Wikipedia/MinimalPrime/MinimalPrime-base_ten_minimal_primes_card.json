@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated against Shallit (2000), OEIS A071062, and Wikipedia's \"Minimal prime (recreational mathematics)\" article: there are exactly 26 minimal primes in base 10. Using `Set.ncard = 26` is exact since the set is finite, and `@[category research solved]` matches the literature."
+    }
+]

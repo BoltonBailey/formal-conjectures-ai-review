@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Faithfully formalizes Erdős Problem #738 (erdosproblems.com/738, citing Erdős 1981 / Gyárfás): for every simple graph G with infinite chromatic number (`G.chromaticNumber = ⊤`, i.e., not finitely colorable) and no triangles (`G.CliqueFree 3`), every finite tree T (`[Fintype W]`, `T.IsTree`) appears as an induced subgraph of G (`T.IsIndContained G`). Restricting T to finite trees is mathematically necessary (e.g., a disjoint union of finite triangle-free graphs of unbounded chromatic number has finite components and degrees, so it cannot contain infinite trees), and quantifying V over `Type` is without loss of generality by de Bruijn–Erdős. The `@[category research open, question]` attributes match the open status of the problem."
+    }
+]

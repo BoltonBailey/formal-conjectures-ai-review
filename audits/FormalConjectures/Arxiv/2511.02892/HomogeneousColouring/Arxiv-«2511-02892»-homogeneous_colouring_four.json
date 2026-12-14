@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Problem 5.1 of B. Lužar and R. Soták in arXiv:2511.02892 (Open problems of the 33rd Workshop on Cycles and Colourings): \"If a cubic graph admits a 2-homogeneous coloring, then 4 colors are always sufficient.\" `IsHomogeneousColoring G 2 c` faithfully defines a proper vertex colouring in which every open neighbourhood (`G.neighborFinset v`) has exactly 2 distinct colours; quantifying over finite simple 3-regular graphs (`SimpleGraph V`, `[Fintype V]`, `G.IsRegularOfDegree 3`), using `V → ℕ` for an arbitrary colouring (equivalent for finite `V`), and `V → Fin 4` for at most 4 colours accurately captures the conjecture, and `@[category research open]` is appropriate (the bipartite case was proved by Hao, Liu, and Romaniello in arXiv:2611.16649, while the general cubic case remains open)."
+    }
+]

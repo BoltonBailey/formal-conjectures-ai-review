@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the even $r \\ge 2$ lower bound for Erdős Problem 367 (verified against Palomar entry `PALOMAR-2026-12-09-000004` and erdosproblems.com/367): for every even $r \\ge 2$, $k \\ge 2$, and $\\varepsilon < 1/(r-1)$, the `limsup` in `EReal` of $(\\prod_{n \\le m < n+k} B_r(m)) / n^{1+\\varepsilon}$ as $n \\to \\infty$ is $\\infty$ (`⊤`). The denominator `(r : ℝ) - 1` is positive for $r \\ge 2$, allowing $\\varepsilon \\le 0$ remains true and strengthens the statement harmlessly, and `@[category research solved]` matches the verified proof."
+    }
+]

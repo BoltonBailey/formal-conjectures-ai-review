@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated specialization of Erdős Problem #479 (erdosproblems.com/479, asking whether for every integer k ≠ 1 there are infinitely many n with 2^n ≡ k (mod n)) to k = -2^i for all i ≥ 1. The Lean statement uses the same ZMOD/Set.Infinite encoding as the main theorem erdos_479, unambiguously parses -(2 ^ i) as -2^i with i : ℕ, and is mathematically true (as sketched in the docstring via Bang's theorem, starting from n = 2^i and inductively multiplying by a prime p with ord_p(2) = 2(n - i)), matching @[category research solved]."
+    }
+]

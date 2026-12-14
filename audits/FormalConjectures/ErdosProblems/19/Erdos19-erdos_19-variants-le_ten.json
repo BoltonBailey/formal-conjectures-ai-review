@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the $n \\le 10$ case of the Erdős–Faber–Lovász conjecture (Erdős Problem 19, https://www.erdosproblems.com/19; proved by Hindman [Hi81], extended to $n \\le 12$ by Romero–Alonso-Pecina [RoAl14], and re-verified via SAT in [KPS23]). `EFLConfig V n` faithfully models $n$ pairwise edge-disjoint copies of $K_n$ covering `V` (since two $K_n$'s are edge-disjoint iff their vertex sets intersect in at most one vertex), `C.graph` is their union graph, `C.graph.chromaticNumber = n` handles all $0 \\le n \\le 10$ cleanly (for $n = 0$, `cover` forces `V` to be empty so `chromaticNumber = 0`; for $n \\ge 1$, `V` is finite so quantifying over `V : Type` entails no loss of generality), and `@[category research solved]` accurately reflects its status."
+    }
+]

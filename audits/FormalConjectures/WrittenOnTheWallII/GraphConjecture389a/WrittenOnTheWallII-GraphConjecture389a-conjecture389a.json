@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 3,
+        "explanation": "Matches WOWII Conjecture 389a (DeLaViña, Graffiti.pc / Written on the Wall II: for a connected graph G on n > 2 vertices, γ₂(G) ≤ |M|(q + |A₂|) - 1, where γ₂ is the 2-domination number, M is the set of vertices of modemin degree, q is the 1st quartile degree, and A₂ is the set of vertices of degree at most 2) on all invariants: kDominationNumber 2 equals γ₂(G), degreeSequenceMultiplicity G equals |M| (the multiplicity of any mode, including the smallest mode, is the maximum degree multiplicity), A2.card equals |A₂|, sortedDegree G (n / 4) equals d_{n/4}, and the ℤ coercion avoids ℕ subtraction underflow. However, the theorem adds the extra hypothesis `h4 : 4 ∣ Fintype.card α`, restricting the conjecture to graphs whose order is divisible by 4 rather than all n > 2 (motivated in the docstring by WOWII's unspecified rounding rule for d_{n/4}, with the general n > 2 cases split into the floor and ceil variants)."
+    }
+]

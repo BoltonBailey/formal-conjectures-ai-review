@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the solved result (via the six exponentials theorem, Alaoglu–Erdős 1944, Erdős–Nicolas 1975, and Wikipedia \"Colossally abundant number\") that for every `ε > 0`, at most 4 integers `n > 1` maximize `σ 1 n / n ^ (1 + ε)` over `k > 1` (for `ε ≥ log_2(3/2)` the unique maximizer is `2`, and for `0 < ε < log_2(3/2)` at most two distinct primes can tie, yielding 1, 2, or 4 maximizers). Status `@[category research solved]` is accurate."
+    }
+]

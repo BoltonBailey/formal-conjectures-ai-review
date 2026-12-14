@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes part 2 of Erdős Problem 778 (erdosproblems.com/778, citing Guy 1983): in the (1,2)-biased clique game on K_n where Alice moves first claiming 1 edge per turn, Bob claims 2 edges per turn (or all remaining edges if fewer remain), and Bob wins iff his maximum blue clique is strictly larger than Alice's maximum red clique, Bob has a winning strategy for all n > 3. AliceWinsBiasedClique 2 n encodes Alice winning on ties or better, so ¬ AliceWinsBiasedClique 2 n accurately captures Bob having a winning strategy, and @[category research open, question] matches the open status."
+    }
+]

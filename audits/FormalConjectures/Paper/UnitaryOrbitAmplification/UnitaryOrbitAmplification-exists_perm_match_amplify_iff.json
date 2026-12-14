@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (proved in-file without sorry via Hall's marriage theorem): correctly states that repeating two complex eigenvalue lists `k` times (`[NeZero k]`) preserves the radii `r` admitting a permutation matching, generalizing the real-spectrum matching step for Marcoux–Sarkowicz–Zhang (arXiv:2508.13834, Corollary 3.4)."
+    }
+]

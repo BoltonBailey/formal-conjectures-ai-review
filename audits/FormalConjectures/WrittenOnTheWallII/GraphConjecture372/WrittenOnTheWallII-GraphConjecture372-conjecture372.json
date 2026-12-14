@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Written on the Wall II Conjecture 372 on its positive-denominator domain (p(T) ≥ 2) for finite trees with more than two vertices: τ(T)/(p(T)-1) ≤ γ_t(T). The custom definitions SimpleGraph.pathCoverNumber (minimum number of pairwise vertex-disjoint paths covering all vertices, allowing singletons) and SimpleGraph.totalDominationNumber (well-defined and ≥ 2 for trees of order ≥ 2) match standard graph theory definitions, and T.vertexCoverNum.toNat is exact for finite α. Matches DeLaViña's WOWII Conjecture 372, Gebendorfer's resolution, and Palomar Registry entry PALOMAR-2026-11-26-000034; the research solved tag is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized and proved `@[category API]` helper lemma: if `P : Finset ℝ²` has `1 < P.card` and satisfies `IsTriangularPacking P s` (pairwise distances `≥ 1` and contained in the closed convex hull of 3 points at pairwise distance `s`), then `1 ≤ s`. This is mathematically sound and matches the file's definitions."
+    }
+]

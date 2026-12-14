@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized. Matches Written on the Wall II Conjecture 166 (verified against Wolfram MathWorld's entry on Maximum Leaf Number / Graffiti.pc Conjecture 166 and Palomar Registry entry PALOMAR-2026-11-28-000010), which asked whether L_s(G) ≥ |N_G(M) \\ M| / √rad(G) for all finite nontrivial connected simple graphs G, and was disproved by a 20-vertex subcubic graph of radius 5 with |N_G(M) \\ M| = 14 and L_s(G) = 6 < 14/√5. The definitions of maxDegreeVertices, externalMaxDegreeNeighbors, SimpleGraph.Ls, and G.radius.toNat match the mathematical objects, the [Nontrivial V] and G.Connected hypotheses ensure rad(G) ≥ 1 and finite radius, and the negated statement with @[category research solved] follows formal-conjectures conventions."
+    }
+]

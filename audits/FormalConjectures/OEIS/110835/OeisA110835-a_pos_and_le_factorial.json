@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma (proved in the file without `sorry` from `factorial_witness`) showing that for every `n > 0`, `0 < a n` and `a n ≤ (3 * n)! + 2`, establishing that the `sInf` defining `OeisA110835.a` is attained on a nonempty set of positive indices and bounded above by `(3 * n)! + 2`. The statement is mathematically correct, consistent with the definition of `a` (which formalizes OEIS A110835), and matches its docstring."
+    }
+]

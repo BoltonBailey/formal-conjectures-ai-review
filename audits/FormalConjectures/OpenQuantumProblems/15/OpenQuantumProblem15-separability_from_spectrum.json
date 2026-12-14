@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the open question from Open Quantum Problems #15 (https://oqp.iqoqi.oeaw.ac.at/separability-from-spectrum) and Arunachalam, Johnston, and Russo [AJR15] (arXiv:1405.5853) asking whether every absolutely PPT bipartite state on C^N ⊗ C^M is absolutely separable. Definitions of density matrix, partial transpose, PPT, separability, and unitary conjugation are standard; degenerate cases (N = 0 or M = 0 vacuous via `IsDensityMatrix`, N = 1 or M = 1 trivially separable) behave properly; `@[category research open, question]` matches the open status."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Polymath8b (2014, Res. Math. Sci. 1) bounded prime gaps theorem, $\\liminf_{n \\to \\infty} (p_{n+1} - p_n) \\le 246$. For any prime p, the existence of a prime q with p < q ≤ p + 246 is equivalent to the next prime being at most p + 246, so infinitude of this set is exact and equivalent to the cited result. Tagged appropriately as `@[category research solved]`."
+    }
+]

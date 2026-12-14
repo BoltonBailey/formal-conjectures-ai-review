@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes and proves the elementary characterization cited from Wikipedia (Wieferich prime, \"Connection with Mersenne and Fermat primes\"): for primes `q` and `p` with `p ∣ 2^q - 1`, `p^2 ∣ 2^q - 1` holds iff `IsWieferichPrime p` (`p.Prime ∧ p^2 ∣ 2^(p-1) - 1`). Category `@[category textbook]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes (and proves) the trivial upper bound associated with Erdős Problem #167 / Tuza's conjecture: any finite simple graph G with triangle packing number at most k can be made triangle-free by deleting at most 3k edges. The @[category textbook] tag is appropriate."
+    }
+]

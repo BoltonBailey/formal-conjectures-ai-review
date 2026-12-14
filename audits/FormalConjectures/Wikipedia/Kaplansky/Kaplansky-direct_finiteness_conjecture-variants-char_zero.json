@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Kaplansky's theorem [Ka69] (also cited on Wikipedia) that for every field K of characteristic zero and every group G (without a torsion-free assumption, since `omit hG` is in effect), the group algebra K[G] is directly finite (`IsDedekindFiniteMonoid (MonoidAlgebra K G)`). The `@[category research solved]` tag is accurate."
+    }
+]

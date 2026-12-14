@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Written on the Wall II (Graffiti.pc) Conjecture 162 as cited from DeLaViña's WOWII list and Huang's proof (PALOMAR-2026-11-30-000023 / `p-form/wowii162-lean`). For any finite simple connected graph `G`, `freqMinIndepNeighbors G` accurately counts the vertices minimizing `indepNeighborsCard G v` (the independence number of the subgraph induced by the open neighborhood `G.neighborSet v`), `G.minDegree` is the minimum degree `δ(G)`, and `Ls G` is the maximum number of degree-1 vertices over all spanning trees of `G`. All edge cases (including `K_1` via Lean's `1 / 0 = 0`, `K_2`, and `δ(G) ≥ 2`) hold consistently, and the `@[category research solved]` tag matches its proved status."
+    }
+]

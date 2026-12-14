@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states the one-point (`k = 1`) case of Chowla's conjecture, `lim_{N → ∞} (1/N) ∑_{n=1}^N λ(n) = 0`, which is equivalent to the Prime Number Theorem (Landau [La09]). Properly uses `Finset.Icc 1 N` and `ArithmeticFunction.liouville`, and is appropriately tagged `@[category textbook]`."
+    }
+]

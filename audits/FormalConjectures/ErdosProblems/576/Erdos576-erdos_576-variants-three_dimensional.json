@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős's open yes/no question from erdosproblems.com/576 (citing [Er74c], [Er81], [Er93]) asking whether ex(n; Q_3) ≍ n^(8/5), using `=Θ[atTop]` and `@[category research open, question]`."
+    }
+]

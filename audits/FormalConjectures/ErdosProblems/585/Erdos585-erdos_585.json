@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős Problem #585 as stated on erdosproblems.com/585 (asking for the maximum number of edges in an n-vertex simple graph with no two edge-disjoint cycles on the same vertex set). `HasTwoEdgeDisjointCyclesSameVertexSet` accurately captures two simple cycles (`Walk.IsCycle`) with identical vertex sets (`{w | w ∈ p.support} = {w | w ∈ q.support}`) and disjoint undirected edge lists (`List.Disjoint p.edges q.edges`), `maxEdges n` takes the supremum over a nonempty bounded set of natural numbers, and the `@[category research open, question value]` tags and `erdos_585.answer` placeholder match repository conventions and the problem's open status."
+    }
+]

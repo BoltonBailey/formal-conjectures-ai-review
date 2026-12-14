@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the strict asymptotic Wilf density gap theorem in hexagon:2612.01240v1 (Palomar Registry entry PALOMAR-2026-12-11-000023). The multiplicity condition $m(S) > e$ is faithfully expressed as `∀ x ∈ S, 0 < x → e < x`, both denominators `e` ($\\ge 3$) and `conductor S` ($> C \\ge 0$) are strictly positive, and the inequality `1 / (e : ℝ) + δ < (sporadicCount S : ℝ) / (conductor S : ℝ)` accurately captures $n(S)/c(S) > 1/e + \\delta$. `@[category research solved]` matches the cited source."
+    }
+]

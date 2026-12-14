@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Problem 8 from Borwein, Borwein, Borwein, and Girgensohn (1996), §4: \"Are there two distinct Giuga sequences whose elements have the same product?\" Matches `@[category research solved, question]` (settled positively by D. Phillips, 2026, showing two Giuga sequences of values 1 and 2 can share the same product)."
+    }
+]

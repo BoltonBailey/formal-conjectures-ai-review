@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correct and proved API lemma reformulating `Admissible k n` as `2 * k < n` and avoiding residues `1, ..., k` modulo each prime in `(k, 2k)`."
+    }
+]

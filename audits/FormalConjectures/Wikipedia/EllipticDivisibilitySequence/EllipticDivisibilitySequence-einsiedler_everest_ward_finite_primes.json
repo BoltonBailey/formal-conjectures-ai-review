@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Einsiedler–Everest–Ward (2001) conjecture (LMS J. Comput. Math. 4, 1–13; Wikipedia: Elliptic divisibility sequence) that every non-periodic (`∀ n ≠ 0, W n ≠ 0`), normalized (`W 1 = 1`), nonsingular elliptic divisibility sequence takes prime values `|W n|` at only finitely many indices `n ≥ 1`. By Ward's representation theorem, `IsNonsingularEDS` (requiring `IsEllipticDvdSequence W`, `W 1 = 1`, and `W n = (E.ψ n).evalEval x y` for an affine rational point on a nonsingular `WeierstrassCurve ℚ`) faithfully captures normalized nonsingular integer EDS with `W 2 * W 3 ≠ 0`, and `@[category research open]` matches the conjecture's open status."
+    }
+]

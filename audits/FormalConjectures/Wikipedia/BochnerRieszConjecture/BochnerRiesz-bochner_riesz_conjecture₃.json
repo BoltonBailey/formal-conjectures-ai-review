@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "Matches the n = 3 case of the Bochner–Riesz conjecture on Wikipedia (https://en.wikipedia.org/wiki/Bochner%E2%80%93Riesz_mean#Bochner%E2%80%93Riesz_conjecture), with `@[category research open]` remaining appropriate since the cited September 2026 OpenAI preprint has not yet been peer-reviewed or formally verified. Minor documentation issues: the module docstring (line 31) reverses the known vs. open implication directions, and this declaration's docstring (line 84) still writes `n` instead of `3` in the exponent formula (the Lean statement correctly uses `3`)."
+    }
+]

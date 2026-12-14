@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated statement of Berkovich's conjecture / Kourovka Notebook Problem 4.13 (1973) and Wikipedia's Inner automorphism article: every finite non-abelian p-group admits a non-inner automorphism of exact order `p`, stated directly under `@[question]`. Note that while Wikipedia and the Kourovka Notebook list it as open (matching `@[category research open]`), a very recent unrefereed preprint by M. Y. Kızmaz (arXiv:2611.29482, Nov 2026) claims a proof."
+    }
+]

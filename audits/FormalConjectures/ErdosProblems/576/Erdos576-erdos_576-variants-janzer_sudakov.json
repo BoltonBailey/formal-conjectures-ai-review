@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Janzer–Sudakov [JaSu22] (arXiv:2211.02015) bound ex(n; Q_k) = O_k(n^(2 - 1/(k-1) + 1/((k-1)2^(k-1)))) for k ≥ 3, with `k` fixed outside `=O[atTop]`, proper real arithmetic in the exponent, and `@[category research solved]`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Ben Green's Problem 73 in [Gr24] (\"100 open problems\", `people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.73`). The formalization accurately captures Green's explicit local formulation: for sufficiently large $n = m + 2$, every smooth function $f : (-2, 2)^m \\to \\mathbb{R}^2$ (`ContDiffOn ℝ ∞ f (cube m 2)`) with $f(0) = 0$ has its restricted graph $\\Gamma = \\{(x, f(x)) : x \\in (-1, 1)^m\\}$ (`graphPiece f`) intersected by some 2-dimensional affine subspace `P` (`Module.finrank ℝ P.direction = 2`, which also rules out the empty subspace `⊥`) in at least 5 points (`5 ≤ (graphPiece f ∩ P).encard`, properly allowing infinite intersections as required when e.g. $f \\equiv 0$). Note: a recent preprint by Sohail (Neel) Sarkar (`arXiv:2610.14032`, Oct 2026) claims an affirmative resolution for all $n \\ge 6$; if verified, the `@[category research open]` tag could eventually be updated to `research solved` (the `@[question]` statement itself remains unchanged for a \"yes\" answer)."
+    }
+]

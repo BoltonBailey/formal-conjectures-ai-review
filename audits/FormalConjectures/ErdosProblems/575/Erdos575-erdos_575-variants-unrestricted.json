@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the literal, unrestricted catalog statement of Erdős Problem 575 from erdosproblems.com/575 without excluding forests (IsCyclicFamily omitted). Correctly negated under @[question] and marked @[category research solved], as it is already disproved by Yuval Wigderson's forest counterexample F = {K_{1,2}, 2K_2}."
+    }
+]

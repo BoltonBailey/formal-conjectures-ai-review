@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the sharp covering bound |C| ≤ (γ_t(G) - 1) · max_e |N(e)| for nontrivial connected finite graphs (where γ_t(G) ≥ 2 so ℕ-subtraction is exact), matching the covering argument of T. Newton (2026) combined with |C| ≤ n. The theorem is fully proved in the file without `sorry`, and `[category research solved]` is appropriate."
+    }
+]

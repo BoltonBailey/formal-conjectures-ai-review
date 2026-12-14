@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (with proof) showing that every decoherence functional (`IsDecoherenceFunctional`, where cross terms vanish) satisfies the weak decoherence condition (`IsWeakDecoherenceFunctional`, where the real part of each cross term vanishes). Mathematically and formally correct."
+    }
+]

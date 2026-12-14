@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the asymptotic version of Oppermann's conjecture: for all sufficiently large natural numbers x (via `∀ᶠ x in atTop`, with `x : ℕ` inferred from `p.Prime` and `Finset.Ioo`), there exists a prime strictly between `x * (x - 1)` and `x^2` and a prime strictly between `x^2` and `x * (x + 1)`. Matches Wikipedia's statement of Oppermann's conjecture (for sufficiently large x) and the asymptotic claim in Luan Alberto Ferreira's arXiv:2307.08725, and is properly tagged `@[category research open]` since the problem remains open."
+    }
+]

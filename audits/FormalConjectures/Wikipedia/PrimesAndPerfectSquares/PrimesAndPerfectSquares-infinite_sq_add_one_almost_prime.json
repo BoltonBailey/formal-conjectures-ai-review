@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Iwaniec's 1978 theorem (\"Almost-primes represented by quadratic polynomials\", Invent. Math. 47 (1978), 171–188; also cited on Wikipedia's Landau's problems#Near-square primes page) that infinitely many natural numbers n have n^2 + 1 being a P_2 almost-prime (at most 2 prime factors counted with multiplicity). Uses Mathlib's `Nat.IsAtMostAlmostPrime 2 (n ^ 2 + 1)` with the correct argument order, and the `@[category research solved, AMS 11]` tag is accurate."
+    }
+]

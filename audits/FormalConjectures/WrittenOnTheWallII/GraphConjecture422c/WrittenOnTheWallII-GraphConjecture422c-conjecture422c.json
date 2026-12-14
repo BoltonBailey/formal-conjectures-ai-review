@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Written on the Wall II (DeLaViña / Graffiti.pc) Conjecture 422c: for any finite connected simple graph G on n > 3 vertices, letting A = {v | deg(v) ≤ n/2} (encoded exactly via `2 * G.degree v ≤ Fintype.card α`), the conjecture claims i(G) ≤ α(G[A]) + 2 ⌊Δ(G[V - A]) / 3⌋. The custom definition `SimpleGraph.indepDominationNumber` in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean` accurately captures the independent domination number i(G), and Mathlib's `indepNum`, `maxDegree`, and `ℕ` division match α(G[A]) and 2 ⌊Δ(G[V - A]) / 3⌋ (including returning 0 on empty induced subgraphs). The conjecture is false (refuted; the docstring's 162-vertex counterexample gives A = ∅, Δ(G) = 97, RHS = 64 < 65 = i(G)), so negating the universal statement with `@[category research solved]` is completely accurate."
+    }
+]

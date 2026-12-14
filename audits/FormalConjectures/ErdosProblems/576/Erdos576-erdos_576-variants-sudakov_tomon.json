@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Sudakov–Tomon [SuTo22] bound ex(n; Q_k) = o(n^(2 - 1/k)) for k ≥ 3 (cited on erdosproblems.com/576 and in Janzer–Sudakov arXiv:2211.02015) using `=o[atTop]` and real division `2 - 1 / (k : ℝ)` with `@[category research solved]`."
+    }
+]

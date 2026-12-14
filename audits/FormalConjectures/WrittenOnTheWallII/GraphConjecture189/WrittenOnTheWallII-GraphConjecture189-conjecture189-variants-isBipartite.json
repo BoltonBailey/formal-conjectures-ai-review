@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the bipartite case of WOWII Conjecture 189 (DeLaVina WOWII #189; proved in Y. Chen 2026, PALOMAR-2026-12-04-000016). Uses Mathlib's SimpleGraph.IsBipartite together with the exact hypotheses of conjecture189 (nontrivial, finite, connected, max_v distEven(v) <= 1 + secondSmallestDegree G). Mathematically true and @[category research solved] matches the cited source."
+    }
+]

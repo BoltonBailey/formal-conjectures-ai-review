@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the negation of Written on the Wall II Conjecture 171 (DeLaViña / Graffiti.pc; refuted in takumayellow/math-autoresearch p0010_wowii_ls_lower_bounds and certified in Lean 4 at PALOMAR-2026-11-28-000009). All underlying definitions (`Ls`, `distEven`, `distAvgSet`, `maxEccentricityVertices`) match the source: for finite nontrivial connected simple graphs, the periphery `maxEccentricityVertices G` has at least two vertices so `distAvgSet` is positive, `distEven` counts vertices at even distance (including distance 0), and `Ls` is the maximum number of leaves over spanning trees. The `@[category research solved]` tag and negated statement follow upstream conventions for a disproved conjecture (refuted by the documented 399-vertex tree with L_s(T) = 58, max distEven = 216, and dist_avg(B(T)) = 62/17)."
+    }
+]

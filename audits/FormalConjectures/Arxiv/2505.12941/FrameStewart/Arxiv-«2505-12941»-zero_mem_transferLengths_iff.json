@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and already proved API lemma for `transferLengths`. For `n > 0`, a 0-move transfer between pegs `s` and `t` exists if and only if `s = t` (the `0 < n` hypothesis properly excludes the degenerate `n = 0` case where `Fin 0 → Fin p` is a subsingleton)."
+    }
+]

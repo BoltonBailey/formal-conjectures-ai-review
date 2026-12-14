@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the backward (\"if\") direction of Zhi-Wei Sun's conjecture on OEIS A217785 (and the corresponding formalized theorem in PALOMAR-2026-12-04-000016): `polyS n` accurately defines $s_n(x) = \\sum_{k=0}^n (k+1)x^k \\in \\mathbb{Z}[x]$, the hypothesis `∃ k : ℕ, 0 < k ∧ n = 8 * k * (k + 1)` matches $n = 8k(k+1)$ for positive integers $k$, and `¬ Irreducible (Polynomial.map (Int.castRingHom (ZMod p)) (polyS n))` accurately expresses reducibility modulo every prime $p$ (since $\\gcd(n, n+1) = 1$ and $n \\ge 16$ ensure the reduction has degree at least $n - 1 \\ge 15$, so it is never zero or a unit). The `@[category research solved]` tag is appropriate as this direction holds unconditionally (via Stickelberger's discriminant criterion for $p \\nmid 2(n+1)(n+2)$ and elementary factorizations for $p = 2$, $p \\mid n+1$, and $p \\mid n+2$)."
+    }
+]

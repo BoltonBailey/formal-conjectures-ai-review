@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized. States the sharp $C_4$-free bound `n * l G * (l G - 1) ≤ n * (n - 1) - 2 * G.edgeFinset.card` for any finite $C_4$-free simple graph `G` (including the edge cases `n = 0` and `n = 1`, where both sides evaluate to `0` since `l G = 0`). Mathematically true via disjointness of ordered non-edge pairs inside maximum independent neighborhood sets (a shared pair would yield a $C_4$) combined with Cauchy–Schwarz, with equality on $K_2, K_3, C_5$, and the Petersen graph. Consistent with `SimpleGraph.l` in `Independence.lean` and the cited Palomar Registry entry `PALOMAR-2026-12-04-000016` (Y. Chen, 2026)."
+    }
+]

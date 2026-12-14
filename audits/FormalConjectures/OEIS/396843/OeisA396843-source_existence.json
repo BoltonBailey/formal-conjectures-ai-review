@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the existence and uniqueness of the normalized integral formal power series solution $A \\in \\mathbb{Z}[[x]]$ to $A(xA(x)-3xA(x)^2)=x^2$ with $A(0)=0$ and $a(1)=1$, matching the OEIS A396843 definition and the cited Palomar Registry entry (`PALOMAR-2026-11-13-000016`)."
+    }
+]

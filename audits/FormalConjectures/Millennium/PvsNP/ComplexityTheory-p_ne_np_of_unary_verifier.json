@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` diagonalization helper lemma (already completely proved without `sorry`) built on `ComplexityTheory.P`, `ComplexityTheory.NP`, `ComplexityTheory.IsPolyTime`, and `ComplexityTheory.DecisionProblem` from `FormalConjecturesForMathlib/Computability/Complexity.lean`. Given an enumeration `E : ℕ → DecisionProblem` covering `P` and a polynomial-time verifier `R` that accepts `(List.replicate n false, w)` for some witness `w` of length `≤ n` iff `E n (List.replicate n false) = false`, the language `L x := ∃ w, w.length ≤ x.length ∧ R (x, w) = true` lies in `NP` (with polynomial bound `Polynomial.X`) and diagonalizes against `E`, yielding `P ≠ NP`. The Lean statement, proof, and docstring are completely consistent and mathematically sound."
+    }
+]

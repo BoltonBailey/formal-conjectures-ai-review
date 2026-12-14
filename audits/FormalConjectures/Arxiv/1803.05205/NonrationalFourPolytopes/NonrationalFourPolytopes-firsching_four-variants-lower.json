@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open lower-bound question variant of Firsching's Question 4 (arXiv:1803.05205) using the known lower bound of 11 (rational realizability through 10 vertices, as cited from Folkerts): 11 ∉ vertexCounts asks whether no 11-vertex 4-polytope is nonrational, matching the @[category research open, question] convention."
+    }
+]

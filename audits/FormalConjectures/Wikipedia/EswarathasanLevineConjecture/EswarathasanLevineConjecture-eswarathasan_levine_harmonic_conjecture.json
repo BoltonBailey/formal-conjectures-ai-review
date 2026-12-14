@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Eswarathasan–Levine finiteness conjecture (1991) that J_p is finite for every prime p, matching Wikipedia (Harmonic number § Arithmetic properties), Boyd (1994), and Eswarathasan & Levine (1991). The problem remains open (only density zero and finite prime ranges are known), so @[category research open] is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the Golden–Thompson inequality (Golden 1965, Thompson 1965) in its positive-definite form $\\operatorname{tr}\\exp(\\log A + \\log B) \\le \\operatorname{tr}(AB)$, which is equivalent to the Hermitian form $\\operatorname{tr}(e^{X+Y}) \\le \\operatorname{tr}(e^X e^Y)$ via $A = e^X, B = e^Y$ and directly matches the $n = m = 1$ specialization of `refined_bmv.parts.lower`. Both sides are real and `@[category research solved]` is appropriate."
+    }
+]

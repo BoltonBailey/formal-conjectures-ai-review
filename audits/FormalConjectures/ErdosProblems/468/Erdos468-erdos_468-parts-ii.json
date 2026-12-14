@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the open question from erdosproblems.com/468 (Erdős–Graham 1980, p. 93) asking whether $f(N) = o(N)$, where $f(N)$ is the minimal $n$ with $N \\in D_n$. Using `SmallWitness N ε` for all $N \\ge N_0$ cleanly expresses that every sufficiently large $N$ is representable and $f(N)/N \\to 0$ without assigning junk values to non-representable small integers such as $N = 4$."
+    }
+]

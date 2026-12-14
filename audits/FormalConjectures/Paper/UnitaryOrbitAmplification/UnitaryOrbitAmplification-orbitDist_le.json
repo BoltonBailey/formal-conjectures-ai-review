@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (proved in-file without sorry): correctly states that `orbitDist A B`, defined as the infimum of `‖A - star U * B * U‖` over unitary matrices `U`, is bounded above by `‖A - star U * B * U‖` for any unitary `U`."
+    }
+]

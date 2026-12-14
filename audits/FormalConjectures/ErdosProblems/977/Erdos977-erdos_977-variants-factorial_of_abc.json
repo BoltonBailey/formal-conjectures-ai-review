@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized conditional theorem matching erdosproblems.com/977 and Murty–Wong (2002). The hypothesis `habc : type_of% ABC.abc` accurately states the standard abc conjecture (using `ABC.radical` and pairwise coprimality of `{a, b, c}` for positive `a + b = c`), and the conclusion `Tendsto (fun n : ℕ ↦ (Nat.maxPrimeFac (n.factorial + 1) : ℝ) / n) atTop atTop` faithfully captures $P(n! + 1)/n \\to \\infty$ as $n \\to \\infty$. The `@[category research solved]` tag and docstring are accurate (the docstring also notes Murty and Wong's stronger bound $P(n!+1) > (1+o(1))n\\log n$)."
+    }
+]

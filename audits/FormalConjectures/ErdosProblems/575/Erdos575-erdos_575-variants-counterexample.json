@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the existential non-forest counterexample theorem from the 2026 disproof (OpenAI / PALOMAR-2026-10-06-000004) of Erdős Problem 575: a nonempty finite family of connected, bipartite, non-acyclic graphs that is not bipartite-compact. Properly tagged @[category research solved]."
+    }
+]

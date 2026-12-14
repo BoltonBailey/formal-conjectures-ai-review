@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated API lemma. `IsDickman` accurately characterizes the Dickman function on `[0, ∞)` (continuous on `[0, ∞)`, equal to 1 on `[0, 1]`, and satisfying `u * ρ(u) = ∫_{u-1}^u ρ(t) dt` for `u ≥ 1`, which uniquely determines ρ on `[0, ∞)`), and `apply_one` cleanly proves `ρ 1 = 1` from the definition."
+    }
+]

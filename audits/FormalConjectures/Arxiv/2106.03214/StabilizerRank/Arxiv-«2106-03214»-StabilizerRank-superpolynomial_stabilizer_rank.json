@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated open research question matching Peleg, Shpilka, and Volk (arXiv:2106.03214, Sections 1.1, 1.5, and 2.1). Stabilizer states are accurately characterized up to scalar multiples as quadratic phases `i^{l(x)} (-1)^{q(x)}` supported on nonempty affine subspaces `t + U ⊆ F_2^n` (with diagonal entries of `q` supplying linear terms and global phases/normalizations absorbed into complex coefficients `c j`), `magicState n` captures the unnormalized amplitudes of `T^{⊗ n}` (whose stabilizer rank is invariant under nonzero scaling and matches `H^{⊗ n}`), and the universal statement `∀ d C, ∃ N, ∀ n ≥ N, ∀ r, HasStabilizerDecomposition r (magicState n) → C * n ^ d < r` accurately expresses super-polynomial growth of the stabilizer rank `χ(T^{⊗ n}) = ω(n^d)`. Properly tagged `@[category research open, question]`."
+    }
+]

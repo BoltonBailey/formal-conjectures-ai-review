@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Corollary 1.2 of Gowers–Green–Manners–Tao [GGMT24] (arXiv:2404.02244): there exist absolute constants c, A > 0 such that for every odd prime p, every 1-bounded f : F_p^n -> C, and every 0 < eta <= 1/2 with ||f||_{U^3} >= eta (checked via `eta ^ 2 ^ 3 <= gowersNormPow 3 f`), there is a quadratic polynomial phi of total degree <= 2 over F_p with correlation at least c * eta^(A * p^3). The hypothesis eta <= 1/2 and `@[category research solved]` match the source accurately."
+    }
+]

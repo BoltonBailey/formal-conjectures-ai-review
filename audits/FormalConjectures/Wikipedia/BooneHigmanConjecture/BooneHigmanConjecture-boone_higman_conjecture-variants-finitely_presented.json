@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the finitely presented specialization of the Boone–Higman conjecture (matching Wikipedia's 'Word problem for groups' framing): any finitely presented group `PresentedGroup (S : Set (FreeGroup (Fin n)))` with `S : Finset (FreeGroup (Fin n))` and decidable word problem embeds into a finitely presented simple group `G`. The `@[category research solved]` tag accurately reflects that it follows immediately from `boone_higman_conjecture`, settled in [OAI26]."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research open, question]` statement matching Wikipedia (Keith number), OEIS A007629, and Klazar–Luca (2007): whether infinitely many base-10 Keith numbers exist remains open, and the proposition `{N : ℕ | IsKeithNumber N}.Infinite` states the open question directly per `@[question]` convention."
+    }
+]

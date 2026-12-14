@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Kennedy and Cooper's (1990) theorem (cited on Wikipedia's \"Refactorable number\" page and verified in PALOMAR-2026-12-12-000022) that refactorable numbers have natural density 0. `Nat.IsRefactorable` properly restricts to positive integers (`1 ≤ n ∧ n.divisors.card ∣ n`), `Set.HasDensity 0` matches standard natural density on `ℕ`, and `@[category research solved]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correct and proved API lemma giving the explicit admissible witness `(2 * k + 1) * primeProduct k` for all `k : ℕ`."
+    }
+]

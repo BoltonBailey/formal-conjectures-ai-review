@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 5,
+        "explanation": "Compared against erdosproblems.com/589, which asks to estimate the asymptotic growth rate of `g(n)` (currently open between `√(n log n)` and `n^{5/6 + o(1)}`). Because this declaration splits out only a one-sided asymptotic upper bound `g =O[atTop] answer` with an unconstrained `erdos_589.upper_bound.answer : ℕ → ℝ`, it is trivially provable by setting `answer := fun n => (n : ℝ)` (using `g_le`), or Balogh–Solymosi's already-known `n^{5/6 + ε}`, making the stated theorem trivially solvable rather than equivalent to the open problem."
+    }
+]

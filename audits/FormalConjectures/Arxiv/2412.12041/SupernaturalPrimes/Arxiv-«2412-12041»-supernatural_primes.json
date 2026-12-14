@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Conjecture 2.1 of Arnaud Mayeux (arXiv:2412.12041, \"Conjecture: the set of prime numbers is supernatural\"). `IsNatural` accurately captures functions on positive integers (`ℕ+ → ℕ+`) built from the identity and positive constants via finitely many pointwise additions, multiplications, and exponentiations, and the theorem states that every non-constant natural function takes a non-prime value. Correctly marked `@[category research open]`."
+    }
+]

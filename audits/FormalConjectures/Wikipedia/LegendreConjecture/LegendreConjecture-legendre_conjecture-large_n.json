@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the asymptotic (sufficiently large n) version of Legendre's conjecture: `∀ᶠ n in atTop, ∃ p ∈ Set.Ioo (n ^ 2) ((n + 1) ^ 2), Nat.Prime p` (where `n, p : ℕ` by type inference from `Nat.Prime p`). This matches the cited sources (Wikipedia's Legendre's conjecture page and Luan Alberto Ferreira's preprint arXiv:2307.08725, whose claimed proof is unverified/flawed), and `@[category research open]` accurately reflects that the asymptotic statement remains open."
+    }
+]

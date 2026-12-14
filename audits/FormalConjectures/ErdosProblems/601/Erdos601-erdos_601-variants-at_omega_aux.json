@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "`Erdos601.erdos_601.variants.at_omega_aux` is a private `@[category API]` helper lemma (fully proved in Lean without `sorry`) establishing `HasPathOrIndepSetOfType.{u} ω` in an arbitrary universe `u`, which is immediately used to prove `at_omega`. Its statement, proof, and docstring are mathematically sound and consistent with `HasPathOrIndepSetOfType` and the $\\alpha = \\omega$ base case of Erdős Problem 601 (erdosproblems.com/601)."
+    }
+]

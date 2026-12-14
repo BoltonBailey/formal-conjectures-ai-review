@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open conjecture l(n) ≥ n^{1-o(1)} suggested by Choi, Komlós, and Szemerédi in the closing paragraph of [CKS75] (and cited on erdosproblems.com/790) as `∀ ε > 0, ∀ᶠ n in atTop, (n : ℝ) ^ (1 - ε) ≤ (l n : ℝ)`. Marked `@[category research open]`."
+    }
+]

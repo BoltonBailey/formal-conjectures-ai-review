@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Erdős–Simonovits [ErSi70] upper bound ex(n; Q_3) ≪ n^(8/5) cited on erdosproblems.com/576 using `=O[atTop]` and `@[category research solved]`."
+    }
+]

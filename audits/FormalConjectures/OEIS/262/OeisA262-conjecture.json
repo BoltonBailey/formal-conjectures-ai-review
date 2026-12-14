@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Peter Bala's Nov 14, 2017 conjecture on OEIS A000262 (\"for k = 2,3,4,..., the difference a(n+k) - a(n) is divisible by k\"). The e.g.f. exp(x / (1 - x)) is accurately represented as (exp ℚ).subst (X * (1 - X)⁻¹) in ℚ⟦X⟧, the existence-and-uniqueness conjunct (∃! a : ℕ → ℤ, ...) rules out vacuousness, and PeriodicModAll a accurately states ∀ n k : ℕ, 2 ≤ k → a (n + k) ≡ a n [ZMOD k]. The @[category research solved] tag matches the proved status (proved by Bala in [Ba17])."
+    }
+]

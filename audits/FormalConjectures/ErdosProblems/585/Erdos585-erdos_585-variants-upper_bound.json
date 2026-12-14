@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the k = 2 case of Theorem 2 of Chakraborti, Janzer, Methuku, and Montgomery [CJMM24] (arXiv:2404.07190, also cited on erdosproblems.com/585): there exist constants t and c > 0 such that for all sufficiently large n, every n-vertex simple graph with at least c * n * (log n)^t edges contains two edge-disjoint cycles with the same vertex set. The `@[category research solved]` tag matches the published theorem."
+    }
+]

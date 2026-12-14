@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved API lemma characterizing membership in `unitPairs A` for distinct points `x ≠ y` as `x ∈ A ∧ y ∈ A ∧ dist x y = 1`, matching the definition via `Metric.diam`."
+    }
+]

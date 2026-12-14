@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the odd $r \\ge 5$ lower bound for Erdős Problem 367 (verified against Palomar entry `PALOMAR-2026-12-09-000004` and erdosproblems.com/367): for every odd $r \\ge 5$, $k \\ge 2$, and $\\varepsilon > 0$, infinitely many $n$ satisfy $\\prod_{n \\le m < n+k} B_r(m) \\ge n^{1 + (r^2+1)/(r(r^2-r+1)) - \\varepsilon}$. Subtraction in `(r : ℝ) ^ 2 - r + 1` is performed in `ℝ` (avoiding natural-number truncation), and `@[category research solved]` matches the verified proof."
+    }
+]

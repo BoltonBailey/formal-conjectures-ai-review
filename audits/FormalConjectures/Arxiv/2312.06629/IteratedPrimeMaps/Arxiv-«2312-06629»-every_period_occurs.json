@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Faithfully formalizes the second open problem in Section 3 of Angsuman Das, \"A Family of Iterated Maps on Natural Numbers\" (arXiv:2312.06629, Experimental Mathematics 33(4), 2024): for every l ≥ 2, there exist a prime p and k ≥ 1 such that the orbit of p under φ_k is eventually periodic with minimal period l. Since l ≥ 2 is nonzero, `Function.minimalPeriod (phi k) ((phi k)^[n] p) = l` holds if and only if `(phi k)^[n] p` is a periodic point with exact minimal period l."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "`Erdos697.hasDensity_δ` is a `@[category API]` helper lemma stating the defining specification of `Erdos697.δ m α` (which is defined via `Classical.epsilon`), proved directly from `Classical.epsilon_spec (density_exists m α)`. For every `m : ℕ` and `α : ℝ`, the set of qualifying divisors `d ≡ 1 [MOD m]` with `1 < d < exp (m ^ α)` is finite (and empty when `m = 0`), so the set of multiples is periodic and always has a unique natural density (`Set.HasDensity`). The lemma is mathematically sound, accurately documented, and consistent with `Erdos697.δ`, `Erdos697.density_exists`, and the problem formulation on erdosproblems.com/697."
+    }
+]

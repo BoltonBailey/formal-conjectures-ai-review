@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Corollary 1.6 of Gowers–Green–Manners–Tao [GGMT25] (arXiv:2311.05762): there exist absolute constants c, C > 0 such that for every 1-bounded f : F_2^n -> C and every 0 < delta <= 1 (corresponding to 1/K) with ||f||_{U^3} >= delta, there is a quadratic polynomial P of total degree <= 2 over F_2 with `phaseCorrelation 2 n f P >= c * delta^C`, where `ZMod.stdAddChar (-P(x)) = (-1)^{P(x)}`. `@[category research solved]` is accurate."
+    }
+]

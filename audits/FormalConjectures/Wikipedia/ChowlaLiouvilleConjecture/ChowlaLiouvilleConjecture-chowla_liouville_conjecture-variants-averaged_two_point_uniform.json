@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulates the uniform two-point averaged Chowla theorem from Matomäki–Radziwiłł–Tao [MRT15, Theorem 1.1]: for any `H : ℕ → ℕ` with `H N → ∞` and `H N ≤ N` eventually, `(1 / H N) ∑_{h=1}^{H N} |∑_{n=1}^N λ(n)λ(n+h)| / N → 0` as `N → ∞`. This follows directly from the `k = 2` single-shift-averaged quantitative bound `O((log log H)/(log H) + 1/(log N)^{1/3000})` for `10 ≤ H ≤ N`. Correctly tagged `@[category research solved]`."
+    }
+]

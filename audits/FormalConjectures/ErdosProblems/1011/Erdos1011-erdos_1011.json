@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős Problem #1011 as stated on erdosproblems.com/1011: `thresholds r n` is the set of natural numbers `m` such that every `SimpleGraph (Fin n)` with at least `m` edges and chromatic number at least `r` contains a triangle (`¬ G.CliqueFree 3`), and `IsLeast (thresholds r n) (erdos_1011.answer r n)` uniquely characterizes the minimal threshold `f_r(n)` following the `@[question value]` convention. The `@[category research open]` tag accurately reflects the open status of the general problem."
+    }
+]

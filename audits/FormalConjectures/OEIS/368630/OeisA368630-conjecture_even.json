@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Paul D. Hanna's conjecture on OEIS A368630 that a(2n) ≡ 1 (mod 2) for all n ≥ 0. Using Int.emod with modulus 2, a (2 * n) % 2 = 1 is equivalent to a(2n) ≡ 1 (mod 2), and @[category research solved] matches the cited proof."
+    }
+]

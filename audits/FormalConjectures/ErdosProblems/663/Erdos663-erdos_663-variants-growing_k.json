@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 5,
+        "explanation": "Compared against erdosproblems.com/663 (and related summaries of Erdős's 1979/1997 papers on q(n,k)). While the Lean statement faithfully translates the docstring (\"q(n, k(n)) < (1 + o(1)) log n whenever k(n) = o(log n) and k(n) >= 2 eventually\"), it is tagged `@[category research open]` even though the stated theorem is provably false by an elementary CRT + pigeonhole + PNT argument. Specifically, for large X, let k = floor(X^{1/2}), M = prod_{k < p <= X} p (log M = (1+o(1))X), and S = {x in [0, M-1] : x mod p in {0,...,k-1} for all primes k < p <= X}. By CRT, |S| = k^{pi(X) - pi(k)}, so log |S| = (1/2 + o(1))X. Thinning S to a subset S' with minimum spacing N_0 = floor(e^{0.01 X}) yields |S'| >= |S|/N_0 = e^{(0.49+o(1))X}; by pigeonhole, there exist x_j < x_{j+1} in S' with N_0 <= m := x_{j+1} - x_j < M/(|S'|-1) = e^{(0.51+o(1))X}. Setting n = m - k and K = 2k - 1, every prime p <= X divides prod_{i=1}^K (n+i) (trivially for p <= K, and for K < p <= X since x_{j+1} - x_j = b_p - a_p (mod p) with |b_p - a_p| <= k-1 gives p | (n+i) for i = k - (b_p - a_p) in [1, K]). Hence q(n, K) > X > 1.92 log n while K <= 22 sqrt(log n) and n -> infinity as X -> infinity. Thus k*(n) = max(2, floor(22 sqrt(log n))) satisfies k*(n) >= 2 and k*(n) = o(log n), yet q(n, k*(n)) >= q(n, K) > 1.92 log n for infinitely many n, disproving the theorem (more generally, k(n) = Theta((log n)^alpha) for 0 < alpha < 1 gives limsup q(n, k(n))/log n >= 1/(1-alpha); plausibility requires k(n) = (log n)^{o(1)})."
+    }
+]

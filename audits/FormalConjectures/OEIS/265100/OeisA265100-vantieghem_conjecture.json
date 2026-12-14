@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Vantieghem's conjecture as stated in OEIS A265100: for all `n > 8`, `catalan (2 ^ n - 1) % 3 = 0`. The bound `n > 8` is sharp (since `2^8 = 100111_3` has no digit 2), there is no subtraction underflow, and the problem is genuinely open (by Conjecture 5 it implies Erdős's open conjecture that `2^n` has a base-3 digit 2 for all `n > 8`), so `@[category research open]` is accurate."
+    }
+]

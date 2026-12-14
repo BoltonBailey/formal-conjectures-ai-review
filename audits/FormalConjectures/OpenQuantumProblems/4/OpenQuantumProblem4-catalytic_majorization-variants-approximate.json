@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Brandão, Horodecki, Ng, Oppenheim, and Wehner (2015, arXiv:1305.5278, Appendix B, Proposition 5): for arbitrary probability vectors `p, q : Fin d → ℝ` (including when both have zero entries), `p` can be approximated arbitrarily closely in `ℓ¹` by probability vectors `p'` with `CatalyticallyMajorized p' q` iff `klimeshFnEReal r p ≤ klimeshFnEReal r q` for all `r : ℝ`. The approximation direction (`p'` majorized by `q`) matches the paper's target-state approximation under noisy/catalytic operations, and no `hzero` hypothesis is needed because `p` can be perturbed into the strictly positive interior whenever `q` has a zero entry. Category `research solved` is accurate."
+    }
+]

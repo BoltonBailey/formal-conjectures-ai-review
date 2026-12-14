@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Proved API lemma correctly stating that g(2 * a) = 2 * g(a) whenever 2 ∣ a, following from φ(2 * a) = 2 * φ(a) for even a. Consistent with the definition of g and its docstring."
+    }
+]

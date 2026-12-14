@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Theorem 5.1 of Marcoux and Zhang (J. Funct. Anal. 280, 2021): there exist `n > 0`, `k > 0`, and (non-normal) matrices `A, B ∈ M_n(ℂ)` such that `orbitDist (amplify k A) (amplify k B) < orbitDist A B`. Category `research solved` is accurate."
+    }
+]

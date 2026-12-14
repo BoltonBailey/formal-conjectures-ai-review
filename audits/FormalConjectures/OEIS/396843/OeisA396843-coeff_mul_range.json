@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states and proves the Cauchy product coefficient formula for `PowerSeries ℤ` over `Finset.range (n + 1)`."
+    }
+]

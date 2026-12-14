@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the k = 4 case of Bondy's 1980 longest-cycle conjecture (Conjecture 1 of arXiv:2606.03696 by Ma, Ning, and Zhao), which holds for all finite orders n by combining Fan (1990) with Theorem 6.1 of arXiv:2606.03696 (and has a verified Lean 4 proof in PALOMAR-2026-12-05-000066). The hypotheses `IsKConnected G 4` (`4 < |V|` and removing fewer than 4 vertices leaves a connected graph), `((Fintype.card V : ℝ) + 12) / 5 ≤ G.minDegree` (matching (n + k(k-1))/(k+1) for k = 4), `C.IsCycle` with `C.length = G.circumference` (longest cycle), and `P.IsPath` in `G.induce (offWalk C)` (a path in G - V(C)) with conclusion `P.support.length + 1 ≤ 4` (at most k - 1 = 3 vertices) match the mathematical statement and `@[category research solved]` status."
+    }
+]

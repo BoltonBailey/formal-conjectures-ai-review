@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Faithfully formalizes the first open problem in Section 3 of Angsuman Das, \"A Family of Iterated Maps on Natural Numbers\" (arXiv:2312.06629, Experimental Mathematics 33(4), 2024): for every m, there exists k ≥ 1 such that φ_k on integers ≥ 2 has more than m distinct loops. The definitions `phi` and `loops` accurately represent φ_k and its distinct cycles on {x ∈ ℕ | x ≥ 2} (properly excluding 0 and 1), and `0 < k` matches k ∈ ℕ_{≥ 1}."
+    }
+]

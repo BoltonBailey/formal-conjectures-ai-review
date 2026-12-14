@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated statement of Abdollahi's theorem (A. Abdollahi, J. Algebra 312(2), 2007, 876–879). For a non-abelian group `G`, `commutator G ≤ Subgroup.center G` is equivalent to having nilpotency class 2, and the conclusion accurately states the existence of a non-inner automorphism of exact order `p`. Status `@[category research solved]` is accurate."
+    }
+]

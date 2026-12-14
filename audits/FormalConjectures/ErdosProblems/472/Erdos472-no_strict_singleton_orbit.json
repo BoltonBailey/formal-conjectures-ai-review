@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes and proves the elementary fact that a singleton seed ($m = 1$) cannot be extended under the strict-history rule (`includeLast = false`), since at stage `k = 0` (`1 ≤ 0 + 1`) there is no index `i : ℕ` satisfying `Allowed false i 0` (`i < 0`). Complete proof with no `sorry`."
+    }
+]

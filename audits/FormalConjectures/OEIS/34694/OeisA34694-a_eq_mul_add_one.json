@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and fully proved API lemma stating `a n = n * OeisA34693.a n + 1` for `0 < n`. The positivity hypothesis `hn : 0 < n` is necessary (at `n = 0`, `a 0 = 0 ≠ 1`) and the identity matches the OEIS A034694 formula relating A034694 and A034693."
+    }
+]

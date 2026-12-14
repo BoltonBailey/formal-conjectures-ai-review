@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the negative answer to Part 2 of Erdős Problem 1118 (erdosproblems.com/1118; Hayman [Ha74] Problem 2.40; resolved by Gol'dberg [Go79b] via the case $T = [m, \\infty)$). Follows the `@[question]` convention by stating the negation `¬ P`, and `volume (superlevelSet f c) < ⊤` automatically forces $c > 0$ for non-constant entire $f$, avoiding trivial $c \\le 0$ edge cases. Matches `@[category research solved]`."
+    }
+]

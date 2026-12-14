@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Hopf–Pannwitz theorem [HoPa34] (also cited on erdosproblems.com/132): the diameter `Metric.diam (P : Set ℝ²)` of any nonempty finite planar point set P occurs as the distance between at most |P| unordered pairs of distinct points (which also holds trivially for |P| = 1, 2). Category `@[category research solved]` is accurate."
+    }
+]

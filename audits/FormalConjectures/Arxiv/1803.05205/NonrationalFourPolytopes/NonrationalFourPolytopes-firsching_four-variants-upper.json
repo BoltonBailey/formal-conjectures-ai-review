@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open upper-bound question variant of Firsching's Question 4 (arXiv:1803.05205) given the known 15-vertex nonrational 4-polytope: ∃ n ≤ 14, n ∈ vertexCounts asks whether a nonrational 4-polytope exists with at most 14 vertices, matching the @[category research open, question] convention."
+    }
+]

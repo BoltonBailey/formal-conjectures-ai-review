@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Jeffery's Conjecture 1 from OEIS A265100: every block number `n` (`1 ≤ n ∧ catalan n % 3 = 0 ∧ catalan (n - 1) % 3 ≠ 0`) appears in the sequence `a i = 9 * b i + 5` for some `i ≥ 1`, where `b i` is the 1-indexed OEIS A005836 sequence of numbers with no base-3 digit 2 (verified on `oeis.org`). Category `@[category research solved]` is accurate (follows from Deutsch & Sagan 2006 / Alter & Kubota 1973 / Conjecture 5)."
+    }
+]

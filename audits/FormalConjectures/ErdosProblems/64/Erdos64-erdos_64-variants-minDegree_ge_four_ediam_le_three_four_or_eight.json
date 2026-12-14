@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Temeller's theorem [Te26] (also formally verified in Lean 4 at PALOMAR-2026-11-28-000017) that every finite simple graph with minimum degree at least 4 and diameter at most 3 contains a 4-cycle or an 8-cycle. In Mathlib, `G.minDegree = 0` on the empty graph, so `G.minDegree ≥ 4` excludes the empty graph and enforces degree ≥ 4 at every vertex; `G.ediam ≤ 3` (in `ℕ∞`) accurately encodes connectivity and diameter ≤ 3 (since disconnected nonempty graphs have `ediam = ⊤`); and `c.IsCycle` with `c.length = 4 ∨ c.length = 8` accurately captures a simple 4-cycle or 8-cycle. The `@[category research solved]` tag matches the cited sources."
+    }
+]

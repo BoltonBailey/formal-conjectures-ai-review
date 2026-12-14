@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the negative resolution by Lee, Pohoata, and Zhu (arXiv:2607.05374) of the question from Conlon et al. (2015) asking whether `F_2(n) = n^{1/2 - o(1)}`. Since `F 2 n > 0` for `n ≥ 1`, existence of `o = o(1)` with `F 2 n = n^{1/2 - o(n)}` eventually is equivalent to `log(F 2 n) / log n → 1/2`, and the negated statement matches the `@[category research solved, question]` convention for a negatively answered question."
+    }
+]

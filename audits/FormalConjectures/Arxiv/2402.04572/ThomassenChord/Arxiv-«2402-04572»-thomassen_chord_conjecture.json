@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Conjecture 1 (Thomassen's chord conjecture, 1976) in arXiv:2402.04572 (\"A conjecture implying Thomassen's chord conjecture in graph theory\" by Xingzhi Zhan). Uses `IsKConnected G 3` (standard 3-connectivity requiring |V| > 3), `G.circumference` (sSup of cycle lengths, equal to max for finite graphs with a cycle), and `C.IsChord e` (an edge of G between vertices of C not in C.edges). The open status matches."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correct and proved API lemma showing `Admissible k n` matches the source definition from erdosproblems.com/451 and [Er79d]: `n > 2k` and no prime `p ∈ (k, 2k)` divides `∏_{1 ≤ i ≤ k} (n - i)`."
+    }
+]

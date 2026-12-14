@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open problem from Vincent Conitzer's arXiv:2610.08796 (\"Open problem: Computing Bayes-Nash equilibrium in simple security games\", §1). `GameInput` and `GameInput.Valid` accurately capture a target set of size |T| > 0, resource count r ≤ |T|, attacker types with a rational prior distribution summing to 1, defender payoffs u_1^0(t) ≤ u_1^1(t), and attacker payoffs u_2^1(θ, t) ≤ u_2^0(θ, t), encoded in binary via `BitstringEncoding`. Representing the defender's mixed strategy by marginal coverage probabilities c ∈ [0,1]^T with ∑ c_t = r is polynomial-time equivalent to a sparse mixture over size-r subsets, and `IsBayesNash` characterizes both attacker best responses and defender optimality over the hypersimplex exactly. Since every two-player finite game with rational payoffs admits a rational equilibrium (and `Valid` is poly-time decidable), `exists_isPolyTime_bayesNash` accurately captures the existence of a deterministic polynomial-time algorithm for computing an exact Bayes–Nash equilibrium."
+    }
+]

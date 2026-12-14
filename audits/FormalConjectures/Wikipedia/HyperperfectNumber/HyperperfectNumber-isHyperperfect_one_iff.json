@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved without sorry. For n : ℕ, IsHyperperfect 1 n requires 1 < n and n = 1 + 1 * ((∑ d ∈ n.properDivisors, d) - 1), which matches Mathlib's Nat.Perfect n (since 0 and 1 are neither 1-hyperperfect nor perfect, and for n ≥ 2 we have 1 ∈ n.properDivisors so the natural subtraction does not underflow). Matches the standard definition on Wikipedia: Hyperperfect number."
+    }
+]

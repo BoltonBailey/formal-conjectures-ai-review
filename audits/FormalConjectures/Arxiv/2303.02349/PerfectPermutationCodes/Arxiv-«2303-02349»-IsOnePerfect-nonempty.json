@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Basic API lemma stating that any 1-perfect permutation code `C` is nonempty, since the identity permutation `1 : Equiv.Perm (Fin n)` must be covered by some codeword in `C`. Correctly formulated and proved from `IsOnePerfect`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Written on the Wall II Conjecture 213 (E. DeLaViña, Graffiti.pc): for a finite simple connected graph G on n > 1 vertices, if 2 + lm(Gᶜ) ≤ γ₂(Gᶜ), then G has a Hamiltonian path. All custom definitions (IsTwoDominating, twoDominationNumber, sortedDegrees, sortedDegree, lowerMedianDegree) accurately capture the 2-domination number γ₂ and the standard lower median d_{⌈n/2⌉} of the nondecreasing degree sequence (with no Nat subtraction or indexing issues for n > 1), Gᶜ is the graph complement, and Walk.IsHamiltonian captures a Hamiltonian path. The @[category research solved] tag matches the Lean 4 proof registered in Palomar (PALOMAR-2026-11-23-000036 / jirichmel/wowii-213-proof)."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states the fixed-`H`-threshold consequence of Matomäki–Radziwiłł–Tao [MRT15, Theorem 1.1] for `k = 2`: for every `ε > 0`, eventually in `H` and then eventually in `N`, `(1/H) ∑_{h=1}^H |∑_{n=1}^N λ(n)λ(n+h)| / N < ε`. The docstring accurately notes that this is weaker than the uniform scale-growing bound in `averaged_two_point_uniform`. Correctly tagged `@[category research solved]`."
+    }
+]

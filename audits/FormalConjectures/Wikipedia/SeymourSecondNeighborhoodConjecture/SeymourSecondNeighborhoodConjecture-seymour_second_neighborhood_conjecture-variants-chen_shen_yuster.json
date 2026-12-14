@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the constant-factor result of Chen, Shen, and Yuster (2003) (\"Second neighborhood via first neighborhood in digraphs\", Ann. Comb. 7, pp. 15–20): every finite nonempty oriented graph has a vertex v with γ · |N⁺(v)| ≤ |N⁺⁺(v)|, where γ ≈ 0.657298 is the unique (and positive) real root of 2x³ + x² - 1 = 0. Category @[category research solved] is accurate."
+    }
+]

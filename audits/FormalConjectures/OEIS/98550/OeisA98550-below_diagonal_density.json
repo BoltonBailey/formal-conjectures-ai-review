@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research open]` conjecture. Matches OEIS A098550 (the Yellowstone permutation, `a(1)=1, a(2)=2, a(3)=3`, and for `n ≥ 4` the least unused positive integer with `gcd(a(n), a(n-2)) > 1` and `gcd(a(n), a(n-1)) = 1`) and Jon Perry's Conjecture 6 on https://oeis.org/A098550: \"The value of |{k=1,..,n: a(k)<=k}|/n tends to 1/2.\" Both `a` and `belowDiagonalCount` use the official 1-based indexing (`Finset.Icc 1 n`) and include fixed points (`a k ≤ k`), and the limit is accurately formalized via `Filter.Tendsto ... Filter.atTop (nhds (1 / 2 : ℝ))`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes part 3 of Erdős Problem 778 (erdosproblems.com/778, citing Guy 1983) using the @[question value] convention: determines the set {n | AliceWinsStar n} of n for which Alice wins the alternating 1-vs-1 maximum-degree game on K_n (where Alice wins iff Δ(red) > Δ(blue)), equating it to erdos_778.parts.iii.answer := sorry. Matches the open status and upstream question-value conventions."
+    }
+]

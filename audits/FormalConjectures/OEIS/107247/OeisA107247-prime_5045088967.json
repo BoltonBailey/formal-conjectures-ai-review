@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "`OeisA107247.prime_5045088967` is a self-contained `@[category API]` private helper lemma stating `Nat.Prime 5045088967`, completely proved without `sorry` via kernel-checked trial division by odd integers up to `Nat.sqrt 5045088967 = 71028`. It is mathematically accurate, uses standard Mathlib `Nat.Prime`, and supports `known_prime_and_semiprimes` (proving `a 27 = 71 * 5045088967` is semiprime, matching OEIS A107247)."
+    }
+]

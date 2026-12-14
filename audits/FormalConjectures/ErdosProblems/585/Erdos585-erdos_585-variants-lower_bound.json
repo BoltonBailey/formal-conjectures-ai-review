@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Ω(n log log n) lower bound attributed to Pyber, Rödl, and Szemerédi [PRS95] (as cited on erdosproblems.com/585 and in [CJMM24]): their construction of n-vertex graphs with Ω(n log log n) edges and no 4-regular subgraph avoids two edge-disjoint cycles on the same vertex set (whose union is 4-regular). Using `∀ᶠ n : ℕ in atTop` avoids small-n log domain issues, and `@[category research solved]` matches the literature."
+    }
+]

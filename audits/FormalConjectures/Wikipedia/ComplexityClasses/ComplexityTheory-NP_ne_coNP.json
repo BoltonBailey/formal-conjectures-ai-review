@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Wikipedia's \"co-NP\" article: NP ≠ co-NP is stated as an open research conjecture (`@[category research open]`). `NP` is defined via polynomial-time TM2 verifiers with polynomially bounded certificates (matching Arora–Barak Def. 2.1, using linear-overhead `BitstringEncoding`), and `coNP` is defined as `{ L | Lᶜ ∈ NP }` using pointwise Boolean complement on `DecisionProblem = List Bool → Bool`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the `r = 2` case of Erdős Problem #1011 (Mantel's / Turán's theorem) as `IsLeast (thresholds 2 n) (n ^ 2 / 4 + 1)` for `2 ≤ n` (the hypothesis `2 ≤ n` properly excludes `n = 0, 1` where no graph has chromatic number at least 2 and the least threshold is 0). The theorem is completely proved in the file and `@[category textbook]` is appropriate."
+    }
+]

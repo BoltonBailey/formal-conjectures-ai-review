@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the refutation of Written on the Wall II (Graffiti.pc) Conjecture 255, which claims γ_t(G) ≥ 2|C| / max_e |N(e)| for connected graphs (with at least two vertices so that edges and total dominating sets exist). Matches the cited source and Palomar entry PALOMAR-2026-11-27-000011: `maxEdgeNeighborhood`, `SimpleGraph.center`, and `SimpleGraph.totalDominationNumber` match the standard definitions, the statement is properly negated as a disproved conjecture, and `[category research solved]` is appropriate."
+    }
+]

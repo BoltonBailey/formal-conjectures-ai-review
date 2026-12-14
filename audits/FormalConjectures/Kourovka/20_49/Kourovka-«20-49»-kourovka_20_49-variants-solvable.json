@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the solved soluble/solvable case noted in Problem 20.49 of The Kourovka Notebook (arXiv:1401.0300): every finite solvable group contains a 2-generated subgroup with the same exponent. Uses `Group.IsSolvable G` appropriately and is correctly tagged `@[category research solved]`."
+    }
+]

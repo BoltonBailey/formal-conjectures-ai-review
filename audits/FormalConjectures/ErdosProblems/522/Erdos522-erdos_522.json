@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches erdosproblems.com/522: for an i.i.d. sequence of coefficients uniform on {-1, 1} ⊆ ℂ (modeled via KacCoefficients with iIndepFun and pdf.IsUniform wrt Measure.count), c.polynomial n is ∑_{k=0}^n ε_k z^k, c.numRootsInUnitDisk n counts its roots with multiplicity in Metric.closedBall 0 1 = {z ∈ ℂ : |z| ≤ 1}, and the theorem asserts that (2 * R_n : ℝ) / n → 1 with probability 1 (which is equivalent to almost sure convergence since the event is null-measurable). The @[category research solved, question] annotation and affirmative statement match the 2026 resolution of Erdős Problem #522."
+    }
+]

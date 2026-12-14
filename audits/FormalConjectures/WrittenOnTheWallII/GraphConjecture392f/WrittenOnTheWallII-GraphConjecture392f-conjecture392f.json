@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "The Lean statement faithfully formalizes Written on the Wall II (WOWII) Conjecture 392f as confirmed via Palomar Registry (PALOMAR-2026-12-12-000003) and Avon Labs: for any finite connected simple graph G on n > 2 vertices, γ_2(G) ≤ μ(G) + μ(G[N(A_2)]) + |{v : |N(v) ∩ N(A_δ)| = 1}|. The custom definitions `SimpleGraph.kDominationNumber` (in `Domination.lean`) and `SimpleGraph.matchingNumber` (in `Matching.lean`) accurately capture γ_2 and μ. Minor issue (severity 2): while the WOWII register still lists Conjecture 392f as open (matching `@[category research open]`), a Lean 4–verified refutation of Graffiti.pc Conjectures 392e and 392f for general connected graphs (\"Subdivided Bipartite Branches Refute Two Matching Bounds for 2-Domination\", Avon Labs, 28 November 2026) has been published/submitted, and unlike `GraphConjecture392e.lean`, this file does not note the pending counterexample in its documentation."
+    }
+]

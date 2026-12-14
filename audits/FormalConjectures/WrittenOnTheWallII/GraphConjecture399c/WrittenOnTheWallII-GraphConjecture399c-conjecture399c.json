@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "The Lean statement faithfully formalizes Written on the Wall II (WOWII) Conjecture 399c: for a finite simple connected graph G on n > 2 vertices, G.kDominationNumber 2 accurately defines the 2-domination number γ_2(G), WP = max {1 ≤ k ≤ n : k + d_k ≤ n} (using the non-decreasing degreeSequence G) is mathematically identical to the Welsh–Powell bound WP(Ḡ) = max_{1 ≤ k ≤ n} min(k, (n - 1 - d_k) + 1), M is the set of vertices minimizing local open-neighborhood independence indepNeighborsCard G v = α(G[N(v)]), and the inequality is properly elaborated in ℝ. However, the @[category research open] tag is now outdated: Conjecture 399c was disproved in Lean 4 by Lucas Daniel Flowers (recorded in the Palomar Registry and lucasflowers.com) via an 11-vertex, 31-edge connected counterexample (graph6 `JoZfnjtrwC?`), which has degree sequence [1, 3, 3, 6, 7, 7, 7, 7, 7, 7, 7], WP(Ḡ) = 4, |M| = 1, and γ_2(G) = 5 > 14/3 = (2/3)·4 + 2·1."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Frame–Stewart conjecture as stated in Abhiram Menon, \"On the Optimal General Solution to the Multi-Peg Tower of Hanoi\" (arXiv:2505.12941, §2, Definitions 1–2 and eq. (1)). `LegalMove` and `transferLengths` accurately capture single-disk legal moves and valid full-tower transfers, `frameStewart` accurately implements the recurrence $M_{\\mathrm{FS}}(p,0)=0$, $M_{\\mathrm{FS}}(p,1)=1$, $M_{\\mathrm{FS}}(3,n)=2^n-1$, and $M_{\\mathrm{FS}}(p,n)=\\min_{1 \\le t < n}(2 M_{\\mathrm{FS}}(p,t) + M_{\\mathrm{FS}}(p-1, n-t))$ for $p \\ge 4, n \\ge 2$, and `IsLeast (transferLengths n s t) (frameStewart p n)` for $p \\ge 3, n \\ge 1, s \\ne t$ matches the open conjecture (solved for $p=3,4$, open for $p \\ge 5$)."
+    }
+]

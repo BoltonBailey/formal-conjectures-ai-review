@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős's lower-bound conjecture in [Er79d] and erdosproblems.com/451 that `n_k > k^d` for every constant `d > 0` and all sufficiently large `k`. The `@[category research solved]` tag accurately reflects that van Doorn and Tang [vDTa26] (arXiv:2606.19863) proved this superpolynomial lower bound."
+    }
+]

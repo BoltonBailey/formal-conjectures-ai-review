@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained proved helper lemma (`@[category API]`) stating that for any formal power series `L : ℚ⟦X⟧` with `constantCoeff L = 0`, the `n`-th coefficient of `subst L (exp ℚ)` equals `∑ d ∈ Finset.range (n + 1), (1 / (d.factorial : ℚ)) * coeff n (L ^ d)`. This is mathematically accurate (since `L^d` has order at least `d`, so `[X^n](L^d) = 0` for `d > n`) and verified by its Lean proof in the file."
+    }
+]

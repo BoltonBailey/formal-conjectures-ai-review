@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Problem 3 (odd primes part) from Borwein, Borwein, Borwein, and Girgensohn (1996), §4, asking for a Giuga sequence consisting solely of odd primes. Matches `@[category research open, question]` as the odd-primes case remains open."
+    }
+]

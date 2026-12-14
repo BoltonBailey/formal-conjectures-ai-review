@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained and proved `@[category API]` lemma translating a decomposition `IsSumOfPRankOne (crossing F n) r s` into a swap-matrix splitting `swapMat F n = B + C` with `B.rank ≤ r` and `(realign C).rank ≤ s`. Definitions of `swapMat` and `realign` match the matrix formulation in Singh (Arth-Singh/crossing-lower-bounds), and the statement is mathematically sound and fully verified."
+    }
+]

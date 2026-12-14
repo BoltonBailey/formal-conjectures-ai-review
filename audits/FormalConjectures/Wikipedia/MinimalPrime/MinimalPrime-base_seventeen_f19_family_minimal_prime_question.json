@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated against Bright–Devillers–Shallit (2016) and Wikipedia's \"Minimal prime (recreational mathematics)\" article. The expression `15 * 17 ^ (k + 1) + 17 ^ k + ∑ i ∈ Finset.range k, 9 * 17 ^ i` accurately represents the base-17 family `F1{9}` (digits `15, 1` followed by `k` copies of `9`), and since every proper digit subsequence outside `F1{9}` is composite or ≤ 1 (e.g., `9^m` is divisible by 9, `F9^m` by 3, `19^m` is even for odd `m` and factors as `(5·17^(m/2) - 3)(5·17^(m/2) + 3)/16` for even `m ≥ 2`, and `F1 = 256`), existence of a minimal prime in this family is equivalent to existence of a prime in `F1{9}`. `@[category research open, question]` follows upstream conventions."
+    }
+]

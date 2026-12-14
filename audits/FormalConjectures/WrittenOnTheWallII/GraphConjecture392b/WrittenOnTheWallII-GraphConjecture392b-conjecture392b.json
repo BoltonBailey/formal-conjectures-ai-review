@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The statement of `WrittenOnTheWallII.GraphConjecture392b.conjecture392b` accurately formalizes Written on the Wall II (Graffiti.pc) Conjecture 392b, as verified against the Palomar Registry entry (`PALOMAR-2026-11-28-000048`), Tomás Correia's formalization summary, and Wolfram MathWorld's entry on the Domination Number. For a finite simple connected graph $G$ with `2 < Fintype.card α`, `G.kDominationNumber 2` correctly defines $\\gamma_2(G)$ (via `SimpleGraph.IsKDominating` in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean`), `Ad` is the set of vertices of minimum degree (well-defined since `α` is nonempty), `A2` is the set of vertices of degree 2, `X` is the set of vertices having exactly one neighbor of degree 2, and `(G.induce (↑Adᶜ : Set α)).matchingNumber` (from `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Matching.lean`) correctly computes $\\mu(G[V - A_d])$, including when `Adᶜ` is empty (where the empty subgraph yields `0`). The `@[category research solved]` tag and Palomar formal proof reference accurately reflect Tomás Correia's Lean 4 proof (`PALOMAR-2026-11-28-000048`)."
+    }
+]

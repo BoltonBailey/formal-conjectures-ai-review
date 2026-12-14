@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research open]` conjecture matching Wikipedia (Cramér's conjecture) and Daniel Shanks (1964), *On maximal gaps between successive primes*, which conjecture $G(x) \\sim (\\log x)^2$ as $x \\to \\infty$. Here `sup_primeGap x` defines $\\max_{p_n < x} g_n$, which is asymptotically equivalent to $\\max_{p_n \\le x} g_n$ since $G_<(x) \\le G_\\le(x) \\le G_<(x + 1)$ and $(\\log(x + 1))^2 \\sim (\\log x)^2$. The conjecture remains open."
+    }
+]

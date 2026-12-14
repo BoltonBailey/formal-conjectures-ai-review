@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved API helper lemma: if `p ^ k ∣ a!`, then taking the singleton `s = {a}` witnesses `Achievable a p k`. Consistent with the local definition of `Achievable`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Brauer's k(B) conjecture as stated on Wikipedia (Brauer's k(B) conjecture) and in Brauer (1946, 1956) / Isaacs (1976, Ch. 15). `IsPBlock` correctly characterizes p-blocks via Osima's idempotent criterion over the localization of the algebraic integers at a maximal ideal containing p, and `IsDefectGroup` correctly characterizes defect subgroups via Brauer's defect-class criterion (Sylow p-subgroups of C_G(x) for x with non-vanishing block idempotent coefficient and central character value modulo the maximal ideal). Status `research open` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős's asymptotic theorem for `d ≥ 4` (erdosproblems.com/223; Swanepoel arXiv:0707.0213 §1.2): `extremal d n / n^2 → (p - 1) / (2p)` as `n → ∞`, where `p = ⌊d/2⌋` is properly computed via `ℕ` division before casting to `ℝ` in `coefficient d`. Status `@[category research solved]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open conjecture (cited from Wikipedia \"Thabit number\" and OEIS A002235/A007505) that there are infinitely many Thabit primes 3 * 2^n - 1. Because thabitNumber is strictly increasing (hence injective) on ℕ, {n : ℕ | (thabitNumber n).Prime}.Infinite is equivalent to the infinitude of Thabit primes, and @[category research open] accurately reflects its open status."
+    }
+]

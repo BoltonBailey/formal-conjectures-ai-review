@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Matches the multiplicative persistence conjecture as stated in arXiv:2110.04263 (Brier, Clavier, Gutsche, and Naccache, \"The Multiplicative Persistence Conjecture Is True for Odd Targets\") and OEIS A003001: every natural number reaches a single base-10 digit (< 10) after at most 11 iterations of the digit-product map. The helper `digitProduct` properly handles `0 ↦ 0` (avoiding the empty-list product `1` from `Nat.digits 10 0`), single digits are fixed points, and the conjecture remains open (`@[category research open]`)."
+    }
+]

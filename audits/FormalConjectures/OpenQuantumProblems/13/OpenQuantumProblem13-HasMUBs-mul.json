@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` theorem with a complete proof. Given `HasMUBs d k` and `HasMUBs e k`, it constructs a `k`-element mutually unbiased family in dimension `d * e` by pairwise tensoring the two families via `tensorBasis` and applying `IsUnbiased.tensorBasis`. The statement and docstring accurately reflect the standard tensor-product property of MUBs (`μ(d * e) ≥ min(μ(d), μ(e))`)."
+    }
+]

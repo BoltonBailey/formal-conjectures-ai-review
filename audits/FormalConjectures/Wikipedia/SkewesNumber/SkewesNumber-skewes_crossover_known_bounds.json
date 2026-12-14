@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the cited unconditional lower and upper bounds on the first Skewes crossover: Büthe (2015/2018, arXiv:1511.02032) proved π(x) < li(x) for all 2 ≤ x ≤ 10^19, and Saouter–Trudgian–Demichel (2015) proved a positive region for π(x) - li(x) near e^{727.95133} (strictly below e^{727.95134}). The fraction `72795134 / 100000` is elaborated in `ℝ` as the argument to `Real.exp`, and `Real.logIntegral` matches li(x) on [2, ∞). Appropriately tagged `@[category research solved]`."
+    }
+]

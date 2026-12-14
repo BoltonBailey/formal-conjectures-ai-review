@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the result of Hurley, de Joannis de Verclos, and Kang [HJK22] (\"An improved procedure for colouring graphs of bounded local density\", Adv. Comb. 2022, arXiv:2007.07874) that every finite graph of sufficiently large maximum degree Δ has strong chromatic index at most 1.772Δ². The @[category research solved] tag is accurate."
+    }
+]

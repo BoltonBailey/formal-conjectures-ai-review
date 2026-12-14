@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Faithfully formalizes Written on the Wall II (E. DeLaViña, Graffiti.pc) Conjecture 402: for a finite simple connected graph G on n > 2 vertices, γ₂(G) ≤ 2 · (isolates(G[A_δ]) + |{v : |N(v) ∩ A_Δ| = 1}| + γ_t(G)). All definitions match standard graph theory and WOWII: `SimpleGraph.kDominationNumber 2` and `SimpleGraph.totalDominationNumber` in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean` are well-defined (`sInf` over nonempty sets since `G` is connected with `n > 2`, hence has no isolated vertices), `Ad` and `AD` correctly capture the minimum- and maximum-degree vertex sets, `Ad.filter (fun v => ∀ u ∈ Ad, ¬ G.Adj v u)` counts isolates of `G[A_δ]`, and `AD.filter (G.Adj v)` is `N(v) ∩ A_Δ`. Note that although listed as open in WOWII (matching `@[category research open]`), the conjecture is in fact false (disproved in 2026 with counterexamples starting at n = 11 and an infinite family where RHS = 8 while γ₂ grows unboundedly)."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open question from Esther Notik, 'Golomb rulers with real marks: the real and integer optima agree up to ten marks' (arXiv:2611.22656v3), asking whether $G_{\\mathbb R}(n) = G_{\\mathbb Z}(n)$ for all $n \\ge 1$ (proved for $n \\le 10$ in the paper). `IsRuler` matches Definition 1 over $\\mathbb R$ and standard normalized Golomb rulers over $\\mathbb Z$; since $G_{\\mathbb R}(n) \\le G_{\\mathbb Z}(n)$ holds unconditionally and $G_{\\mathbb Z}(n)$ is attained, the stated existence of an integer ruler of length at most $x(\\text{last})$ for every real ruler $x$ is mathematically equivalent to $G_{\\mathbb R}(n) = G_{\\mathbb Z}(n)$ for all $n = k + 1 \\ge 1$. Appropriately tagged `@[category research open, question]`."
+    }
+]

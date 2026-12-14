@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Littlewood's (1914) theorem that π(x) - li(x) changes sign infinitely often, as cited on Wikipedia's \"Skewes's number\" page. `Real.logIntegral` in `FormalConjecturesForMathlib/Analysis/SpecialFunctions/LogIntegral.lean` accurately defines the Cauchy principal-value logarithmic integral for x ≥ 2, `Nat.primeCounting` counts primes ≤ n, and both integer sets being infinite is equivalent to the real-variable sign-change result. Appropriately tagged `@[category research solved]`."
+    }
+]

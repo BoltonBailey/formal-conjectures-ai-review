@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Proved `@[category API]` lemma deriving `2 ≤ m`, `m + 1 ≤ n`, `n ≠ 3`, and `n ≠ 5` from `AreConsecutiveColossallyAbundant m n`. Mathematically sound and consistent with the file's definitions."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma relating `count (periodicSet X) N` to `Nat.count` over `N + 1` by accounting for `0`; mathematically correct and proved."
+    }
+]
