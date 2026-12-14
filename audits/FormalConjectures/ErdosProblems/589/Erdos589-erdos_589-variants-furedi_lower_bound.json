@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and matches erdosproblems.com/589 and Füredi (1991), \"Maximal independent subsets in Steiner systems and in planar sets\" (SIAM J. Discrete Math. 4(2), 196–199), which proves `g(n) ≫ √(n log n)`. The definition of `g` via `NonCollinearFor 4` and `NonCollinearFor 3` in `ℝ²` accurately captures the problem, and `(fun n => √(n * log n)) =O[atTop] g` faithfully expresses `√(n log n) ≪ g(n)`."
+    }
+]

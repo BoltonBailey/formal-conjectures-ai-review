@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 5,
+        "explanation": "The Lean statement (`SideTuple`, `halfSurfaceArea`, `IsAdmissible`, `IsMinimizer`, `1 ≤ n`, `2 ≤ k`, `∃!`) faithfully captures the question left open by Rotgé and Tenenbaum in *On integral boxes of minimal surface* (arXiv:2602.02349, Introduction, following eq. (1.1)). However, the question has since been disproved (Robert Smith, Nov 2026): for `n = 3232819590` (`2 * 3 * 5 * 7^3 * 11 * 13^4`) and `k = 3`, both `(1183, 1617, 1690)` and `(1274, 1365, 1859)` are distinct admissible minimizers achieving the minimum `halfSurfaceArea = 6644911`. Under `formal-conjectures` conventions, a negatively answered `@[question]` must be tagged `@[category research solved]` and negated (`¬ (...)`); as currently stated, the theorem is false and unprovable."
+    }
+]

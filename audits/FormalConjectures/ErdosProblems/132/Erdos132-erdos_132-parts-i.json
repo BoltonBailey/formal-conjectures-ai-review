@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes part (i) of Erdős Problem #132 (erdosproblems.com/132): for any planar set P of n ≥ 5 points, there are at least 2 distinct distances occurring between at least 1 and at most n unordered pairs of points. `distanceMultiplicity` accurately counts unordered pairs via `P.offDiag.filter (...).card / 2`, `lowMultiplicityDistances P` is finite so `.ncard` gives its exact cardinality, the `5 ≤ P.card` restriction matches [Er84c] (ruling out the n=4 counterexample), and `@[category research open, question]` matches its open status."
+    }
+]

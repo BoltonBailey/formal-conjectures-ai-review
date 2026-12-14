@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the negation of Written on the Wall II (Graffiti.pc) Conjecture 401a (DeLaViña, 2010), which claims that for every connected simple graph G on n > 2 vertices, γ₂(G) ≤ 1 + ⌊T_max / disp_avg⌋, where γ₂(G) is the 2-domination number (verified via `SimpleGraph.kDominationNumber 2` in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean`), T_max is the maximum total distance ∑_w d(v, w), and disp_avg is the average over vertices of the number of distinct degrees among a vertex's neighbors. Because G is connected with n > 2, every vertex has positive degree and disparity ≥ 1, avoiding division by zero. The `@[category research solved]` tag and negated statement accurately reflect that the conjecture has been refuted (e.g., Zixuan He, doi:10.5281/zenodo.24665964)."
+    }
+]

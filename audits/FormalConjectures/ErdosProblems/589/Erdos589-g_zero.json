@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated API lemma (and already proved in the file). From `g_le 0` we have `g 0 ≤ 0`, hence `g 0 = 0`, which matches the intended definition for the empty point set."
+    }
+]

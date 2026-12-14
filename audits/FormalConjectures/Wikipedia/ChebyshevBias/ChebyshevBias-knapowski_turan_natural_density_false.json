@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Matches Kaczorowski's 1995 conditional refutation of the Knapowski–Turán (1962) conjecture that `{n : ℕ | π(n; 4, 3) > π(n; 4, 1)}` has natural density 1 under GRH for `L(s, χ₄)` (as cited in Wikipedia and Kaczorowski 1995, *Analysis* 15, 159–171). The hypothesis `hGRH` accurately states GRH for the Dirichlet L-function of the non-principal character modulo 4 (`ZMod.χ₄`), `Set.HasDensity` defines standard natural density on `ℕ`, and `@[category research solved]` is accurate."
+    }
+]

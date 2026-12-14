@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Pillai's (1929) theorem V(x) = o(x) as cited on erdosproblems.com/416: V =o[atTop] id is the standard Mathlib formulation of V(x) = o(x) as x → ∞, and @[category research solved] is appropriate."
+    }
+]

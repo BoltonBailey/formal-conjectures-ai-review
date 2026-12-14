@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Malekshahian and Spiro (arXiv:2410.18304, Theorem 1): the set of n for which Bob wins Clique(n) has lower natural density at least 3/4. Verified Set.lowerDensity in FormalConjecturesForMathlib/Data/Set/Density.lean computes the standard lower natural density liminf |S ∩ [0, b)| / b. Matches the statement and @[category research solved] status."
+    }
+]

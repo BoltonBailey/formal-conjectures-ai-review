@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open question (noted on Wikipedia's \"Skewes's number\" page) of whether any crossover π(n) > li(n) occurs before the known crossing region near e^{727.95133}, using the explicitly documented threshold e^{727.95132} (`Real.exp (72795132 / 100000)` in `ℝ`) lying strictly below that region, with `≤` negating the crossover inequality `li(n) < π(n)`. Appropriately tagged `@[category research open, question]`."
+    }
+]

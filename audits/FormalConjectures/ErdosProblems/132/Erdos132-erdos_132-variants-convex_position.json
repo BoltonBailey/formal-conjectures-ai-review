@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Theorem 1.2 of Clemen, Dumitrescu, and Liu [CDL25] (arXiv:2505.04283, cited on erdosproblems.com/132): every set P of n ≥ 5 points in ℝ² in convex position determines at least 2 low-multiplicity distances. `ConvexIndep (P : Set ℝ²)` (defined in `FormalConjecturesForMathlib/Geometry/2d.lean` as `∀ a ∈ S, a ∉ convexHull ℝ (S \\ {a})`) accurately captures strictly convex position (every point is a vertex of the convex hull), and `@[category research solved]` is accurate."
+    }
+]

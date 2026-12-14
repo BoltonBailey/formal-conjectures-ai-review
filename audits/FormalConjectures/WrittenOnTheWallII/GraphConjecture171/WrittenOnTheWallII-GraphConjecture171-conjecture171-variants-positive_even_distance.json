@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the variant of Written on the Wall II Conjecture 171 under the strictly positive even-distance convention (`distEvenPos`, counting vertices w with 0 < dist(v, w) and Even (dist(v, w))). Matches the source and the PALOMAR-2026-11-28-000009 disproof (the same 399-vertex tree gives max distEvenPos = 215 and (215 - 1)/(62/17) = 1819/31 > 58 = L_s(T)), with appropriate negation and `@[category research solved]` tag."
+    }
+]

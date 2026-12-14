@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Paul D. Hanna's 2010 integrality conjecture for OEIS A181082 (https://oeis.org/A181082): the coefficients a(m) of exp(sum_{n >= 1} [sum_{k=0}^n C(n,k)^(n+k) x^k] x^n/n) are all integers (exists z : Z, a m = z). The definitions hannaLog, hannaExp, and a faithfully encode the formal power series over Q (verified by unit tests a_0..a_4), and the @[category research solved] tag matches the cited formal proof registered at Palomar Registry entry PALOMAR-2026-11-17-000018."
+    }
+]

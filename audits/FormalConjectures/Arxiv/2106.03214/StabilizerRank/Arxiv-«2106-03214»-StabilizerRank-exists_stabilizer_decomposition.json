@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category API]` helper lemma (and already proved in the file) establishing that every function `BitVector n → ℂ` admits a finite stabilizer decomposition (via the computational basis stabilizer functions). Consistent with the file's definitions of `IsStabilizerFunction` and `HasStabilizerDecomposition`."
+    }
+]

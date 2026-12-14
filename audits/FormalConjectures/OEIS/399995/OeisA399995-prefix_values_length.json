@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The API lemma correctly states and proves that `prefixValues n` has length `n + 1`, matching its definition and docstring (the first `n + 1` official terms of OEIS A399995)."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Camera's sharpness result [Ca77] (cited in Hayman–Lingham [HaLi18, Update 2.40] and erdosproblems.com/1118): for any non-decreasing $\\varphi$ that is eventually positive with $\\int_R^\\infty r / \\varphi(r)\\,dr < \\infty$ (properly correcting the obvious divergence typo in [HaLi18] and documenting it), there exists a non-constant entire function $f$ bounded outside a set of finite area with $\\log\\log M(r, f) < \\varphi(r)$ for large $r$ (any constant factor in $\\varphi$ can be absorbed by scaling $\\varphi$). Matches `@[category research solved]`."
+    }
+]

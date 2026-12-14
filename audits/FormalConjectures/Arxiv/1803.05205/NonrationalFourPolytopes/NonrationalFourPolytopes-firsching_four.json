@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Question 4 of Firsching (arXiv:1803.05205): \"What is the smallest n, such that there is a non-rational 4-polytope with n vertices?\". IsVertexSet properly requires full-dimensionality (affineSpan = ⊤) and irredundancy (extremePoints = V), Faces captures the poset of nonempty faces via IsExposed (equivalent to the full face lattice up to adjoining the unique bottom element ∅, since every face of a polytope is exposed), and IsLeast vertexCounts firsching_four.answer matches the open @[question value] convention."
+    }
+]

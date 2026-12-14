@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes `f_5(22) = 73`, `f_5(23) = 81`, and `f_5(24) = 89` as `IsLeast (thresholds 5 22) 73 ∧ IsLeast (thresholds 5 23) 81 ∧ IsLeast (thresholds 5 24) 89`, matching Goedgebeur's [Go20] complete enumeration (and proved in the file from `five_upper` and the verified lower-bound witnesses in `five_lower`). The `@[category research solved]` tag is accurate."
+    }
+]

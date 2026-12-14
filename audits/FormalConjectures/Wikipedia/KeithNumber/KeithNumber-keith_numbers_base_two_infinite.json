@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved `@[category textbook]` theorem matching the known result (e.g., Wikipedia / Klazar–Luca 2007) that infinitely many base-2 Keith numbers exist, witnessed here by `2^(r+1)` for all `r : ℕ`. The base-`b` definition `IsKeithNumberBase` properly excludes single-digit integers (`b ≤ N`) and uses most-significant-digit-first order via `(Nat.digits b N).reverse`."
+    }
+]

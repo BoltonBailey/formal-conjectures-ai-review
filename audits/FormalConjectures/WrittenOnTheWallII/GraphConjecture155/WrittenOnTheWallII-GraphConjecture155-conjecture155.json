@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The formalization accurately states the negation of Written on the Wall II (Graffiti.pc) Conjecture 155, which is disproved (refuted by a 16-vertex counterexample as documented in PALOMAR-2026-11-28-000013 and takumayellow/math-autoresearch p0010_wowii_ls_lower_bounds). All supporting definitions (`centerFinset`, `radialCircle`, `radialCircleOrders`, and `SimpleGraph.Ls` in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/SpanningTree.lean`) match the intended graph invariants on finite nontrivial connected simple graphs: `G.radius` is finite so `G.dist v w = G.radius.toNat` coincides with distance equal to the radius, `Ls G` computes the maximum number of degree-1 vertices over spanning trees of `G`, and `[Nontrivial V]` properly excludes the degenerate 1-vertex graph $K_1$. The `@[category research solved]` tag and negated statement match the refuted status."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the intended (forest-excluding) version of Erdős Problem 575 from erdosproblems.com/575 (Erdős–Simonovits bipartite compactness conjecture, with IsCyclicFamily excluding forests as noted by Yuval Wigderson). Uses Finset ((n : ℕ) × SimpleGraph (Fin n)), Mathlib's SimpleGraph.Free, SimpleGraph.IsBipartite, SimpleGraph.IsAcyclic, and SimpleGraph.extremalNumber, and standard atTop asymptotic control. Correctly negated under @[question] and marked @[category research solved] following the 2026 disproof (OpenAI / PALOMAR-2026-10-06-000004)."
+    }
+]

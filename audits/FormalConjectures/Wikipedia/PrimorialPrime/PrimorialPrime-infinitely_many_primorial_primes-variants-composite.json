@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open problem (Wikipedia \"Primorial prime\" / \"Euclid number\") asking whether infinitely many integers of the form p_n# ± 1 are composite, taking the union over both signs with `Nat.Composite m` (`1 < m ∧ ¬m.Prime`) and avoiding `Nat` subtraction via `m + 1 = Nat.kthPrimorial n`. Matches `@[category research open, question]`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Banthia's bound $Y(x) \\ll x^2 / (\\log x)^{2 + 1/8}$ from [Ban26] (*A logarithmic gain for unrestricted prime coverings*, `github.com/anotb/erdos-687-log-gain`, Palomar Registry `PALOMAR-2026-12-04-000091`). `Y x` is defined as `sSup {y : ℕ | Green46.IsCoveredByResidues x y}`, which is the exact maximum length $y$ of an interval $[1, y]$ coverable by one residue class modulo each prime $p \\le x$ (nonempty since $0$ is in the set and bounded by `primorial x`), and the `=O[atTop]` statement matches the claimed asymptotic bound and `@[category research solved]` status."
+    }
+]

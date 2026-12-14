@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Theorem 1.7 of Katona, Soltész, and Varga [KSV18] (Discrete Math. 341 (2018), 221-231; arXiv:1604.02746), which proves that every minimally 1-tough graph on n vertices has a vertex of degree at most n/3 + 1."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the open conjecture stated in OEIS A401848 (\"For every integer k >= 2, the orbit starting at k eventually reaches 2\" under `x -> x^(omega(x) - 1) + 1`). For all `x >= 2`, `x.primeFactors.card >= 1` so truncated subtraction in `ℕ` is exact and `step x >= 2` preserves the domain, making `∃ m : ℕ, step^[m] k = 2` an exact match."
+    }
+]

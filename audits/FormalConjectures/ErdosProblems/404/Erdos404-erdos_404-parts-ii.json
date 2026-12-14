@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 3,
+        "explanation": "Compared against Erdős Problem #404 (erdosproblems.com/404; Erdős–Graham 1980, p. 79), which asks: \"If f(a, p) is the greatest such k, how does this function behave?\" The domain (`ℕ+` for `a ≥ 1`, `Nat.Primes` for prime `p`) and codomain (`ℕ∞`, allowing unbounded exponents) of `f` are correctly modeled, and the open status and `@[question value]` pattern follow upstream conventions. However, there is a discrepancy between the source's open-ended qualitative/asymptotic question (\"how does this function behave?\") and the formalization `(fun a p => f a p) = erdos_404.parts.ii.answer`, which asks for an exact extensional function equality for `f` rather than asymptotic or behavioral bounds."
+    }
+]

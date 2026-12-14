@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Theorem 1 of Singh (\"Lower Bounds for Naslund's Crossing Problem\", Arth-Singh/crossing-lower-bounds): for any field F and n ≥ 3, every splitting S_n = B + C satisfies 4n ≤ 3(rank B + rank R(C)), using natural-number multiplication to avoid integer-division truncation. Category `research solved` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the liminf statement in Conjecture 8 of Andrew Fiori, \"The Least Prime in Arithmetic an Progression\" (arXiv:2404.02329): liminf_{n → ∞} P(n) / (φ(n) log(n) log(φ(n))) = 1. Although `Filter.liminf` is taken in `ℝ` rather than `EReal`, because `wagstaffRatio n ≥ 0` eventually (so the set of eventual lower bounds is nonempty) and the target value `1 ≠ 0` (ruling out divergence to +∞ whose `sSup` in `ℝ` would be `0`), the statement is equivalent to the `EReal` liminf being 1. `@[category research open]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Proposition 1.1 of Conlon, Fox, Gasarch, Harris, Ulrich, and Zbarsky (SIAM J. Discrete Math. 2015, arXiv:1401.6734), which proves `F_d(n) ≫_d n^{1/(3d-3)} (log n)^{1/3 - 2/(3d-3)}` for `d ≥ 2`. Real division and subtraction are used throughout, and `f =O[atTop] (F d ·)` accurately expresses `F_d(n) = Ω_d(f(n))`."
+    }
+]

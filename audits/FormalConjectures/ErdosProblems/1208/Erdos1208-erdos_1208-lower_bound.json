@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the combined lower bound `F_d(n) ≫_d n^{1/(3d-3)}` for all `d ≥ 2`, following from Conlon et al. (2015) for `d ≥ 3` (where the log exponent is nonnegative) and Clemen, Führer, and Roche-Newton (arXiv:2606.05841, Theorem 1) for `d = 2`."
+    }
+]

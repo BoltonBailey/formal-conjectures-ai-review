@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Gurvits and Barnum [GB02, Corollary 3] (Phys. Rev. A 66, 062311, arXiv:quant-ph/0204159): any bipartite density matrix on C^N ⊗ C^M with purity Tr(ρ^2) ≤ 1/(NM - 1) is separable, and hence absolutely separable by unitary invariance of purity. Edge cases N = 0 or M = 0 (vacuous via `IsDensityMatrix`) and N = M = 1 (vacuous via `1 / 0 = 0` in Lean while purity is 1) do not break validity; `@[category research solved]` is accurate."
+    }
+]

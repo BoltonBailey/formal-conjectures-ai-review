@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches erdosproblems.com/37 and Ruzsa [Ru87]. The question asks whether a lacunary set A ⊂ ℕ can be an essential component (with respect to Schnirelmann density); since the answer is no (disproved by Ruzsa 1987), the @[question] statement is appropriately negated (¬ ∃ a, StrictMono a ∧ IsLacunary a ∧ (Set.range a).IsEssentialComponent) and tagged @[category research solved]. Both custom definitions IsLacunary (∃ c > 1, ∀ᶠ k, c * a k < a (k + 1)) and Set.IsEssentialComponent (using the standard Schnirelmann sumset (A ∪ {0}) + (B ∪ {0}) with Mathlib's schnirelmannDensity) are faithful to the mathematical definitions."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open conjecture from OEIS A054767 and Wagstaff (1996) that for every prime p, the least positive period a(p) of the Bell numbers modulo p equals (p^p - 1)/(p - 1). Since the Bell numbers modulo any prime p are purely periodic (with period (p^p - 1)/(p - 1) > 0), the set {k | 0 < k ∧ ∀ m, b p (m + k) = b p m} is nonempty and sInf on ℕ returns the exact least positive period. Natural number arithmetic for (p ^ p - 1) / (p - 1) is exact for all primes p ≥ 2 (including p = 2, where a(2) = 3), and @[category research open] matches the known open status of the problem."
+    }
+]

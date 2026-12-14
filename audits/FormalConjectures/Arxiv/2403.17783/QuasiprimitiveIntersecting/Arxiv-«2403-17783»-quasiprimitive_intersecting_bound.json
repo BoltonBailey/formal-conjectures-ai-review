@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Conjecture 1.4 (and the conjecture in the abstract) of Li, Pantangi, Song, and Xie (arXiv:2403.17783, \"Intersecting subsets in finite permutation groups\"), which conjectures that there exists an absolute constant C such that every intersecting subset S of a finite quasiprimitive permutation group G ≤ Sym(Ω) satisfies |S| ≤ C |G_ω| |Ω|^{1/2}. Both custom definitions `IsQuasiprimitive` and `IsIntersecting` accurately match the standard definitions in the paper (and left vs. right permutation action gives the same intersecting condition). Quantifying over `Ω : Type` with `[Finite Ω] [Nonempty Ω]` captures all finite permutation groups up to isomorphism, `S.ncard` and `Nat.card` are exact since `Ω` and `G` are finite, and the trivial `|Ω| = 1` case only forces `C ≥ 1` without affecting the existence of `C`. The `@[category research open]` tag matches the open status of the conjecture."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the k(GV) theorem solved by Gluck, Magaard, Riese, and Schmid (2004, J. Algebra 279, 694–719) and summarized on Wikipedia: for a prime p, a finite elementary abelian p-group V (finite CommGroup of exponent dividing p), and a finite p'-group G acting faithfully on V via φ : G →* MulAut V, the number of conjugacy classes of V ⋊[φ] G is at most |V|. Edge cases (|V| = 1 or |G| = 1) hold, and status `research solved` is accurate."
+    }
+]

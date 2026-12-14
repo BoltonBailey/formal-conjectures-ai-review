@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open conjecture (cited from Wikipedia \"Untouchable number\", OEIS A005114, and Guy's Section B10) that 5 is the unique odd untouchable number: for every odd natural number m, `m.IsUntouchable ↔ m = 5`. Edge cases for small odd numbers (1, 3, 5, 7) behave as expected under `Nat.IsUntouchable`, and `@[category research open]` accurately reflects its unsolved status."
+    }
+]

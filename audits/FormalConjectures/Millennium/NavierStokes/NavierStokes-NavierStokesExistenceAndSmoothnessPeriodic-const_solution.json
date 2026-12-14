@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma (proved without `sorry`) verifying that in the absence of forcing (`f = 0`), a constant velocity `v(x, t) = c` and constant pressure `p(x, t) = p₀` form a global smooth 1-periodic Navier–Stokes solution with constant initial velocity `u₀(x) = c`. The statement, docstring, and proof are mathematically accurate and consistent with `NavierStokesExistenceAndSmoothnessPeriodic`."
+    }
+]

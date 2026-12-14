@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma characterizing membership in `sumParts s = List.range' 3 (s / 2 - 2)`. For all `s x : ℕ`, `x ∈ List.range' 3 (s / 2 - 2)` holds iff `3 ≤ x ∧ x ≤ s / 2` (and is empty for `s < 6`), which is equivalent to `3 ≤ x ∧ x ≤ s - x`. The statement is mathematically correct, proved in Lean, and consistent with `sumParts` and its docstring."
+    }
+]

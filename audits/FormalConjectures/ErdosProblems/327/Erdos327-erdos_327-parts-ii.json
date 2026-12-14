@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 5,
+        "explanation": "Compared against erdosproblems.com/327, Erdős–Graham (1980), and Will Sawin's preprint 'Sets of unit fractions without two members whose average is a unit fraction' (arXiv:2607.15419, July 2026). While Admissible2 and Question2 faithfully formalize the original question ('if a + b ∤ 2ab for distinct a, b ∈ A ⊆ {1,...,N}, must |A| = o(N)?'), Will Sawin disproved this question by proving there exists c > 0 such that for all sufficiently large N there is an Admissible2 subset A ⊆ {1,...,N} of size > cN (i.e. PositiveDensity2, hence ¬ Question2). Because the theorem is tagged @[category research open] and states Question2 un-negated rather than @[category research solved] with ¬ Question2 (per formal-conjectures @[question] conventions for negative answers), the stated proposition is false/unprovable instead of the true resolved statement."
+    }
+]

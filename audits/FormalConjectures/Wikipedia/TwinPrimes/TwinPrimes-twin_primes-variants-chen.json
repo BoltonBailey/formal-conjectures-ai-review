@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Chen's Theorem II (Chen 1973, Sci. Sinica 16; also referenced on the Twin Prime / Chen's theorem Wikipedia pages) for h = 2: there are infinitely many primes p such that p + 2 is either prime or a semiprime (product of two primes q * r). Uses standard Mathlib `Prime` on `ℕ` and `Set.Infinite`, with the appropriate `@[category research solved]` tag."
+    }
+]

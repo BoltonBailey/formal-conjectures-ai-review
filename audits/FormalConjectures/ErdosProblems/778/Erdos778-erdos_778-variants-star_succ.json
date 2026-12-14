@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Malekshahian and Spiro (arXiv:2410.18304, Propositions 9 and 10): if Alice wins the maximum-degree game Star(n) for some n ≥ 3, then Bob wins Star(n + 1) and Star(n + 2). The lower bound 3 ≤ n is sharp (Alice wins for both n = 2 and n = 3). Matches the statement and @[category research solved] status."
+    }
+]

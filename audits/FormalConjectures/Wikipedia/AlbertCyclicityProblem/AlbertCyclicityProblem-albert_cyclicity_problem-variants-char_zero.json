@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the characteristic-zero specialization of Albert's cyclicity problem (`[CharZero K]` added to `albert_cyclicity_problem`), which is also open (for all primes $p \\ge 5$). The docstring transparently notes that this variant is not stated separately on Wikipedia and cites [GS17], and the `@[category research open, question]` attributes are appropriate."
+    }
+]

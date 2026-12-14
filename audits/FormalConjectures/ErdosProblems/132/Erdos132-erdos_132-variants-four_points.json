@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the n = 4 counterexample (two unit equilateral triangles glued along an edge, giving 5 pairs at distance 1 and 1 pair at distance √3, hence only 1 low-multiplicity distance) noted in the literature on Erdős Problem #132 (erdosproblems.com/132, [CDL25]) to justify the n ≥ 5 hypothesis. Category `@[category research solved]` is accurate."
+    }
+]

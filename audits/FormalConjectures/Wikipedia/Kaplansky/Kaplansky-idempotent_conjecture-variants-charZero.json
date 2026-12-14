@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the characteristic-zero Kaplansky idempotent conjecture over every commutative integral domain R of characteristic zero for any torsion-free group G (expressed via `∀ g : G, IsOfFinOrder g → g = 1`, which is equivalent to `Monoid.IsTorsionFree G`). Matches Wikipedia's Kaplansky's conjectures article and the cited Lean 4 proof in [OAI26b] (`OAI.TorsionFreeBass.torsion_free_corollary` in `openai/math`), and the `@[category research solved]` tag is accurate."
+    }
+]

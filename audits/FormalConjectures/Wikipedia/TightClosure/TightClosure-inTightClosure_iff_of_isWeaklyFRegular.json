@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved API lemma: in a weakly F-regular ring (where I^* \\subseteq I for every ideal I), x \\in I^* iff x \\in I, matching the definition in [HH90] and Wikipedia's Tight closure article."
+    }
+]

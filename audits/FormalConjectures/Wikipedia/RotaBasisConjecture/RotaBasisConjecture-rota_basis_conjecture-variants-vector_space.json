@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the vector space formulation of Rota's basis conjecture on Wikipedia and in [HR94] (Conjecture 4), allowing repeated vectors across bases and arbitrary fields. For `n ≥ 1`, `Module.finrank K V = n` ensures `FiniteDimensional K V` of dimension `n` so `LinearIndependent K` on `Fin n → V` is equivalent to being a basis; for `n = 0` the statement holds vacuously even if `V` is infinite-dimensional. Permuting each row by `σ i : Equiv.Perm (Fin n)` so each column is linearly independent captures the conjecture accurately, and `@[category research open]` is correct."
+    }
+]

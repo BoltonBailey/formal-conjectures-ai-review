@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches erdosproblems.com/792: `f n` is well-defined via `sSup` (nonempty since `0` is achieved by `∅`, bounded above by `n`) as the maximal size of a guaranteed sum-free subset `B ⊆ A` for any `A : Finset ℤ` of cardinality `n`, where `IsSumFree` forbids `a + b = c` including `a = b` (confirmed by the test lemmas `f_one`, `not_isSumFree_one_two`, and `isSumFree_one_three`). Since `f(n) = n/3 + o(n)` is known (Erdős 1965; Eberhard–Green–Manners 2014; Bedert 2025 showed `f(n) ≥ n/3 + c log log n`), formalizing \"Estimate f(n)\" as `(fun n : ℕ => (f n : ℝ) - n / 3) =Θ[atTop] erdos_792.answer` with `@[category research open, question value]` follows the repository conventions and accurately captures the open problem."
+    }
+]

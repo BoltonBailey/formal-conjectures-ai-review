@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Corollary 3.5 of Marcoux, Sarkowicz, and Zhang (arXiv:2508.13834) and Palomar Registry entry PALOMAR-2026-12-07-000053: for any `0 < n`, `0 < k`, and self-adjoint (`IsSelfAdjoint`) `n × n` complex matrices `A, B`, `k`-fold amplification preserves `orbitDist`. Category `research solved` is accurate."
+    }
+]

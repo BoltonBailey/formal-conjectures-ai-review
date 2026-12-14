@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the Lovász–Saks log-rank conjecture [LS88] (as stated on Wikipedia: Log-rank conjecture) that there exist universal constants $C > 0$ and $c > 0$ such that $D(f) \\le C (\\log_2 \\operatorname{rank}_{\\mathbb{R}}(M_f))^c + C$ for every finite two-party Boolean function $f$. Edge cases $\\operatorname{rank}_{\\mathbb{R}}(M_f) \\in \\{0, 1\\}$ are properly handled since `0 ^ c = 0` for `c > 0` and $D(f) \\le 2 \\le C$. The conjecture remains open, so `@[category research open]` is appropriate."
+    }
+]

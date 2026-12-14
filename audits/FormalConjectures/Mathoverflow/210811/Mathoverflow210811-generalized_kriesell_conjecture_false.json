@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the disproof by Zheng and Sun [ZhSu24] (Discrete Math. 347 (2024), 113982; see also Hasanvand [Ha25], arXiv:2505.08131) of the generalized Kriesell conjecture of Katona and Varga [KaVa18] (arXiv:1802.00055), which conjectured that for every t > 0 every minimally t-tough graph has a vertex of degree ⌈2t⌉. Quantifying over t : ℝ in the negated universal is equivalent to t : ℚ since any counterexample graph forces t to be rational."
+    }
+]

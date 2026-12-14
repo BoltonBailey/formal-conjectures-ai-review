@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and fully proved `@[category API]` lemma. The left-hand side matches the `n = 1` specialization of `Schanuel.schanuel_conjecture` (`cexp` being notation for `Complex.exp`), and the right-hand side accurately states the Hermite–Lindemann theorem (for every nonzero algebraic complex number `z`, `Complex.exp z` is transcendental over `ℚ`), consistent with the cited reference (Waldschmidt's survey on Schanuel's conjecture)."
+    }
+]

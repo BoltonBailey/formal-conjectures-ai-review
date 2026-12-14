@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Proved `@[category API]` lemma showing that any integer `m > 2` with `2 * σ 1 m ≤ 3 * m` cannot be colossally abundant (since `k = 2` strictly beats `m` for every `ε > 0`). Mathematically sound and consistent with `IsColossallyAbundant`."
+    }
+]

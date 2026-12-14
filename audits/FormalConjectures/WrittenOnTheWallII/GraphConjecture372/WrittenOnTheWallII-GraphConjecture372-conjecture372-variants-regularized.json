@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the division-free regularized variant of WOWII Conjecture 372 from PALOMAR-2026-11-26-000034: for every finite tree T of order at least 2, τ(T) ≤ γ_t(T) * max(1, p(T) - 1). Truncating natural subtraction in T.pathCoverNumber - 1 behaves as intended because max 1 0 = 1 when p(T) = 1 (paths) and p(T) - 1 ≥ 1 when p(T) ≥ 2. All definitions are exact under 2 ≤ Fintype.card α, and the research solved tag is accurate."
+    }
+]

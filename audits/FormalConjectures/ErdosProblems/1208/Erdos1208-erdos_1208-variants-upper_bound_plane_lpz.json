@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Corollary 3 of Lee, Pohoata, and Zhu (arXiv:2607.05374), which proves the existence of an absolute constant `δ > 0` such that `F_2(n) ≪ n^{1/2 - δ}`."
+    }
+]

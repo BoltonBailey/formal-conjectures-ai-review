@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research open]` variant. Because `{n : ℕ | IsMaximalPrimeGapIndex n}` is infinite, `Filter.atTop` on `{n : ℕ // IsMaximalPrimeGapIndex n}` is nontrivial and captures $n \\to \\infty$ along record indices. Since $G(p_n + 1) = g_n$ at every record index $n$, this limit $g_n / (\\log p_n)^2 \\to 1$ is indeed a direct consequence of `shanks_maximal_prime_gap_conjecture` (and matches Shanks's 1964 record-gap formulation $\\log p(g) \\sim \\sqrt{g}$), as accurately documented in the docstring."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and categorized (`@[category research solved]`). `IsSmithNumber 10 n` faithfully captures base-10 Smith numbers (composite `n` whose base-10 digit sum equals the sum of the base-10 digit sums of its prime factors with multiplicity, per Wikipedia and OEIS A006753), and `{n : ℕ | IsSmithNumber 10 n}.Infinite` accurately states McDaniel's 1987 theorem that infinitely many base-10 Smith numbers exist."
+    }
+]

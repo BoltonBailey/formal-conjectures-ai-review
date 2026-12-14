@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open conjecture that there are no nontrivial Collatz cycles. Every nontrivial cycle of `collatzShortcut` (equivalently of `collatzStep`) on positive integers lies in `n > 2` and has a finite minimal period and `m ≥ 1` local minima (with `m = 0` vacuously excluded), so `∀ m n, 2 < n → ¬ IsMCycle m n` is equivalent to the absence of nontrivial cycles. `@[category research open]` is accurate."
+    }
+]

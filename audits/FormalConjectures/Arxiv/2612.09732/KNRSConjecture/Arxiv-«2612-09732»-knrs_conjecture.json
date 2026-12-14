@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "Compared against the cited source arXiv:2612.09732 (\"Some advances on the Kohayakawa–Nagle–Rödl–Schacht conjecture\" by Ruonan Li, Dec 2026) and the standard literature on the KNRS conjecture. The mathematical formalization of `IsLocallyDense`, `IsKNRS`, `SimpleGraph.homDensity`, and `knrs_conjecture` faithfully captures the KNRS conjecture: using `(p / 2) * |U|^2` instead of `p * Nat.choose |U| 2` is asymptotically equivalent for the KNRS property, and omitting an explicit `n ≥ n₀` bound is also equivalent because for `n ≤ 1 / ε` a singleton `U` satisfies `ε * n ≤ 1 = |U|` with `0 < p / 2` edges, automatically forcing `n > 1 / ε`. However, the `@[category research open]` tag is outdated with respect to current mathematical status: in December 2026, Ruonan Li and Chuandong Xu released a preprint (\"Counterexamples to the KNRS Conjecture from Subdivisions of K_4\", hexagon:2612.01621v1, accompanied by a Lean 4 formalization) disproving the KNRS conjecture via a 22-vertex bipartite subdivision of K_4, so the stated theorem is false as written and its status/statement should be updated accordingly."
+    }
+]

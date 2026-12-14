@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Matches Littlewood's 1914 sign-change theorem for Chebyshev's bias modulo 4 (as summarized on Wikipedia's \"Chebyshev's bias\" page and in Rubinstein–Sarnak 1994): `Nat.primeCountingMod n 4 r` counts primes `p ≤ n` with `p ≡ r (mod 4)`, and the conjunction states that both `{n : ℕ | π(n; 4, 1) < π(n; 4, 3)}` and `{n : ℕ | π(n; 4, 3) < π(n; 4, 1)}` are infinite. The `@[category research solved]` tag is accurate."
+    }
+]

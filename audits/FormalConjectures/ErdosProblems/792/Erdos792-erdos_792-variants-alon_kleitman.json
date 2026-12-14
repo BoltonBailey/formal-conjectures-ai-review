@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Alon and Kleitman (1990), Proposition 1.1 (\"Sum-free subsets\", A Tribute to Paul Erdős), which proves every set of `n` nonzero integers contains a sum-free subset of size `> n / 3`, equivalently `n + 1 ≤ 3 * |B|` in `ℕ`. The restriction to positive integers with `3 ≤ A.card` is explicitly noted in the docstring to align with `bourgain`, preserves the mathematical truth and solved status (`@[category research solved]`), and is clearly formulated."
+    }
+]

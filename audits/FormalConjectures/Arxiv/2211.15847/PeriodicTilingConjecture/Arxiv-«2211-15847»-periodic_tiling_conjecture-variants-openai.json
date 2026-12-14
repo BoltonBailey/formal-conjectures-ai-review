@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the combined main theorem of OpenAI's September 2026 Lean proof [OAI26] (`openai/math`, `lean/docs/155.md`): existence of a nonempty finite tile `T ⊆ ℤ³` tiling `ℤ³` with no fully periodic tiling whose unit-cube thickening tiles `ℝ³` a.e. with no Euclidean fully periodic tiling, together with `IsLeast ... 3` establishing that dimension 3 is minimal for lattice counterexamples. Properly marked `@[category research solved]`."
+    }
+]

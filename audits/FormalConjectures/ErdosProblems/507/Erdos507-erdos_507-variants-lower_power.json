@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Compared against erdosproblems.com/507 and the cited OpenAI preprint [OAI26, Theorem 1.1] (\"A power improvement in the Heilbronn triangle lower bound\", Sept 2026), which asserts the existence of constants η, c₁ > 0 such that for all sufficiently large n there exist n points in the unit square with every triangle having area at least c₁ n^{-2+η}. In Lean, `α n` is the supremum of `minTriangleArea S` over non-collinear n-point subsets of the closed unit disk `Metric.closedBall (0 : ℝ²) 1` (which contains a translate of the unit square and is equivalent up to constant scaling; excluding collinear sets does not affect `α n` for n ≥ 3), `minTriangleArea` uses the exact unsigned area via `abs (EuclideanGeometry.triangle_area ...)`, and `α ≫ (fun n ↦ (n : ℝ) ^ (-2 + η))` unfolds to `IsBigO atTop (fun n ↦ (n : ℝ) ^ (-2 + η)) α`, which for nonnegative `α` is equivalent to `∃ c₁ > 0, ∀ᶠ n in atTop, α n ≥ c₁ * n ^ (-2 + η)`. The `@[category research open]` tag is appropriate and clearly documented as reflecting the unrefereed status of [OAI26]."
+    }
+]

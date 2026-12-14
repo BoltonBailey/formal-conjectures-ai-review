@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the $r = 5$ lower bound for Erdős Problem 367 (verified against Palomar entry `PALOMAR-2026-12-09-000004` and erdosproblems.com/367): for every $k \\ge 2$ and $\\varepsilon > 0$, infinitely many $n$ satisfy $\\prod_{n \\le m < n+k} B_5(m) \\ge n^{5/4 - \\varepsilon}$. The definition of `B r n` accurately represents the $r$-full part, the real exponent `(5 : ℝ) / 4 - ε` and `atTop` filter handle all edge cases cleanly, and `@[category research solved]` matches the verified Lean 4 proof."
+    }
+]

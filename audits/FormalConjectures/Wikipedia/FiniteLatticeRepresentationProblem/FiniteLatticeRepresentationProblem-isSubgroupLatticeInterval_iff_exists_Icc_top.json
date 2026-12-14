@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly stated and proved API lemma showing that `IsSubgroupLatticeInterval L` (being order-isomorphic to a subgroup interval `Set.Icc H K` with `H ≤ K` in a finite group `G`) is equivalent to being order-isomorphic to an upper subgroup interval `Set.Icc H ⊤` in a finite group `G`. This is mathematically sound (replacing `G` by `K` and `H` by `H.subgroupOf K`) and consistent with `IsSubgroupLatticeInterval` and Pálfy–Pudlák [PP80]."
+    }
+]

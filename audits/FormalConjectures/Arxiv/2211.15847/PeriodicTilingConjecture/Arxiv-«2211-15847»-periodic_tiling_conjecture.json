@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the negation of the discrete periodic tiling conjecture of Lagarias–Wang [LW96], disproved by Greenfeld–Tao (arXiv:2211.15847) in high dimension and by OpenAI [OAI26] in dimension 3: `Tiles F A` requires `(f, a) ↦ f + a` to be a bijection `F × A → ℤᵈ` (automatically forcing `F` nonempty) and `FullyPeriodic A` requires invariance under a finite-index subgroup of `ℤᵈ`. Properly marked `@[category research solved]`."
+    }
+]

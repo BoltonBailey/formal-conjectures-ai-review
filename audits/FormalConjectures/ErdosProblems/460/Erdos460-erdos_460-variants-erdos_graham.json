@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Erdős–Graham variant of Problem #460 (erdosproblems.com/460; [ErGr80] p. 91), which omits the coprimality test against a_0 = 0 (equivalently setting a_0 = n and requiring gcd(n - a_k, n - a_i) = 1 only for 1 ≤ i < k) and asks whether ∑_{0 < a_i < n} 1/a_i → ∞ as n → ∞. Setting includeZero = false in greedyPrefix/selected/totalSum captures this exactly, and the open status and @[question] convention match the source."
+    }
+]

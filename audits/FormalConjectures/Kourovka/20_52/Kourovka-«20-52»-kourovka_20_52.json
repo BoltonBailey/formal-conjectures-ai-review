@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Kourovka Notebook Problem 20.52 (arXiv:1401.0300v50, posed by D. MacHale): asks whether for every integer m > 0 there exists a finite non-abelian group G of odd order with |G| - k(G) = 16m. The Lean statement quantifies over m : ℕ with m > 0, uses `Nat.card G = Nat.card (ConjClasses G) + 16 * m` (avoiding ℕ subtraction truncation), explicitly includes non-abelianness (`∃ a b : G, a * b ≠ b * a`) and odd order, and uses `@[category research open, question]` appropriately."
+    }
+]

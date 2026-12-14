@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The formalization accurately captures Written on the Wall II Conjecture 377 as stated in the cited WOWII reference and the linked Palomar Registry entry (PALOMAR-2026-11-27-000090). For any finite tree `T` on `n > 2` vertices, `M` is the set of maximum-degree vertices, `(M.filter fun v => ∀ u ∈ M, ¬ T.Adj v u).card` is the number of isolated vertices in the induced subgraph `⟨M⟩`, `((Finset.univ.val.map fun v => T.degree v).sort (· ≤ ·)).getD (Fintype.card α / 2) 0` gives the 0-indexed `⌊n/2⌋`-th entry of the non-decreasing degree sequence (i.e. `d_{⌊n/2⌋ + 1}`, the upper median degree), and `T.totalDominationNumber` (defined in `FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Domination`) is the minimum size of a total dominating set (well-defined since `T` is a tree with `n > 2`, so every vertex has degree ≥ 1). The `@[category research solved]` tag matches the verified Lean 4 proof registered at PALOMAR-2026-11-27-000090."
+    }
+]

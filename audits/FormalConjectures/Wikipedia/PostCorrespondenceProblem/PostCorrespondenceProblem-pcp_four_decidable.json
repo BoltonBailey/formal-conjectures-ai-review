@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 5,
+        "explanation": "The declaration is marked `@[category research open, question]` and asserts `ComputablePred (HasFixedSizePCPSolution 4)`, which is now known to be false: Vesa Halava and Ville Salo (*The Post Correspondence Problem with Four Pairs*, arXiv:2612.09469, Dec 2026) proved—with a machine-checked Lean 4 formalization—that PCP with 4 pairs of binary words is undecidable (`¬ ComputablePred (HasFixedSizePCPSolution 4)`). Per upstream conventions, a `@[question]` answered in the negative must be negated (`¬ P`) and marked `@[category research solved]`; as written, the stated theorem is false/unprovable."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the `G = SO(3)` specialization of Jing and Tran's expansion gap theorem ([JT20], arXiv:2006.01824, Theorem 1.3), as clearly documented in the docstring. For compact `A ⊆ SO(3)`, `A * A` is compact (hence Borel measurable), and the strict inequality `(2 + η) * μ.real A < μ.real (A * A)` for `0 < μ.real A < C` (with `η ≥ 10⁻¹²`) accurately captures the theorem for `SO(3)` (automatically handling the `μ(A^2) = 1` case by taking `C < 1 / (2 + η)`). The `@[category research solved]` tag is appropriate."
+    }
+]

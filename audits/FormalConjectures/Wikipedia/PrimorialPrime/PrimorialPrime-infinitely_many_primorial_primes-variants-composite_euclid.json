@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open problem (Wikipedia \"Euclid number#Unsolved problems\") asking whether infinitely many Euclid numbers p_n# + 1 are composite, using `Nat.Composite` (`1 < m ∧ ¬m.Prime`) and matching the index-set formulation of `EuclidNumbers.infinite_prime_euclid_numbers`. Matches `@[category research open, question]`."
+    }
+]

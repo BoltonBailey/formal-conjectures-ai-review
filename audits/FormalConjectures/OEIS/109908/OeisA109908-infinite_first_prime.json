@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "`OeisA109908.infinite_first_prime` is a proved `@[category API]` lemma about `OeisA109908.a` (which accurately formalizes OEIS A109908, the greatest prime of the form `k(n - k) - 1` for `1 ≤ k ≤ n / 2`, or `0` if none exists). The statement accurately formalizes its docstring: for every `r ≥ 4` and `q > 0`, there are infinitely many `n` with `n ≡ r [MOD q]`, `0 < a n`, `r ≤ n / 2`, `r * (n - r) - 1` prime, and `j * (n - j) - 1` non-prime for all `1 ≤ j < r`. Natural number subtraction does not underflow since `1 ≤ j < r ≤ n / 2`, and the proof is complete without `sorry`."
+    }
+]

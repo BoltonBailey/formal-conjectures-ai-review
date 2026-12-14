@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained @[category API] helper lemma (fully proved without sorry). Correctly formalizes that for any independent set T of G and vertex subset S, |S ∩ T| ≤ α(G[S]), consistent with Mathlib's SimpleGraph.IsIndepSet, SimpleGraph.induce, and SimpleGraph.indepNum, including when S or T is empty."
+    }
+]

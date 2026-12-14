@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Eswarathasan–Levine conjecture that there are infinitely many harmonic primes (primes p ≥ 5 with |J_p| = 3, i.e., J_p = {p - 1, p^2 - p, p^2 - 1}), matching OEIS A092101, Wikipedia (Harmonic number § Arithmetic properties), Boyd (1994), and Eswarathasan & Levine (1991). Because Set.ncard returns 0 for infinite sets, (harmonicNumDivisibleSet p).ncard = 3 implies finiteness and exact cardinality 3. The conjecture remains open, so @[category research open] is accurate."
+    }
+]

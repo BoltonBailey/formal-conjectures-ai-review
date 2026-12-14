@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states and proves that for `3 ≤ e`, the `x^e` coefficient of `series.subst B` vanishes and truncates to `d ∈ Finset.range (e / 2 + 1)`."
+    }
+]

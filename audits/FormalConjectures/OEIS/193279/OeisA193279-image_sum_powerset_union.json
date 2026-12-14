@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma (no external source; uses only standard Mathlib `Finset` definitions). The statement and complete proof correctly formalize that for disjoint finite sets `s, t : Finset ℕ`, the set of subset sums of `s ∪ t` equals the pairwise sumset (`Finset.image₂ (· + ·)`) of the subset sums of `s` and `t`, matching its docstring and supporting `OeisA193279.conjecture`."
+    }
+]

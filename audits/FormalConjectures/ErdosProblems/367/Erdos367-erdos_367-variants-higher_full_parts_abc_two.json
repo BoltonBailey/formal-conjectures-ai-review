@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the $abc$-conditional upper bound for $k = 2$ in Erdős Problem 367 (consistent with de Weger and van de Woestijne, Acta Arith. 90 (1999), Prop. 3.3, and Shorey and Tijdeman (2016), arXiv:1612.05438): assuming `ABC.abc`, for every $r \\ge 2$ and $\\varepsilon > 1/(r-1)$, $\\frac{B_r(n) B_r(n+1)}{n^{1+\\varepsilon}} \\to 0$ as $n \\to \\infty$. The hypothesis `type_of% ABC.abc` correctly invokes `ABC.abc` from `FormalConjectures/Wikipedia/ABC.lean`, `Finset.Ico n (n + 2)` equals `{n, n + 1}`, and `@[category research solved]` is appropriate for a known conditional theorem."
+    }
+]

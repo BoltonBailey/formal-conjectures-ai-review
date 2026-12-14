@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma, proved without sorry, accurately stating that the maximum degree of c5Blowup t is 2t (including the edge case t = 0 where the vertex set is empty and maxDegree = 0)."
+    }
+]

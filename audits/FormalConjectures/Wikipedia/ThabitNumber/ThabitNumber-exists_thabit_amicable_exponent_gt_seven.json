@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open question (Wikipedia \"Thabit number\", Borho 1972, Guy Problem B4) asking whether there exists an exponent n > 7 for which K_{n-1}, K_n, and 9 * 2^(2n - 1) - 1 are simultaneously prime, beyond the three known exponents n = 2, 4, 7. No natural-number subtraction underflow occurs for n > 7, and stating the existence proposition directly with @[category research open, question] follows repository conventions."
+    }
+]

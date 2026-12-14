@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "The Lean statement accurately formalizes Conjecture 1 of Xiu–Fan–Liang (arXiv:1405.4535) and Xu–Xiu–Fan–Liang (arXiv:2409.14409): for all positive integers `I, J`, `IsLeastDGRScope I J N` uniquely characterizes `H(I, J)` (using `IsSidon` on `ℕ`, which is equivalent to distinct positive pairwise differences), and the conjecture asserts that every `H(I, J)`-element set of positive integers contains `I` pairwise disjoint `J`-mark Golomb rulers. However, the `@[category research open]` tag is outdated: the conjecture has been disproved (e.g., Tyler B. Hughes's Lean 4 refutation on palomar-registry.org at `(I, J) = (2, 9)` with `H(2, 9) = 46` and `{1, ..., 47} \\ {2}`, and at `(I, J) = (1, 10)` with `H(1, 10) = 56` and `{1, ..., 58} \\ {3, 56}`, the latter independently verified). Per upstream conventions, a disproved conjecture should be `@[category research solved]` with the statement negated rather than `@[category research open]`."
+    }
+]

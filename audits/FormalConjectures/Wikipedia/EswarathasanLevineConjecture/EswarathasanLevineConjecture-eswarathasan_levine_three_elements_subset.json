@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Eswarathasan and Levine's (1991) theorem that {p - 1, p^2 - p, p^2 - 1} ⊆ J_p for every prime p ≥ 5, matching Wikipedia (Harmonic number § Arithmetic properties), Boyd (1994), and Eswarathasan & Levine (1991). Natural-number subtractions have no underflow for p ≥ 5, and @[category research solved] is appropriate."
+    }
+]

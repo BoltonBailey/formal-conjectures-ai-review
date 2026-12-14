@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Rotkiewicz's (1965) theorem as cited from Wikipedia (Wieferich prime) and Rotkiewicz, Mat. Vesnik 2 (17) (1965), 78–80: if infinitely many Mersenne numbers `M_n = 2^n - 1` are squarefree, then there are infinitely many non-Wieferich primes. Allowing `n : ℕ` (rather than only prime `n`) is mathematically valid (via Zsigmondy primitive prime divisors) and explicitly documented as the stronger form. Category `@[category research solved]` is accurate."
+    }
+]

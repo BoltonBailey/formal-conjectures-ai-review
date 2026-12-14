@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states the ZFC equivalence between the ℵ₁ variant of Erdős Problem 919 (erdosproblems.com/919) and the existence of a graph on ℵ₂ vertices with uncountable chromatic number (`ℵ₀ < G.chromaticCardinal`) all of whose ℵ₁-vertex induced subgraphs have chromatic number ≤ ℵ₀. Both directions hold in ZFC (crossing with an edgeless-within-fibers `ω₁` factor reduces `ℵ₀ < χ(G)` to `χ(G') = ℵ₁` while preserving the `ℵ₁`-subgraph bound, and the row-expansion construction transfers to `ω_ 2 ^ 2`), and `@[category research solved]` is accurate."
+    }
+]

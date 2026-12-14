@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the upper-bound half of the small-order `r = 5` thresholds from Goedgebeur [Go20] (arXiv:1707.07581) and the House of Graphs triangle-free k-chromatic catalogue: since triangle-free 6-chromatic graphs require at least 32 vertices and the maximum edge counts of triangle-free 5-chromatic graphs on 22, 23, and 24 vertices are 72, 80, and 88 respectively, `73 ∈ thresholds 5 22 ∧ 81 ∈ thresholds 5 23 ∧ 89 ∈ thresholds 5 24`. The `@[category research solved]` tag is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma directly proved as `ne_of_gt h.1` from the `0 < n` conjunct of `IsMCycle`. Mathematically and formally correct."
+    }
+]

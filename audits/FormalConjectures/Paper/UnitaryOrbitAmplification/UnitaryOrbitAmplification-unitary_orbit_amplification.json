@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Question 5.4 of Marcoux and Zhang (*On Specht's Theorem in UHF C*-algebras*, J. Funct. Anal. 280, 2021): for all `n ≥ 3`, `k ≥ 2`, and normal matrices `A, B ∈ M_n(ℂ)` (`IsStarNormal`), asks whether `orbitDist (amplify k A) (amplify k B) = orbitDist A B`. Correctly tagged `@[category research open, question]`."
+    }
+]

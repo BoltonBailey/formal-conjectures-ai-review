@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states the standard two-term recurrence a(n + 2) = (n + 1) * (a n + a (n + 1)) for the derangement numbers (OEIS A000166, offset 0), matching Mathlib's `numDerangements` definition (proved by `rfl`)."
+    }
+]

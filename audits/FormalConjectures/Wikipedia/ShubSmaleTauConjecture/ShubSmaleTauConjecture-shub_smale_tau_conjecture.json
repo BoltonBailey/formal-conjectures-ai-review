@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Shub–Smale τ-conjecture (Smale's 4th problem, open; verified against Wikipedia's \"Smale's problems\" and standard formulations from Shub–Smale 1995 and Bürgisser 2000). For every nonzero `f : Polynomial ℤ`, `f.roots.toFinset.card` counts distinct integer roots, `tauComplexity f` is the minimal number of `+`, `-`, `*` operations from `{1, X}` (equivalent up to an additive constant of at most 2 to starting from `{-1, 0, 1, X}`), and `(1 + tauComplexity f) ^ c` matches the standard bound while properly handling `f = X` (where `tauComplexity X = 0` and there is 1 root). The `@[category research open]` tag is appropriate."
+    }
+]

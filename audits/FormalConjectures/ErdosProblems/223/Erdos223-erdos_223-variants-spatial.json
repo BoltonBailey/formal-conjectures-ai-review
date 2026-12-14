@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Vázsonyi's conjecture in `ℝ^3`, proved independently by Grünbaum, Heppes, and Straszewicz (erdosproblems.com/223; Swanepoel arXiv:0707.0213 §1.2): for all `n ≥ 4`, `extremal 3 n = 2 * n - 2`. The `4 ≤ n` hypothesis appropriately excludes `n = 2, 3` and avoids `ℕ` subtraction underflow. Status `@[category research solved]` is accurate."
+    }
+]

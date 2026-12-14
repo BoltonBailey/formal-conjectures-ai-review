@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open problem of determining the smallest Skewes's number (the least integer n ≥ 2 with π(n) > li(n)), matching Wikipedia's \"Skewes's number\" and \"List of unsolved problems in mathematics\" pages. Restricting to integers n ≥ 2 is mathematically equivalent to the infimum over reals x ≥ 2 (since π is a right-continuous step function and li is strictly increasing on [2, ∞)) and stays within the domain where `Real.logIntegral` equals the Cauchy principal value. Follows the `@[category research open, question value]` convention with `IsLeast` and `skewes_number.answer : ℕ`."
+    }
+]

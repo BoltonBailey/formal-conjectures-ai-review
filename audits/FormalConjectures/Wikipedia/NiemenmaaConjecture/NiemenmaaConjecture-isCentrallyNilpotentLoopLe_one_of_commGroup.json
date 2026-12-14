@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (already proved) showing that every commutative group has central nilpotency class at most 1 under `IsCentrallyNilpotentLoopLe`. The inductive definition of `IsCentrallyNilpotentLoopLe` is mathematically equivalent to the standard upper central series definition of central nilpotency of class at most c."
+    }
+]

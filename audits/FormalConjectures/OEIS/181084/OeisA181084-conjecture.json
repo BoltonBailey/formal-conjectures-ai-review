@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Paul D. Hanna's conjecture on OEIS A181084 (https://oeis.org/A181084) that all coefficients of exp(∑_{n≥1} [∑_{k=0}^n C(n,k)^(n+k+1) x^k] x^n/n) are integers. The power series definition matches the OEIS generating function (and verified test values a(0..4) = 1, 1, 2, 10, 92 and log coefficients match A181084), and the `@[category research solved]` tag matches the cited Palomar registry entry PALOMAR-2026-11-17-000018."
+    }
+]

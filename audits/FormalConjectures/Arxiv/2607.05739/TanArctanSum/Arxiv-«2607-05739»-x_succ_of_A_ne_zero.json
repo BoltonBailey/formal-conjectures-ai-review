@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma proved without `sorry`. Correctly states the tangent addition recurrence `x (n + 1) = (x n + (n + 1)) / (1 - (n + 1) * x n)` under the hypothesis `A n ≠ 0`, holding for all `n : ℕ` with `A n ≠ 0` (including `n = 0`) and clearly documented."
+    }
+]

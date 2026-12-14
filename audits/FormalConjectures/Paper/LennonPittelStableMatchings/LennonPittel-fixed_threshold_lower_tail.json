@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized and matches the cited Palomar Registry entry PALOMAR-2026-11-27-000048 (version 2, Bo Cowgill and Will Cook, \"A quantitative lower-tail bound for random stable matchings\"): under `StableMarriage.uniformProfile n` (uniform distribution over all complete strict preference profiles on `Fin n`), `StableMarriage.numStableMatchings p` counts the complete stable matchings $S_n$, the probabilities lie in $[0, 1]$ so `toReal` and `Filter.limsup` over `ℝ` behave without junk values, and the quantified bound $\\exists C, t_0 > 0, \\forall t \\in (0, t_0), \\limsup_{n\\to\\infty} \\Pr(S_n \\le t n \\log n) \\le C t^2 \\log(e/t)$ and `@[category research solved]` attribute match the source exactly."
+    }
+]

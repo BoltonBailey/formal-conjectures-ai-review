@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API helper lemma (already proved in the file without sorry) stating that for every n ≥ 30, the sum of proper divisors of n is either 1 (when n is prime) or at least 6 (when n is composite, since max(p, q) ≥ 6 for n = p*q ≥ 30 with p, q ≥ 2). Mathematically sound, consistent with Mathlib's `Nat.properDivisors`, and appropriately categorized as `@[category API]`."
+    }
+]

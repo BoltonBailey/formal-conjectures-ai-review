@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Boone–Higman theorem (Boone & Higman 1974, Theorem I; Wikipedia 'Word problem for groups'): a finitely generated group `PresentedGroup rels` on `Fin n` has decidable word problem (`ComputablePred` on signed words `List (Fin n × Bool)`) if and only if it embeds into a simple subgroup `H` of a finitely presented group `K` (quantifying `K : Type` is without loss of generality since finitely presented groups are countable, and `IsSimpleGroup` requiring `Nontrivial` handles trivial groups since they embed into any nontrivial finitely presented simple group such as C₂). The `@[category research solved]` tag is accurate."
+    }
+]

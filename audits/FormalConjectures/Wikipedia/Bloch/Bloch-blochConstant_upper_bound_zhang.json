@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Theorem 1.3 of Teng Zhang's \"The Bloch constant is strictly smaller than the Ahlfors–Grunsky value\" (arXiv:2610.16808), which proves B < A_AG - 1.3 × 10^(-9), where A_AG = Γ(1/3)Γ(11/12) / (Γ(1/4)√(1+√3)) is the Ahlfors–Grunsky constant. The Lean expression, operator precedence, `blochConstant` definition, and `@[category research solved]` tag are all accurate."
+    }
+]

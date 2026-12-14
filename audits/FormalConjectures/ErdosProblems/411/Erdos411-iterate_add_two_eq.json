@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Proved API lemma correctly establishing by induction that if 2 < a, 2 ∣ a, and g(g(a)) = 2 * a, then g^[k + 2] a = 2 * g^[k] a (along with 2 < g^[k] a and 2 ∣ g^[k] a) for all k. Consistent with the definition of g and used directly by the test cases."
+    }
+]

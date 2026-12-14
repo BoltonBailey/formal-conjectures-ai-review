@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open value question from erdosproblems.com/576 (\"Determine the behaviour of ex(n; Q_k)\") using the upstream `@[question value]` convention, `SimpleGraph.extremalNumber`, and `SimpleGraph.hypercube k` (correctly defined as the k-bit Hamming-distance-1 graph). Using `=Θ[atTop]` per fixed `k : ℕ` faithfully captures determining the order of growth of ex(n; Q_k) as documented."
+    }
+]

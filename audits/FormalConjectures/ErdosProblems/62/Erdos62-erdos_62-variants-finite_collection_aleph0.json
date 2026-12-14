@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the ℵ₀-chromatic strengthening of Erdős [Er87]'s finite-collection question. The `n = 0` edge case holds trivially via K_{ℵ₀}, so quantifying over `n : ℕ` is equivalent to `n ≥ 2`. Definitions and open status are accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (already proved without sorry) showing that `univariateSpecLogMahler` on constant polynomials `MvPolynomial.C c` agrees with Mathlib's `(Polynomial.C c).logMahlerMeasure` (including at `c = 0`, where both equal `Real.log 0 = 0`). Consistent with the definitions in the file and `FormalConjecturesForMathlib/Analysis/MvPolynomial/MahlerMeasure.lean`."
+    }
+]

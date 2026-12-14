@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Theorem 1 of Peter Bala's Dec 2017 note \"Integer sequences that become periodic on reduction modulo k for all k\" (oeis.org/A047974/a047974_1.pdf). Given F, G ∈ ℤ⟦X⟧ with constantCoeff G = 1 and an integer sequence a with e.g.f. F(x)·exp(x·G(x)) (using PowerSeries.subst on X * G, which has constant term 0 so substitution is well-defined), it concludes a(n + k) ≡ a(n) [ZMOD k] for all n, k : ℕ (with edge cases k = 0, k = 1, and n = 0 all holding cleanly). The @[category research solved] tag matches the proved status."
+    }
+]

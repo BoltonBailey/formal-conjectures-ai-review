@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Silverman's 1988 primitive divisor theorem (J. Number Theory 30(2), 226–237; Wikipedia: Elliptic divisibility sequence) that every non-periodic, normalized, nonsingular elliptic divisibility sequence has a primitive prime divisor (`HasPrimitivePrimeDivisor W n`, defined in `FormalConjecturesForMathlib.NumberTheory.PrimitivePrimeDivisor` as a prime `p` dividing `W n` and not dividing `W k` for any `1 ≤ k < n`) for all sufficiently large `n : ℕ`. Scaling `E` to an integral Weierstrass model and passing between `ψ_n(P)` and the reduced denominator `B_n` of `x(nP)` only involves finitely many primes (scaling and bad-reduction primes), so the statement is equivalent to Silverman's theorem and `@[category research solved]` is accurate."
+    }
+]

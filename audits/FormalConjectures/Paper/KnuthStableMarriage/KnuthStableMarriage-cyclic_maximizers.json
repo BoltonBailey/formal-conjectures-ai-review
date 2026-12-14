@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the \"if and only if\" characterization of maximizers in Section 6 of Knuth (1996) (p. 441; arXiv:math/9503235, p. 8), stating that the maximum expected rank sum is attained if and only if the women's preferences are cyclic up to relabeling men and women (`IsCyclic Q`). The restriction `3 ≤ n` appropriately excludes the degenerate `n = 2` case where every profile has expected proposal count 5/2 including non-cyclic profiles (as verified by `expectedProposals_two` and `not_isCyclic_identical_two`)."
+    }
+]

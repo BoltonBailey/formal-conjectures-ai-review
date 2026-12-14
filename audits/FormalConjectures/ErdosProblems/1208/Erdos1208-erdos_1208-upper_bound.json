@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the integer grid upper bound `F_d(n) ≪_d n^{1/d}` for `d ≥ 2` cited from erdosproblems.com/1208, using `=O[atTop]` with `d` fixed as a parameter."
+    }
+]

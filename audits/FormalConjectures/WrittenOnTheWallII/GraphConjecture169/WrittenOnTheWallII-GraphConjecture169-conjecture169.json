@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The formalization accurately captures Written on the Wall II (WOWII) Conjecture 169 (DeLaViña / Graffiti.pc): for a finite simple connected graph G on at least two vertices (`[Fintype α] [Nontrivial α]`, `G.Connected`), `1 + (maxDistEven : ℝ) - minDistEven ≤ Ls G`, where `distEven G v` counts vertices at even shortest-path distance from `v` (using `G.dist`, which is exact for connected graphs) and `Ls G` is the supremum (hence maximum, since `G` is finite and connected) of the number of degree-1 vertices over all spanning trees of `G`. The `[Nontrivial α]` hypothesis appropriately excludes the degenerate one-vertex graph K_1 where Ls(K_1) = 0 < 1, as documented in the docstring. Note that while an October 2026 ResearchGate preprint by Jonas J. Gebendorfer proves the conjecture for n ≥ 2 (and a Lean-verified proof exists), the module docstring explicitly notes the unreviewed proof submission and that the cited WOWII register still lists it as open, matching `@[category research open]`."
+    }
+]

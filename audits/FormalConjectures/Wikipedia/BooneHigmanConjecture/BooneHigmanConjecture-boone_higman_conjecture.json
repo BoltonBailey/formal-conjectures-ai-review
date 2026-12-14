@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Boone–Higman conjecture in finitely generated generality (Boone & Higman 1974; Belk–Bleak–Matucci–Zaremsky 2025; Wikipedia 'Word problem for groups'): any finitely generated group `PresentedGroup rels` on `Fin n` with decidable word problem embeds into a finitely presented simple group `G`. Stating the forward implication (whose converse is already established by the Boone–Higman theorem) matches standard formulations, `G : Type` is without loss of generality, and `@[category research solved]` matches the cited September 2026 Lean-verified proof [OAI26]."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the C_7[K_t] clique blow-up obstruction family from Y. Chen 2026 (PALOMAR-2026-12-04-000016) showing WOWII Conjecture 189 does not reduce to Dirac's or Ore's degree condition. For every t >= 1, the adjacency on Fin 7 x Fin t (using modular arithmetic on Fin 7) defines a connected (3t - 1)-regular graph on 7t vertices with secondSmallestDegree G = 3t - 1, distEven G u = 2t + 1 <= 1 + (3t - 1) = 3t, and 7t = 2(3t - 1) + (t + 2) (with no Nat subtraction underflow). @[category research solved] matches the cited source."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the second question of Erdős Problem #790 (erdosproblems.com/790), asking whether l(n) n^{-1/2} → ∞, as `Tendsto (fun n ↦ (l n : ℝ) / Real.sqrt n) atTop atTop`. Marked `@[category research solved, question]` and stated unnegated, matching the affirmative resolution by Choi, Komlós, and Szemerédi [CKS75]."
+    }
+]

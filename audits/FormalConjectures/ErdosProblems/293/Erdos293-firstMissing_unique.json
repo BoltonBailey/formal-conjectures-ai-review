@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "`Erdos293.firstMissing_unique` is a proved `@[category API]` helper lemma stating uniqueness of `m` satisfying `IsFirstMissing k m`. The underlying definitions (`Decomposition`, `Occurs`, `IsFirstMissing`) accurately formalize the definition of $v(k)$ in Erdős Problem 293 (erdosproblems.com/293 and van Doorn–Tang, arXiv:2512.22083v2) as the least integer $m > 1$ not occurring as a denominator in any $k$-term representation of $1$ as a sum of distinct unit fractions, and the uniqueness statement and proof are mathematically sound."
+    }
+]

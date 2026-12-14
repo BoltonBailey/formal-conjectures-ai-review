@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the counterexample to Kaplansky's direct finiteness conjecture in characteristic two from [OAI26c] (`openai/math`, `OAI.RingTheory.DirectFiniteness`): existence of a finite field K of characteristic 2, a finitely generated group G, and elements a, b ∈ K[G] with a * b = 1 and b * a ≠ 1. The statement, documentation, and `@[category research solved]` tag are accurate."
+    }
+]

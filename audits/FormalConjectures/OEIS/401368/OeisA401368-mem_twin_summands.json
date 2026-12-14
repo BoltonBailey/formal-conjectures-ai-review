@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma characterizing membership in `twinSummands n` in terms of an explicit second summand `q` with `p + q = 2 * n`, `HasPrimeNeighbor p 2`, and `HasPrimeNeighbor q 4`. The statement and its complete proof are mathematically sound and consistent with the definitions in `FormalConjectures/OEIS/401368.lean`."
+    }
+]

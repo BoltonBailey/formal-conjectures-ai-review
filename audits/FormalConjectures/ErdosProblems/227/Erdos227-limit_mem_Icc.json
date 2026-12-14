@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized and proved textbook result (from Cauchy's estimate 0 ≤ μ(r) ≤ M(r) for r > 0, proved in Complex.limit_mem_Icc). For any entire function f, if μ(r)/M(r) converges to L as r → ∞, then L ∈ [0, 1]. (For f = 0, the statement holds trivially via Lean's 0/0 = 0 convention.)"
+    }
+]

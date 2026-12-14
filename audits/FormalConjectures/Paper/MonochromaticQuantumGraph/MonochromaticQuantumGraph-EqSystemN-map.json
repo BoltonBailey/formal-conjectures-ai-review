@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma with a complete proof in `MonochromaticQuantumGraph.lean`. Correctly states that a solution `W` to `EqSystemN N D' W` yields a solution to `EqSystemN N D` after restricting colours along an injective map `g : Fin D → Fin D'` (needed so `allEqual (g ∘ ι) ↔ allEqual ι`) and applying a semiring homomorphism `f : α →+* β` to the weights. Consistent with the definitions and accurately documented."
+    }
+]

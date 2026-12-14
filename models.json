@@ -33,5 +33,12 @@
         "matharena": null,
         "score": null,
         "as_of": "2026-11-10"
+    },
+    {
+        "id": "gemini-4-neon",
+        "effort": "medium",
+        "matharena": null,
+        "score": null,
+        "as_of": "2026-12-14"
     }
 ]

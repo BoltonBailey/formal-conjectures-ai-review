@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős Problem #1220 (https://www.erdosproblems.com/1220, [ErHa71]): for every singular cardinal `lam` (`lam.IsSingular`) such that both `lam` and its cofinality `lam.ord.cof` are $\\aleph_0$-inaccessible (`∀ μ < κ, μ ^ ℵ₀ < κ`), the partition relation $\\lambda \\to (\\lambda, \\aleph_1)^2$ holds, expressed via `Combinatorics.cardinalPartitionRel lam 2 2 (fun i => if (i : Ordinal) = 0 then lam else ℵ_ 1)`. Note that the problem is known to be independent of ZFC (true under GCH by [ErHa71] and not provable in ZFC by [ShSt87, §3] / [PALOMAR-2026-09-26-000001], as documented in the docstring); `@[category research open, question]` is the closest available tag in `formal-conjectures` since no `independent` category exists and neither the statement nor its negation is provable in ZFC."
+    }
+]

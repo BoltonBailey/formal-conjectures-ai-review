@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Albert's cyclicity problem as stated on Wikipedia ('Brauer group#Cyclic algebras') and in [GS17]: whether every central division algebra $D$ of prime degree $p \\ge 5$ ($\\dim_K D = p^2$) over an arbitrary field $K$ embeds a cyclic Galois field extension $L/K$ of degree $p$. Requiring `[DivisionRing D]` properly excludes split matrix algebras $M_p(K)$, and the universal statement over all primes $p \\ge 5$ remains open (matching `@[category research open, question]`)."
+    }
+]

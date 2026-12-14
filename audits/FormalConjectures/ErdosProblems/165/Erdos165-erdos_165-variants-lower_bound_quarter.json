@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the lower bound liminf_{k → ∞} R(3, k) * log k / k^2 ≥ 1/4 proved independently by Bohman–Keevash [BoKe21] and Fiz Pontiveros–Griffiths–Morris [PGM20]. Because R(3, k) * log k / k^2 is non-negative for k ≥ 1 and eventually bounded above by Shearer's upper bound [Sh83], Filter.liminf on ℝ has no junk-value issues and agrees with the standard mathematical liminf. Category @[category research solved] is accurate."
+    }
+]

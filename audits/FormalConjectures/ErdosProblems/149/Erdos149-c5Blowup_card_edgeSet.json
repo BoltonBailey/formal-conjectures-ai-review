@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma, proved without sorry, accurately stating that c5Blowup t has 5t² edges (matching the handshaking lemma on 5t vertices of degree 2t, including t = 0)."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Problem 55 of Ben Green's \"100 Open Problems\" (people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.55). For an odd prime p, 1-bounded f : F_p^n x F_p^n -> C, multiplicativeDerivative (h, h) f accurately defines Δ_{(h,h)} f(x, y) = f(x, y) * conj(f(x + h, y + h)), boxNorm4 accurately computes ||·||_□^4 (which is always real and nonnegative, so taking `.re` is exact), ZMod.stdAddChar is e_p(t) = exp(2πit/p), and B : 𝔽ₚⁿ →ₗ[ZMod p] 𝔽ₚⁿ →ₗ[ZMod p] ZMod p is an F_p-bilinear form. The correlation bound C(δ) > 0 depends only on p and δ (independent of n and f), the 1-boundedness conditions on a, b, c are standard, the edge-case guards `1 ≤ n` and `δ ≤ 1` do not affect equivalence, and the `@[category research open, question]` tag matches the open status of the problem."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and verified against Palomar Registry entry `PALOMAR-2026-12-12-000003` (\"Written on the Wall II - Conjecture 392f (Minimum Degree at Least 2)\"), which provides a machine-checked Lean 4 proof of the exact inequality γ_2(G) ≤ μ(G) + μ(G[N(A_2)]) + |{v : |N(v) ∩ N(A_δ)| = 1}| for all finite simple graphs G with δ(G) ≥ 2 (without requiring connectedness; `2 ≤ G.minDegree` also excludes empty/small graphs). All custom definitions (`kDominationNumber`, `matchingNumber`) and the `@[category research solved]` tag match the cited source."
+    }
+]

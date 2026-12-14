@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma (with a complete Lean proof) relating `OeisA109909.a` (the number of distinct primes of the form `k*(n-k)-1` for `1 ≤ k < n`) and `OeisA109908.a` (the greatest prime of the form `k*(n-k)-1` for `1 ≤ k ≤ n/2`, or `0` if none exists). By symmetry of `k*(n-k)-1` under `k ↦ n - k`, both definitions range over the same finite set of primes, so its cardinality is positive if and only if its supremum is positive (including edge cases `n = 0, 1`). Both definitions and the equivalence are consistent with OEIS A109909 and A109908."
+    }
+]

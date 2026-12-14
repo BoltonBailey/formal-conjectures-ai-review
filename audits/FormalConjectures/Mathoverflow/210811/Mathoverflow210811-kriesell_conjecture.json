@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Kriesell's conjecture (2003), which remains open: every minimally 1-tough finite simple graph has a vertex of degree 2. `IsMinimallyTough G 1` enforces that G is connected, non-complete (hence has at least 3 vertices), has toughness exactly 1, and loses 1-toughness upon deleting any edge."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The declaration `Green27.green_27.variants.lower_he26_hy26` accurately formalizes the lower bound $m(p) \\gg (\\log p / \\log \\log p)^2$ along primes from Xinjie He's Lean 4 formalization (PALOMAR-2026-08-18-000003) and Hou–Yang (arXiv:2610.09349, which proves $m(p) \\ge 2^{-80} (\\log p / \\log \\log p)^2$ for all primes $p \\ge 64$). The custom definitions `HasNoUniqueRepresentation` (in `FormalConjecturesForMathlib/Combinatorics/Basic.lean`), `m`, and `primesAtTop` match the mathematical definitions: every sum in $A + A$ has at least two distinct representations as unordered pairs allowing repetition, the set in `sInf` is nonempty for all primes $p \\ge 3$ (witnessed by `Finset.univ`), and `∀ᶠ p in primesAtTop` restricts to sufficiently large primes. The `@[category research solved]` attribute and citation are accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the conditional reduction from `HypergraphNikiforovConjecture` (proved in [Mu26, Theorem 1]) to F^{(t)}(n, α) = Θ(F^{(t)}(n, β)) for all t ≥ 3 and α, β ∈ (0, 1/2), as formalized in [Ren26] (PALOMAR-2026-12-08-000005). Both `HypergraphNikiforovAt` and `HypergraphNikiforovConjecture` accurately capture the balanced blow-up statement of [Mu26, Theorem 1] for cliques, and `@[category research solved]` is accurate."
+    }
+]

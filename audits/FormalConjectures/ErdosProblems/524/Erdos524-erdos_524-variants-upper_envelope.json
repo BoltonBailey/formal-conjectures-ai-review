@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the Salem–Zygmund (1954) upper envelope result cited on erdosproblems.com/524 and verified in PALOMAR-2026-12-09-000027: for Lebesgue-almost all `t ∈ (0, 1)`, `limsup_n M_n(t) / √(2 n log log n) = 1`. Since the limit value is `1 ≠ 0`, `Filter.limsup` on `ℝ` is faithful without junk-value issues, and the `@[category research solved]` tag is appropriate."
+    }
+]

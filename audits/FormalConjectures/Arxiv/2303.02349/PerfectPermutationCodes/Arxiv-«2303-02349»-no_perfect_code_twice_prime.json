@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the coding-theoretic assertion of Conjecture 3.8 in Abdollahi et al. (arXiv:2303.02349, \"New Upper Bounds on the Size of Permutation Codes under Kendall τ-Metric\"): for every prime p ≥ 3, there is no 1-perfect permutation code in S_{2p} under the Kendall τ-metric. Both `WithinOne` (closed radius-1 ball under adjacent transpositions) and `IsOnePerfect` (partition of S_n by closed radius-1 balls, matching Definition 2.8 for r = 1) are accurately formalized, the docstring accurately notes this is the code assertion of Conjecture 3.8, and the general case for primes p ≥ 3 remains open."
+    }
+]

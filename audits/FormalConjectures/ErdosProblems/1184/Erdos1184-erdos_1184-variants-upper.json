@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős [Er76e, Theorem 3]: for `k ≥ 2` (ensuring `log k > 0`) and `n ≤ k^α - k`, `f(n, k) < k (α - 1) + k / log k`. Omitting `α > 1` causes no edge-case failure (`hn` is vacuous for `α < 1`, and the inequality holds for all `α ≥ 1` and `k ≥ 2` via `(k/e)^k * k^{f(n,k)} < k! * ∏_{P(n+i)>k} P(n+i) ≤ (n+k)^k ≤ k^{α k}`), and `@[category research solved]` matches the cited theorem."
+    }
+]

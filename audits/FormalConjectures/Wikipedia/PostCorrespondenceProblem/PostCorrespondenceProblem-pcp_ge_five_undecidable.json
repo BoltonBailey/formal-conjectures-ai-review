@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and categorized (`research solved`): `∀ n ≥ 5, ¬ ComputablePred (HasFixedSizePCPSolution n)` accurately formalizes Neary's (2015) theorem that PCP with n ≥ 5 pairs of words over a binary alphabet is undecidable, matching Neary (STACS 2015) and Wikipedia."
+    }
+]

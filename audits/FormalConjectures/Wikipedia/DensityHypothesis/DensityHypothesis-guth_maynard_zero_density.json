@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the uniform zero-density bound `N(σ, T) ≪_ε T^((30/13)*(1 - σ) + ε)` for `1/2 ≤ σ ≤ 1` and `T ≥ 2` from L. Guth and J. Maynard, \"New large value estimates for Dirichlet polynomials\" (arXiv:2405.20552, Theorem 1.2 combined with Ingham's bound at `σ = 7/10`). The multiplicity-weighted count `zetaZeroCount` and status `@[category research solved]` are accurate."
+    }
+]

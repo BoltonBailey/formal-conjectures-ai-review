@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved small-prime variant of Erdős Problem #475 (erdosproblems.com/475) verifying `ModulusStatement p` for all primes `p < 8` (2, 3, 5, 7) via the certified checker `checkBelow_eight`. Category `textbook` is appropriate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "The mathematical statement of `Erdos768.erdos_768` accurately formalizes Erdős Problem #768 (as stated on erdosproblems.com/768 and in Erdős 1974): `HasErdos768Property n` faithfully encodes that every prime $p \\mid n$ has a divisor $d \\mid n$ with $d > 1$ and $d \\equiv 1 \\pmod p$ (using `d % p = 1`, which is exact since $p \\ge 2$), `erdos768Density N` is $|A \\cap [1, N]| / N$, `erdos768Scale N` is $\\sqrt{\\log N}\\log\\log N$, and `∃ error =o[atTop] (fun _ ↦ 1)` with eventual equality `erdos768Density N = Real.exp (-(c + error N) * erdos768Scale N)` faithfully captures $\\exp(-(c + o(1))\\sqrt{\\log N}\\log\\log N)$ for some $c > 0$. The only issue is the outdated category tag `@[category research open]`: Erdős Problem #768 was resolved (proved with $c = \\frac{1}{2\\sqrt{\\log 2}}$, and formally verified in Lean 4) by Eric Li in June 2026 (*A Resolution of Erdős Problem 768: the Sylow Divisor Condition*), so it should be `@[category research solved]`."
+    }
+]

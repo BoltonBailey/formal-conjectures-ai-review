@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correct and proved API lemma characterizing prime divisibility of `block k n` as divisibility of at least one factor `n - i` for `1 ≤ i ≤ k`."
+    }
+]

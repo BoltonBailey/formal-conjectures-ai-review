@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the cited Wikipedia source (\"List of unsolved problems in mathematics\", Model theory and formal languages section) and standard literature (e.g. Duret 1980, Cherlin–Shelah 1980, Johnson–Tran–Walsberg–Ye): every infinite field with a stable first-order theory in the language of rings is separably closed. The `[Infinite K]` hypothesis properly excludes finite fields, `FirstOrder.Ring.IsStableRing K` accurately captures stability of `Th(K)` via absence of Shelah's order property, `IsSepClosed K` captures separable closure, and the conjecture remains open in general (`@[category research open]`)."
+    }
+]

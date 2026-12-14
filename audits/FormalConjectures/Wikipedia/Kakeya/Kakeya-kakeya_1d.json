@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved without `sorry`. Matches the cited Wikipedia article (https://en.wikipedia.org/wiki/Kakeya_set): `KakeyaSetConjectureDim 1` asserts that every subset `S : Set (ℝ^1)` containing a unit segment `affineSegment ℝ a (a + v)` for every unit vector `v` has Hausdorff dimension `1`, which is the trivial 1-dimensional textbook case (`@[category textbook]`)."
+    }
+]

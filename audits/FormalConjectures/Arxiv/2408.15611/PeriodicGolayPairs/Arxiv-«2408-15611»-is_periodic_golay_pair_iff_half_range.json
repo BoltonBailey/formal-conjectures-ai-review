@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved `@[category API]` lemma showing that for $v > 0$, `IsPeriodicGolayPair A B` (zero sum of periodic autocorrelations over all nonzero shifts $s \\in \\mathrm{Fin}\\, v$) is equivalent to checking only shifts $1 \\le s \\le \\lfloor v/2 \\rfloor$, matching the half-range convention in Lumsden, Kotsireas, and Bright (arXiv:2408.15611)."
+    }
+]

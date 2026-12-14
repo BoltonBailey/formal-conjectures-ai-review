@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (already proved in the file) stating that a density matrix diagonal in the product basis is separable. Mathematically correct and consistent with `IsDensityMatrix` and `IsSeparable`."
+    }
+]

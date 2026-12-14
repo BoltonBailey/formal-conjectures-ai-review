@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the lower bound (1/2 + o(1)) n^(3/2) ≤ ex(n; Q_3) cited on erdosproblems.com/576 ([ErSi70]) as an ε-eventual lower bound `(1 / 2 - ε) * n ^ (3 / 2) ≤ extremalNumber n (hypercube 3)` with `@[category research solved]`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Wang (2026), arXiv:2609.13831 (\"A Bound Below 2.8 for Tuza's Conjecture\"), which proves τ(G) ≤ (165/59) ν(G) for every finite simple graph G. The local definitions `IsTriangleCover`, `IsTrianglePacking`, `triangleCoverNumber`, and `trianglePackingNumber` accurately capture τ(G) and ν(G) for finite simple graphs, `165 / 59 * trianglePackingNumber G` parses as `(165 / 59 : ℝ) * (trianglePackingNumber G : ℝ)`, and `@[category research solved]` matches the cited result."
+    }
+]

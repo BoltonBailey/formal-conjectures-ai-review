@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the elementary lower bound mentioned on erdosproblems.com/1180 (\"It is trivial that at least >> ε⁻¹ summands are required\") in the large-prime regime matching the Shparlinski and Glibichuk variants. The constant K is constrained to be strictly positive, Represents properly includes n.Coprime p (preventing 0⁻¹ = 0 when ε = 1), every residue has a representation (via copies of 1⁻¹ = 1) so the universal quantification over s is non-vacuous, and the statement holds (e.g. with K = 1 or K = 1/2) by counting multisets of size strictly less than K * ε⁻¹. Category `research solved` matches the source."
+    }
+]

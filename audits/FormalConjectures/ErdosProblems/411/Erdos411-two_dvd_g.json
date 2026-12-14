@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "Proved API lemma that is mathematically correct (for 2 < m and 2 ∣ m, 2 ∣ g m). Minor documentation discrepancy: the docstring states \"`g m` is even iff `m` is even\", whereas the theorem only formalizes the forward implication `2 ∣ m → 2 ∣ g m`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Theorem 1.1 of Frank Wikström's \"An improved lower bound for Bloch's constant\" (arXiv:2608.17660), which proves B ≥ √3/4 + 0.0153. The definition of `blochConstant` in the file matches the standard mathematical definition of Bloch's constant, and the `@[category research solved]` tag is accurate."
+    }
+]

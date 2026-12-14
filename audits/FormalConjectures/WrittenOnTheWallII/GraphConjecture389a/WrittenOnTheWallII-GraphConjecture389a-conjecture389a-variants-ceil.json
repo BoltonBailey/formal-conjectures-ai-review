@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes WOWII Conjecture 389a (DeLaViña, Graffiti.pc / Written on the Wall II: for a connected graph G on n > 2 vertices, γ₂(G) ≤ |M|(q + |A₂|) - 1) for all n > 2 using the ceiling convention q = d_{⌈n/4⌉} = d_{(n+3)/4}. All definitions (kDominationNumber 2, degreeSequenceMultiplicity, sortedDegree, A2, Connected) and the ℤ coercion accurately match the source, and the index (n+3)/4 stays in [1, n] for all n > 2. Status `@[category research open]` matches WOWII."
+    }
+]

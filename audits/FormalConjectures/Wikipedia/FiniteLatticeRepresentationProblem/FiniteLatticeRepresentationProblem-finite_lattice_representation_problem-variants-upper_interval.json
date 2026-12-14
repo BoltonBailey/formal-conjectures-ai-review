@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the equivalent upper-interval (`[H, G]`, i.e., `Set.Icc H ⊤`) formulation of the Finite Lattice Representation Problem from Pálfy–Pudlák [PP80]. Equivalence with `finite_lattice_representation_problem` is established by `isSubgroupLatticeInterval_iff_exists_Icc_top`, `[Nonempty L]` is properly included, and `@[category research open, question]` matches the open status and upstream conventions."
+    }
+]

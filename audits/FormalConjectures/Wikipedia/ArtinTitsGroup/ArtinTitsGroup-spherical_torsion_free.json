@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Deligne (1972) and Brieskorn–Saito (1972) theorem (also summarized on Wikipedia's Artin–Tits group page) that every spherical-type Artin–Tits group is torsion-free. `hfin : Finite M.Group` accurately captures spherical type (finiteness of the associated Coxeter group $W(M)$), `Monoid.IsTorsionFree (ofMatrix M)` accurately captures torsion-freeness, and `@[category research solved]` is appropriate."
+    }
+]

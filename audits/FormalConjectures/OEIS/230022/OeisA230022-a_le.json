@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized and proved `@[category API]` lemma. Since `primeCounts n` is the image of `Finset.range n` (which has cardinality `n`), its cardinality `a n` is at most `n` for all `n : ℕ`."
+    }
+]

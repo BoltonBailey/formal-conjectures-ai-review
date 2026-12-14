@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma stating `(state n).earlier.length = n + 1`, matching the definitions of `State`, `step`, and `state` in `FormalConjectures/OEIS/354971.lean` (at index `n + 2`, `earlier` stores the `n + 1` preceding terms `a (n + 1), ..., a 1`). The statement is mathematically correct and already proved in the file."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (proved in the file): if `p ≺ q` and `f : ℝ → ℝ` is convex on `Set.univ`, then `∑ i, f (p i) ≤ ∑ i, f (q i)` (Hardy–Littlewood–Pólya / Karamata convexity inequality). Correctly formulated."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the weak-decoherence variant of Open Quantum Problem 36 using the weak decoherence axiom of quantum measure theory ($\\operatorname{Re}\\langle A_{x,a}|D|A_{x,a'}\\rangle = 0$ for $a \\ne a'$, as in Boës & Navascués 2017, Section II, arXiv:1609.09723). The negative statement is mathematically true by the same combination of Dowker & Wilkes (2022, arXiv:2011.06120, Lemma 12) and the observation that a real non-negative matrix satisfying `decoheres_re` must be diagonal and hence positive semidefinite, matching `@[category research solved]`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Written on the Wall II Conjecture 269 (as refuted by Qirui Zhu and Jiayuan Wang, \"Sharp Bounds on Total Domination and Mean Center Distance in Four-Cycle-Free Graphs\", 2026). The hypotheses accurately capture finite simple connected C4-free (no 4-cycle subgraph) graphs on at least two vertices (`[Fintype α]`, `[Nontrivial α]`, `G.Connected`), `G.center` is Mathlib's set of minimum-eccentricity vertices, `distAvgSet G G.center` computes the mean distance over distinct vertex pairs in the center (returning 0 for a singleton center), and `G.totalDominationNumber` is the minimum size of a total dominating set (well-defined since `G` is connected and nontrivial). The negated statement `¬ ∀ ...` and `@[category research solved]` tag properly reflect the refutation."
+    }
+]

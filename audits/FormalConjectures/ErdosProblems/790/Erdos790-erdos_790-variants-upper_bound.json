@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the upper bound l(n) ≪ n / log n proved by Choi, Komlós, and Szemerédi [CKS75, Theorem (1.1)] (and cited on erdosproblems.com/790) using `=O[atTop]`. Marked `@[category research solved]`."
+    }
+]

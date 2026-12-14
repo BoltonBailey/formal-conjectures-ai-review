@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Erdős Problem #558 (erdosproblems.com/558, citing [Er81c]), which is open and asks to determine the multicolor Ramsey number R_k(K_{s,t}), the minimal m such that every k-edge-colouring of K_m contains a monochromatic copy of the complete bipartite graph K_{s,t}. The formalization uses Mathlib's `TopEdgeLabeling (Fin m) (Fin k)`, `C.labelGraph i`, `completeBipartiteGraph (Fin s) (Fin t)`, and subgraph-copy containment `⊑` (`SimpleGraph.IsContained`), with `IsLeast` capturing the minimal m for all positive integers k, s, t ≥ 1, and follows the `@[question value]` convention via `erdos_558.answer`."
+    }
+]

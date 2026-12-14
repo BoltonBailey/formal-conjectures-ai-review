@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the existence and uniqueness of an integer sequence c : ℕ → ℤ whose exponential generating function A(x) = ∑ c(n) x^n / n! satisfies A(0) = 1 and A(x / A(x)^2) = exp(x * A(x)), matching the defining equation of OEIS A368630."
+    }
+]

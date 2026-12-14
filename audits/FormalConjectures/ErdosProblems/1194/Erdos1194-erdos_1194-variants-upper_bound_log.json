@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The statement accurately formalizes the result registered as PALOMAR-2026-11-29-000073 (and formalized in `schulzee/erdos1194-upper-bound`), establishing the upper bound $a_n \\le C n^3 / \\log n$ for all $n \\ge 2$ on the larger element $a_n$ of the unique representation $n = a_n - b_n$ in a perfect difference set $A \\subset \\mathbb{Z}_{>0}$ (the upper side of Erdős Problem 1194 / Cilleruelo–Nathanson [CiNa08]). `IsPerfectDifferenceSetInt A` (`0 ∉ A ∧ IsPerfectDifferenceSet A 0`, where `IsPerfectDifferenceSet` in `FormalConjecturesForMathlib/Data/ZMod/PerfectDifferenceSet.lean` requires `(a, b) ↦ (a - b : ZMod 0)` to be a bijection from `A.offDiag` to nonzero elements of `ZMod 0 = ℤ`) and `IsLargerElement A n a` (`a ∈ A ∧ ∃ b ∈ A, a = b + n`) correctly capture the mathematical definitions, the restriction `2 ≤ n` properly avoids `Real.log 1 = 0`, and `@[category research solved]` matches the cited machine-checked Lean 4 proof."
+    }
+]

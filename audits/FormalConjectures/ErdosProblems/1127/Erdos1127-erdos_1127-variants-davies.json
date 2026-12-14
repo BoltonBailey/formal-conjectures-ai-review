@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Davies's theorem [Da72] (\"Partitioning the plane into denumerably many sets without repeated distances\", Proc. Cambridge Philos. Soc. 72 (1972), 179–183, cited on erdosproblems.com/1127) that under the Continuum Hypothesis (`𝔠 = ℵ_ 1`), `ℝ^2` admits a countable decomposition into sets with pairwise distinct distances (`Decomposable 2`)."
+    }
+]

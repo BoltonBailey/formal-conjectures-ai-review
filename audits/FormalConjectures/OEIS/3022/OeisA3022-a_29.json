@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open value question for OEIS A003022 at `n = 29` (OGR-29). `OeisA3022.a n` defines the minimum `L` such that `Finset.Icc 0 L` contains a Sidon subset of size at least `n`; for `n ≥ 2` this is equivalent to the minimum length of an `n`-mark Golomb ruler (matching OEIS A003022, offset 2, where exact values are known through `n = 28` with `a(28) = 585`, and OGR-29 remains open). Follows the `@[category research open, question value]` convention with `def a_29.answer : ℕ := sorry`."
+    }
+]

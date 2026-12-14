@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and accurately tagged `@[category research solved]`. The definitions `RadoCondition` and `minColours` accurately capture Rado's columns condition and the minimum number of colours $c(a_1, a_2, a_3)$ required to colour the positive integers without a monochromatic solution to $a_1 x_1 + a_2 x_2 + a_3 x_3 = 0$ (matching [Gr24] and [FoKl06]). Since Rado's theorem ensures the set of valid colour counts is non-empty when `¬ RadoCondition a`, `minColours a ≤ 12` is genuinely equivalent to the existence of a 12-colouring avoiding monochromatic positive solutions. Verified against the cited Palomar Registry entry `PALOMAR-2026-12-07-000044` (v1) on palomar-registry.org (and Hexagon preprint `2612.00228v1`), which establishes the Lean 4 formal proof of $c(a_1, a_2, a_3) \\le 12$."
+    }
+]

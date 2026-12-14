@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the bound $h(k) \\ll k^2 / (\\log k)^{1/8}$ proved in [Ban26] (Rahil Banthia, *A logarithmic gain for unrestricted prime coverings*, `anotb/erdos-687-log-gain`, registered as `PALOMAR-2026-12-04-000091`). `IsJacobsthalBound` and `jacobsthalFunction` accurately define Jacobsthal's function $h(k)$ as the minimal $m$ such that every $m$ consecutive integers contain one coprime to any $n > 0$ with at most $k$ distinct prime factors. Using `=O[Filter.atTop]` with `(k : ℝ) ^ 2 / (Real.log k) ^ (1 / 8 : ℝ)` properly handles small-$k$ edge cases and uses real division for the exponent `1 / 8`, and the `@[category research solved]` tag matches the verified Lean 4 proof."
+    }
+]

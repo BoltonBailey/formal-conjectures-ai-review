@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Verified against the cited Palomar Registry entry PALOMAR-2026-12-04-000048 (\"Erdős Problem 1033: a triangle of degree sum at least 7n/5 in every graph with more than n^2/4 edges (n ≥ 2000)\") and erdosproblems.com/1033. The Lean statement accurately formalizes that for every n ≥ 2000 and every simple graph G on Fin n with strictly more than n^2 / 4 edges (expressed cleanly in ℕ as n ^ 2 < 4 * #G.edgeFinset), there exists a triangle t (G.IsNClique 3 t) whose vertex degrees sum to at least (7 / 5) * n (expressed cleanly in ℕ as 7 * n ≤ 5 * ∑ v ∈ t, G.degree v). The @[category research solved] tag and formal proof reference match the source."
+    }
+]

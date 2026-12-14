@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and matches erdosproblems.com/589 and Balogh & Solymosi (2018), \"On the number of points in general position in the plane\" (Discrete Anal. 2018, Paper No. 16), which proves `g(n) ≪ n^{5/6 + o(1)}`. Quantifying over all `ε > 0` with `g =O[atTop] (fun n => (n : ℝ) ^ (5 / 6 + ε : ℝ))` is equivalent to `g(n) ≪ n^{5/6 + o(1)}`, and the `: ℝ` ascription ensures real division `5 / 6`."
+    }
+]

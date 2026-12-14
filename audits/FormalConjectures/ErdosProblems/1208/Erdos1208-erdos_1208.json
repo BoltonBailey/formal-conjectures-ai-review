@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős Problem 1208 (erdosproblems.com/1208) using the `@[question value]` convention. The helper definitions `HasDistinctDistances` (via `PairwiseDistinctDistances`), `maxDistinctDistanceSubset`, and `F d n` accurately capture the minimum over all `n`-point sets in `ℝ^d` of the largest distinct-distance subset size, and `=Θ[atTop]` captures estimation up to multiplicative constants depending on `d ≥ 2`. The problem remains open."
+    }
+]

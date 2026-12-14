@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Zelinsky's (2002) theorem (cited on Wikipedia's \"Refactorable number\" page and verified in PALOMAR-2026-12-12-000022) that no three consecutive integers are all refactorable. Since `Nat.IsRefactorable` requires `1 ≤ n`, quantifying over `n : ℕ` covers all triples of consecutive positive integers (with `n = 0` holding trivially), and `@[category research solved]` is accurate."
+    }
+]

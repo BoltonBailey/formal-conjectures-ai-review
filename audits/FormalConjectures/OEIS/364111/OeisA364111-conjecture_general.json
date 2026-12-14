@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Peter Bala's generalized supercongruence conjecture from OEIS A364111: for integers A ≥ 2 and B, C ≥ 1, b_{A,B,C}(n * p^r) ≡ b_{A,B,C}(n * p^(r-1)) (mod p^(3r)) for all primes p ≥ 5 and positive integers n, r, where b_{A,B,C}(n) = ∑_{k=0}^n C(n+k-1, k)^A C(2n-2k, n-k)^B C(2k, k)^C. Hypotheses, operator precedence, natural-number subtraction, and @[category research solved] (matching PALOMAR-2026-11-16-000004) are all accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Faithfully formalizes Zhi-Wei Sun's open conjecture (Jan 9, 2025) on OEIS A000166 that for n > 2, the derangement number a(n) is a perfect power only for n = 4 (where a(4) = 9 = 3^2). Indexing matches OEIS A000166 (offset 0, with a(4) = 9), and `Nat.IsPerfectPower` (∃ k m, 1 < k ∧ 1 < m ∧ k ^ m = n) agrees with the standard definition of perfect power for all a(n) ≥ 2 (n > 2). Category `@[category research open]` is accurate."
+    }
+]

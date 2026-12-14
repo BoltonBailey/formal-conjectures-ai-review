@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the solved 3-generated result cited in Problem 20.49 of The Kourovka Notebook (arXiv:1401.0300, citing E. Detomi and A. Lucchini, J. London Math. Soc. (2) 87(3), 2013, 689–706): every finite group contains a 3-generated subgroup (`Subgroup.closure {a, b, c}`) with the same exponent. Correctly tagged `@[category research solved]`."
+    }
+]

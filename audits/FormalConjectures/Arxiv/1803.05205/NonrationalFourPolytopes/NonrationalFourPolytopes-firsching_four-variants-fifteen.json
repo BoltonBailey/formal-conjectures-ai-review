@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Theorem 1.1 of Folkerts (\"A nonrational four-polytope with fifteen vertices\"): 15 ∈ vertexCounts asserts the existence of a full-dimensional 4-polytope with exactly 15 vertices whose face poset has no rational realization, matching the @[category research solved] status and cited Lean 4 formalization."
+    }
+]

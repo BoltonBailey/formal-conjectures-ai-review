@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained proved `@[category API]` lemma. Given a meromorphic continuation `L` of `E.LSeries` (`HasMeromorphicContinuation E L`, unique on `𝓝[≠] 1` by `HasMeromorphicContinuation.unique`), `WeakBSD E` holds iff `meromorphicOrderAt L 1 = Module.finrank ℤ E.Point`, which is equivalent to `L s / (s - 1) ^ Module.finrank ℤ E.Point` having a nonzero punctured limit as `s → 1`. Mathematically accurate and consistent with the definitions."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Question 10.2 of Greenfeld–Tao (arXiv:2211.15847) for ℝ²: for any bounded Lebesgue-measurable (`NullMeasurableSet Ω volume`) set `Ω ⊆ ℝ²` of positive measure that tiles `ℝ²` up to null sets (`AETiles Ω A`), there exists a translation set `A` that tiles `ℝ²` a.e. and is invariant under a rank-2 lattice (`EuclideanFullyPeriodic A`). Since `Ω` is bounded of positive measure, `AETiles Ω A` automatically forces `A` to be locally finite (discrete and countable), matching the standard definition; `@[category research open, question]` accurately reflects that the planar continuous case remains open."
+    }
+]

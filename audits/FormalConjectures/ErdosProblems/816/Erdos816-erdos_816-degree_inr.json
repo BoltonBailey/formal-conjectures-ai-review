@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma stating that every vertex in the right part (`Fin (n + 1)`) of Mathlib's `completeBipartiteGraph (Fin n) (Fin (n + 1))` has degree `n`. The statement is mathematically correct (including for `n = 0`), matches its docstring, is proved without `sorry`, and is used to prove `erdos_816.variants.complete_bipartite`."
+    }
+]

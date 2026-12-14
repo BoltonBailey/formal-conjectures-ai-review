@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` private helper lemma (proved in-file) stating the standard coordinate formula `dist x y ^ 2 = (x 0 - y 0) ^ 2 + (x 1 - y 1) ^ 2` for `x y : ℝ²` (`EuclideanSpace ℝ (Fin 2)`). Mathematically correct and consistent with the definitions in `FormalConjecturesForMathlib/Geometry/2d.lean`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained helper lemma (proved without sorry) stating that for a formal power series L over ℚ with constant term 0, the n-th coefficient of exp(L) equals ∑_{d=0}^n (1/d!) · coeff_n(L^d). Mathematically accurate and consistent with the definitions in the file."
+    }
+]
