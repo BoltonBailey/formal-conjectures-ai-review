@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes $f(n) = n^{1/2 + o(1)}$ as `∀ ε > 0, ∀ᶠ n in atTop, n^(1/2 - ε) ≤ f n ∧ f n ≤ n^(1/2 + ε)`, which follows from the Shearer lower bound and Mubayi–Verstraëte upper bound (as verified in `bounds_imply_exponent_half`) and is consistent with erdosproblems.com/620 and `@[category research solved]`."
+    }
+]

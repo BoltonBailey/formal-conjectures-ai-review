@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained @[category API] helper lemma: correctly converts a duplicate-free List of at most t elements in A summing to n into a witnessing Finset."
+    }
+]

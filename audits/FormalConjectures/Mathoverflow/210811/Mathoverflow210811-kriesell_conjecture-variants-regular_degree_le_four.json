@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the regular-graph theorem in Palomar Registry entry PALOMAR-2026-12-06-000009, which proves that every regular minimally 1-tough finite simple graph of degree r ≤ 4 has a vertex of degree 2 (no 3-regular or 4-regular graph is minimally 1-tough, and r ≤ 1 is excluded by 1-toughness)."
+    }
+]

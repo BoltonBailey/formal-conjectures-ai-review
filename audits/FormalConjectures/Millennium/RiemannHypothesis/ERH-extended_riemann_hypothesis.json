@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Compared against Wikipedia (Generalized Riemann hypothesis / Dedekind zeta function), Neukirch (Algebraic Number Theory, Ch. VII, §5), and Marcus (Number Fields, Ch. VII), the Extended Riemann Hypothesis states that for every number field K, all zeros of the analytic continuation of the Dedekind zeta function ζ_K(s) in the critical strip 0 < Re(s) < 1 satisfy Re(s) = 1/2 (all zeros outside this strip are trivial zeros at non-positive integers). Because Mathlib's `NumberField.dedekindZeta K` is only the Dirichlet series (taking junk value 0 outside Re(s) > 1), `IsDedekindZeta K Z` appropriately characterizes a function holomorphic on ℂ \\ {1} agreeing with `NumberField.dedekindZeta K` on Re(s) > 1; by Hecke's theorem and the identity theorem on the connected open set ℂ \\ {1}, such a Z exists and is uniquely determined on ℂ \\ {1}, so quantifying over all such Z is exact and non-vacuous. Note on `@[category research open]`: this matched the status prior to OpenAI's December 12, 2026 announcement of a Lean-formalized proof of ERH (`openai/math`), which has passed independent automated verification checks and may warrant updating the category tag once the community review settles."
+    }
+]

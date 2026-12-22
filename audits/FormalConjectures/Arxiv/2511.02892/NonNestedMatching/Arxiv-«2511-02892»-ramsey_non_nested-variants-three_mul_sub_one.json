@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Conjecture 2.5 of Barát, Gyárfás, and Tóth (arXiv:2210.10135, J. Graph Theory 105(4), 2024) as referenced in Problem 1.1 of arXiv:2511.02892. For all n ≥ 1, 3 * n - 1 does not underflow in ℕ and is a known lower bound (since K_{3n-2} admits a 2-coloring with no monochromatic matching of size n), so IsLeast {m | HasMonoNonNestedMatching m n} (3 * n - 1) accurately and equivalently states that the Ramsey number for non-nested n-matchings in 2-colored ordered complete graphs is 3n - 1. The @[category research open] tag matches the open status of the conjecture."
+    }
+]

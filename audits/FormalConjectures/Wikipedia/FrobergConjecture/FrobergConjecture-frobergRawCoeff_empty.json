@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma, proved directly by `simp [frobergRawCoeff]`. Mathematically accurate: for `r = 0`, the powerset sum has only the empty subset term, yielding `(Nat.choose (n + t - 1) t : ℤ)`, which matches the coefficient of `z^t` in `(1 - z)^(-n)` for all `n, t : ℕ` (including `n = 0`)."
+    }
+]

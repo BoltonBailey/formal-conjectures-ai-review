@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma determining `OeisA3022.a n = L` from a Sidon witness `B ⊆ Finset.Icc 0 L` of cardinality `n > 0` and the nonexistence of any `n`-element Sidon subset of `Finset.range L` (which covers all `Finset.Icc 0 m` for `m < L`). Mathematically correct and proved without `sorry`."
+    }
+]

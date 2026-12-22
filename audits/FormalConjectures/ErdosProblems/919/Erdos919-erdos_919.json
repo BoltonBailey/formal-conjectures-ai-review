@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Faithfully formalizes the first question of Erdős Problem 919 (erdosproblems.com/919): whether there is a graph on the ordinal ω₂² with chromatic number ℵ₂ such that every subgraph on a vertex set of order type < ω₂² has chromatic number ≤ ℵ₀. Using induced subgraphs (`G.induce X`) is mathematically equivalent since any subgraph on `X` has chromatic cardinal at most that of `G.induce X`. The definitions `(ω_ 2 ^ 2 : Ordinal.{u}).ToType`, `typeLT X`, and `SimpleGraph.chromaticCardinal` accurately capture the intended objects. The `@[category research solved, question]` tag reflects that the question is settled as independent of ZFC (relative to a huge cardinal) via Baumgartner [Ba84], Shelah [Sh90], and Foreman–Laver [FoLa88], which the docstring states clearly (though note `CONTRIBUTING.md` has no separate `independent` tag and `Erdos918.erdos_918.parts.i` uses `research open`)."
+    }
+]

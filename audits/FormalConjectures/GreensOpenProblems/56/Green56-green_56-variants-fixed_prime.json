@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the fixed-prime reading of Ben Green's Problem 56 ([Gr24, Problem 56], supported by [GT10] and the 2023 update in [Gr24]): for s >= 3 and prime p > s, both constants c, C > 0 may depend on s and p (not on n, f, or delta). Restricting to s >= 3 accurately excludes s = 1 (Parseval) and s = 2 (solved in [GGMT24]), and `@[category research open]` is accurate since polynomial bounds for s >= 3 remain open."
+    }
+]

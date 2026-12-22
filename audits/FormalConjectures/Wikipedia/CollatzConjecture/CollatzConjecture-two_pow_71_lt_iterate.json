@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "The Lean statement is true and already proved in the file, but the docstring imprecisely says \"whose trajectory has not yet reached 1\" whereas the hypothesis `∀ s, (collatzStep^[s]) n ≠ 1` says it never reaches 1. Moreover, the proof simply evaluates at `t = 0` (i.e. `2^71 < n` itself), making this a trivial helper corollary of `hB` that fits `@[category API]` better than `@[category research solved]`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open conjecture from Wikipedia (\"Primorial prime\") and OEIS A228486 that there are infinitely many primorial primes of the form p_n# ± 1. Using `q + 1 = Nat.kthPrimorial n` avoids natural-number subtraction underflow, and `n = 0, 1` edge cases match standard conventions (2 = p_0# + 1 and 3 = p_1# + 1 are included; 0 and 1 are not prime). Matches `@[category research open, question]`."
+    }
+]

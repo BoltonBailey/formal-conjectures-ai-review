@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated statement of Gaschütz's theorem (W. Gaschütz, J. Algebra 4, 1966, 1–2; Wikipedia: Inner automorphism). Every finite non-abelian p-group admits a non-inner automorphism of p-power order; since `φ ∉ (MulAut.conj (G := G)).range` implies `φ ≠ 1`, `∃ k : ℕ, orderOf φ = p ^ k` automatically forces `k ≥ 1`. Status `@[category research solved]` is accurate."
+    }
+]

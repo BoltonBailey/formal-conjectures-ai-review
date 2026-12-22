@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Naslund's Problem 12 (arXiv:1701.04475, Definition 8 & Problem 12; also Karam arXiv:2310.11356, Question 1.2): for an arbitrary field F, asks whether the P-rank of the crossing tensor δ(x₁, x₄)δ(x₂, x₃) on [n]⁴ is ≫ n^(1+ε) for some ε > 0 as n → ∞. The definitions of `crossing` and `IsSumOfPRankOne` faithfully represent the tensor and its P-rank for P = {{{1,2},{3,4}}, {{1,3},{2,4}}}, and the `@[category research open]` and `@[question]` annotations are appropriate."
+    }
+]

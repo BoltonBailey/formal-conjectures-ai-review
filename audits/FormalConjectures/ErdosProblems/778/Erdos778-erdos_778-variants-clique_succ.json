@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Malekshahian and Spiro (arXiv:2410.18304, Propositions 5 and 6): if Alice wins the clique game Clique(n) for some n ≥ 2, then Bob wins Clique(n + 1) and Clique(n + 2). (Proposition 6 in the paper states n ≥ 3, and for n = 2 Bob also wins Clique(4), so the combined bound 2 ≤ n is mathematically sound.) Status @[category research solved] matches the source."
+    }
+]

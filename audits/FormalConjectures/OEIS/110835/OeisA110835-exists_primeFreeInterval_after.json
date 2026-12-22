@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma (proved in the file without `sorry` from `factorial_witness`) showing that for every `n > 0` and cutoff `L : ℕ`, there exists `m > L` such that `[n * m, n * (m + 1)]` contains no primes. The statement is mathematically correct and matches its docstring."
+    }
+]

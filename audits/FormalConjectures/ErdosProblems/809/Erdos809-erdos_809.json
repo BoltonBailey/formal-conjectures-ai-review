@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős Problem #809 (erdosproblems.com/809; [BEGS89]; [BCM26]; [Sh26]). `strongChromaticNum H n e` accurately captures the strong chromatic / maximal anti-Ramsey number χ_S(n, e, H) (exact e edges is equivalent to ≥ e edges for e ≤ C(n,2), `H.Copy G` captures subgraph copies, and `IsRainbow f.toHom c` in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean` checks injectivity of `c.pullback f.toHom`), `n ^ 2 / 4 + 1` in ℕ is ⌊n²/4⌋ + 1, and `~[atTop]` matches the asymptotic equivalence to n²/8 for all k ≥ 3. The `@[category research solved, question]` tags match the affirmative resolution by [BCM26] (k ≥ 4) and [Sh26] (k = 3)."
+    }
+]

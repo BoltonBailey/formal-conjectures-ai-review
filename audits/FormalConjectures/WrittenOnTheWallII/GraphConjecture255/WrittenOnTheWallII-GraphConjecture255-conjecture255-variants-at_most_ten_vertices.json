@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes that the inequality of WOWII Conjecture 255 holds for every connected graph on at least two and at most ten vertices (`[Nontrivial V]`, `Fintype.card V ≤ 10`), matching the result registered in Palomar entry PALOMAR-2026-11-27-000011 establishing 11 as the minimum counterexample order. No division-by-zero or coercion issues, and `[category research solved]` is appropriate."
+    }
+]

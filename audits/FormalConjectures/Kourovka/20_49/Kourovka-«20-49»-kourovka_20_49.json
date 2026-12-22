@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Problem 20.49 of The Kourovka Notebook (arXiv:1401.0300, proposed by A. Lucchini), which asks whether every finite group contains a 2-generated subgroup with the same exponent. Quantifying over `G : Type` is equivalent to any universe for finite groups, `Subgroup.closure {a, b}` captures 2-generated subgroups (including trivial and cyclic groups), `Monoid.exponent` matches the group exponent for finite groups, and the `@[category research open, question]` tags match the open status of the problem."
+    }
+]

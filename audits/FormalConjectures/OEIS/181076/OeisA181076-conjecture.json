@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Paul D. Hanna's 2010 integrality conjecture for OEIS A181076 (confirmed via Palomar Registry entry PALOMAR-2026-11-17-000018): hannaLog and hannaExp accurately encode exp(sum_{n>=1} [sum_{k>=0} C(n+k-1, k)^n x^k] x^n/n) without natural-number subtraction underflow (since n >= 1 in Finset.Icc 1 m), the proved test values a 0 = 1, a 1 = 1, a 2 = 2, a 3 = 5, a 4 = 20 match A181076, the statement `∀ m : ℕ, ∃ z : ℤ, a m = z` faithfully captures integrality of all coefficients, and the `@[category research solved]` tag matches the cited formal proof in PALOMAR-2026-11-17-000018."
+    }
+]

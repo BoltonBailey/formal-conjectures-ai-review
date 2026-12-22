@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes $K(2k + 1) = k$ for all $k \\ge 3$ (settling $K(7) = 3, K(9) = 4, K(11) = 5$ and all larger odd sizes), matching Chen [Ch26] and Palomar Registry entry `PALOMAR-2026-11-29-000018` (v2). The bound $k \\ge 3$ is sharp (since $K(5) = 3 \\ne 2$) and consistent with `stability_threshold_exact_ge_13` for $k \\ge 6$."
+    }
+]

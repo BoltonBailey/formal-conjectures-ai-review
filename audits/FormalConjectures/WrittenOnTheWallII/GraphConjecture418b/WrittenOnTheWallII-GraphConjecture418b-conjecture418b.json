@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Written on the Wall II (Graffiti.pc) Conjecture 418b (DeLaViña, UHD WOWII): for a finite simple connected graph G on n > 3 vertices, i(G) ≤ α(G[V - A]) + |E(G[N(A)])| · p(G), where A is the set of vertices of minimum degree, N(A) is the open neighborhood of A (correctly {v | ∃ u ∈ A, G.Adj u v}), i(G) is the independent domination number (SimpleGraph.indepDominationNumber), α(G[V - A]) is the independence number of the induced subgraph on Aᶜ, |E(G[N(A)])| is (internalEdges G (N A)).card, and p(G) (denoted ρ(G) in some WOWII transcriptions) is the vertex-disjoint path covering number (SimpleGraph.pathCoverNumber). All custom definitions in Domination.lean, Independence.lean, and PathCover.lean are faithful and well-behaved on finite connected graphs with n > 3, and the conjecture is listed as open in WOWII (though recent 2026 automated proof projects have reported proofs)."
+    }
+]

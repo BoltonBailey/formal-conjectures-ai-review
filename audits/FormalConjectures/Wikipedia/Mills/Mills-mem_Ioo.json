@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. `IsMills A` requires `⌊A ^ (3 ^ n)⌋₊` to be prime for all `n : ℕ+`, and `IsMinMills A` defines Mills' constant as `IsLeast {x | x > 1 ∧ IsMills x} A` (matching the smallest positive real $A$ since $A \\le 1$ gives floor $\\le 1$, never prime). `Mills.mem_Ioo` asserts that any `A` satisfying `IsMinMills A` lies in `(1.3063778838, 1.3063778839)`, matching the decimal expansion $1.30637788386308069\\dots$ from Caldwell–Cheng (2005), Wikipedia, and OEIS A051021 under RH. Combined with Alpöge's Lean-verified proof of the Riemann Hypothesis ([Al26], Nov 2026), the unconditional theorem and its `@[category research solved]` tag are accurate."
+    }
+]

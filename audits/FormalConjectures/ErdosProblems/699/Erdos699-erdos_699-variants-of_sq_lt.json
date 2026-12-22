@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the partial result for Erdős Problem #699 (as stated on erdosproblems.com/699, deriving from Erdős–Szekeres [ErSz78] and formally verified in PALOMAR-2026-10-27-000020 / Paulee314/erdos699-lean): for all natural numbers n, i, j with 1 ≤ i < j ≤ n / 2 (natural number division correctly captures j ≤ n/2) and j ^ 2 < n, there exists a prime p ≥ i dividing gcd(n.choose i, n.choose j). Uses only standard Lean/Mathlib definitions, the mathematical statement is true without edge-case failures, and @[category research solved] accurately reflects its status."
+    }
+]

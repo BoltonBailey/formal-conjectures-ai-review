@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Purely self-contained API lemma proved in the file; accurately characterizes `a n = k` when `k` is the least composite natural number (using `Nat.Composite` from `FormalConjecturesForMathlib.Data.Nat.Prime.Composite`) satisfying `primeSumCount k = n`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Theorem 1 of Clemen, Führer, and Roche-Newton (arXiv:2606.05841), which proves `F_2(n) ≫ n^{1/3}` for planar point sets."
+    }
+]

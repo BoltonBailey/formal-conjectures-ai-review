@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Rowland's open conjecture (Rowland 2008; Wikipedia, *Formula for primes#Rowland's prime-generating sequence*; OEIS A106108/A132199) that every odd prime $p$ occurs as a first difference $d(n) = a(n) - a(n-1)$ for some $n \\ge 2$. Requiring `hp : p.Prime`, `hodd : Odd p`, and `2 ≤ n` properly excludes $p = 2$ (which never occurs) and the $n = 1$ artifact `rowlandDiff 1 = 7`. The `@[category research open]` tag matches the conjecture's open status."
+    }
+]

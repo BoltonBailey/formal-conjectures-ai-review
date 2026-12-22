@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Jeffery's Conjecture 2 from OEIS A265100: if `m` is a block number, then `3 * m - 1` is also a block number. Since `IsBlockNumber m` includes `1 ≤ m`, there is no natural-number subtraction underflow in `3 * m - 1`, and the statement follows from Conjecture 1 / Conjecture 5 (`m = 9q + 5` implies `3m - 1 = 9(3q + 1) + 5`). Category `@[category research solved]` is accurate."
+    }
+]

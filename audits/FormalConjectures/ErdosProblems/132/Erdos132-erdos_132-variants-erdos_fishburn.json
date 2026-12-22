@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the result of Erdős and Fishburn [ErFi95] (cited on erdosproblems.com/132 and in [CDL25]) that every planar point set of size n = 5 or n = 6 determines at least 2 distances occurring between 1 and n times. Category `@[category research solved]` is accurate."
+    }
+]

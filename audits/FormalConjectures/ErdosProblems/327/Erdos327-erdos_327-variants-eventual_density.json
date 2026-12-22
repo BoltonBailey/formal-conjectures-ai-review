@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Compared against erdosproblems.com/327 and Erdős–Graham (1980). Question1 accurately formalizes the stronger eventual-density (liminf f₁(N)/N > 1/2) reading of Part 1 of Erdős Problem #327, requiring a uniform ε > 0 and an Admissible1 subset A ⊆ {1,...,N} with |A| ≥ (1/2 + ε)N for all sufficiently large N. It is properly marked as a variant and remains open, matching @[category research open, question]."
+    }
+]

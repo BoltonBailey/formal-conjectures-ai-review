@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Matches Written on the Wall II (Graffiti.pc, E. DeLaViña) Conjecture 105, which asks whether α(G) ≤ tree(G)√γ(G) - 1 for simple connected graphs (verified against external records of WOWII Row 105 on theaidigest.org). All custom definitions (SimpleGraph.largestInducedTreeSize in LargestInducedTree.lean and SimpleGraph.dominationNumber in Domination.lean) and Mathlib's SimpleGraph.indepNum accurately capture the largest induced tree order, domination number, and independence number. Assuming `[Nontrivial α]` appropriately excludes the degenerate 1-vertex graph K_1 (and strengthens the negated statement), the negation `¬ ∀ ...` follows the formal-conjectures convention for disproved conjectures, and `@[category research solved]` matches the status since the 18-vertex counterexample described in the docstring (α = 16, tree = 12, γ = 2, giving 12√2 - 1 < 16) validly refutes the inequality."
+    }
+]

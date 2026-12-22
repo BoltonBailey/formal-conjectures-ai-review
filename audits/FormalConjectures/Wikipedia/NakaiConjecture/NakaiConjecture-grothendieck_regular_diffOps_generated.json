@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category textbook]` theorem matching Grothendieck (EGA IV, §16.11.2) and Wikipedia's \"Nakai conjecture\" page: for a regular finitely generated $\\mathbb{C}$-domain $R$ (smooth irreducible complex affine variety), the ring of Grothendieck differential operators $\\mathcal{D}_{\\mathbb{C}}(R)$ is generated over $R$ by $\\operatorname{Der}_{\\mathbb{C}}(R, R)$. Both `grothendieckDiffOps` and `IsDiffOpsGeneratedByDerivations` accurately capture the standard definitions, and local generation implies global generation for affine rings."
+    }
+]

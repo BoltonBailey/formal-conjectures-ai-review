@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and tagged `@[category research solved]`: negates the universal claim that (S^{-1} I)^* = S^{-1}(I^*) for all prime-characteristic Noetherian domains R, ideals I, and multiplicative subsets S \\subseteq R \\setminus \\{0\\}. Matches Brenner–Monsky (Ann. of Math. 2010, [BM10]) and Wikipedia's Tight closure article, where a characteristic-2 Noetherian domain counterexample is constructed (which lives in `Type 0`)."
+    }
+]

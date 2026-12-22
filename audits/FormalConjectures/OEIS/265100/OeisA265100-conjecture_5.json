@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Jeffery's Conjecture 5 from OEIS A265100 (equivalent to Deutsch & Sagan 2006, arXiv:math/0407326, Theorem 5.2, and proved by R. Israel): `catalan n % 3 = 0` iff both `n` and `n + 1` have a base-3 digit equal to 2, expressed via `∃ k : ℕ, m / 3 ^ k % 3 = 2` (which handles all `n : ℕ` including `n = 0` cleanly). Category `@[category research solved]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open problem (Wikipedia \"Primorial prime\" / \"Euclid number\") asking whether infinitely many Kummer numbers p_n# - 1 are composite, using `Nat.Composite` (`1 < m ∧ ¬m.Prime`) and `m + 1 = Nat.kthPrimorial n` to avoid `Nat` subtraction edge cases (and `n = 0, 1` give `m = 0, 1`, which are not composite). Matches `@[category research open, question]`."
+    }
+]

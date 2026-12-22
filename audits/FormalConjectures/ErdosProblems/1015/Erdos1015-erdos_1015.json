@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized against erdosproblems.com/1015 and Burr–Erdős–Spencer (1975). `CanLeave t n b` and `f t n` accurately model the minimum number of uncovered vertices when packing vertex-disjoint monochromatic copies of `K_t` (not necessarily of the same colour) in any 2-edge-colouring of `K_n`, and `SimpleGraph.classicalRamsey` correctly defines `R(k, l)`. For `t ≥ 3` and sufficiently large `n`, `erdos_1015.answer t n = R(t, t - 1) - 1 + (n - (R(t, t - 1) - 1)) % t` avoids `ℕ` subtraction underflow and matches the Burr–Erdős–Spencer threshold `tm + R(t, t - 1) - 1`. Category `@[category research solved, question value]` matches the solved status."
+    }
+]

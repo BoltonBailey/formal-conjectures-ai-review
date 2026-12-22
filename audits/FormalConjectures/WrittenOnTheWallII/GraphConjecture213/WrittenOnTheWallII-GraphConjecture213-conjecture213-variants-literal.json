@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the literal reading of Written on the Wall II Definition 68 for Conjecture 213, where for odd n the lower median is taken as d_{(n+1)/2 + 1} (and d_{n/2} for even n) via lowerMedianDegreeLiteral. For n > 1, all indices stay within 1..n (since for odd n ≥ 3, (n+1)/2 + 1 ≤ n). Because lowerMedianDegree Gᶜ ≤ lowerMedianDegreeLiteral Gᶜ, this statement is directly implied by conjecture213 and is likewise solved, matching @[category research solved] and the cited Palomar proof."
+    }
+]

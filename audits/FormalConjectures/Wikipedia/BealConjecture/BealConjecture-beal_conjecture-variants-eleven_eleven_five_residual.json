@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. The statement matches the residual case of $a^{11} + b^{11} = c^5$ registered in PALOMAR-2026-12-05-000059 (\"The residual case of x^11 + y^11 = z^5\") and complements the reductions of Billerey–Chen–Dieulefait–Freitas (arXiv:2205.15861, Theorem 1.5) and Chen–Koutsianas (arXiv:2210.02316, Theorem 1.1). All hypotheses ($a, b, c \\in \\mathbb{Z}$, $abc \\ne 0$, $\\gcd(a, b, c) = 1$, $a^{11} + b^{11} = c^5$, $10 \\mid ab$), the conclusion ($11 \\mid a + b$), and the `@[category research solved]` tag accurately reflect the mathematical result and cited sources."
+    }
+]

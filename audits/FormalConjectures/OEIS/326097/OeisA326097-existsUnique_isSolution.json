@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated API lemma. `IsSolution (1 + X) A` accurately captures $X$-adic (coefficientwise) convergence of $\\sum_{n \\ge 0} ((1+x)^n - A(x))^n / n! = 1$ in $\\mathbb{Q}[[x]]$. Coefficientwise stabilization at $m = 0$ forces $[x^0]A = 1$, after which the $m$-th coefficient equation uniquely determines $[x^m]A$ inductively from lower coefficients, so existence and uniqueness hold and match OEIS A326097."
+    }
+]

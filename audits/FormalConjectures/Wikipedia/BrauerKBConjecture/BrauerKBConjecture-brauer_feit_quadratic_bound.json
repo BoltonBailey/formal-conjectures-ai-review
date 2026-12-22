@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the Brauer–Feit quadratic bound k(B) ≤ (1/4)|D|^2 + 1 from Brauer and Feit (1959, PNAS 45, 361–365, Theorem 1), using the same verified `IsPBlock` and `IsDefectGroup` definitions. Non-strict inequality is exact (equality holds for |D| = 2, e.g., G = C_2, p = 2). Status `research solved` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (already proved in the file) stating the Peres-Horodecki necessary condition that every separable state is PPT. Mathematically correct and consistent with the local definitions of `IsSeparable` and `IsPPT`."
+    }
+]

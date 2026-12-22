@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the main theorem of Letwin and Sawhney (arXiv:2604.19294, also verified in PALOMAR-2026-12-09-000027): for Lebesgue-almost all `t ∈ (0, 1)`, `liminf_n log(M_n(t) / √n) / (log log n)^(1/3) = -(3π²/4)^(1/3)`. Note that indexing the polynomial from `k = 1` to `n` (matching erdosproblems.com/524) rather than `k = 0` to `n` (as in Letwin–Sawhney) changes `M_n(t)` by at most `1` and does not affect the asymptotic limit. Since the RHS is strictly negative (`≠ 0`), `Filter.liminf` on `ℝ` is faithful, and `@[category research solved]` is appropriate."
+    }
+]

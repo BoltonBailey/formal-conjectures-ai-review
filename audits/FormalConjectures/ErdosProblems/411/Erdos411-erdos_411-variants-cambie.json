@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Stijn Cambie's conjecture on erdosproblems.com/411 that the only solutions to g_{k+r}(n) = 2 g_k(n) for all large k have r = 2 and an orbit reaching 2^l * q for some l ≥ 1 and q ∈ {2, 3, 5, 7, 35, 47}. Quantifying over an iterate `g^[j] p.1` properly includes seeds like n = 18 (where g(18) = 24 = 2^3 * 3), and p.1 = 0 is excluded from both sides since g^[j] 0 = 0 ≠ 2^l * q. Appropriately tagged `@[category research open, AMS 11, question]`."
+    }
+]

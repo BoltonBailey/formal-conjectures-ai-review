@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Standard elementary modular reduction for Sierpiński's 5/n conjecture (reducing to n ≡ 1 mod 60), fully proved in the file with no `sorry`. Mathematically accurate and appropriately tagged `@[category textbook]`."
+    }
+]

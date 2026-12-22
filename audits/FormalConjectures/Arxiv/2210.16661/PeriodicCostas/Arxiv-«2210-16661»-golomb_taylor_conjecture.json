@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Conjecture 3 (the 1984 Golomb–Taylor conjecture) from Rubio and Torres, \"Circular Costas maps: a multidimensional analog of circular Costas sequences\" (arXiv:2210.16661): a positive-length Costas sequence is singly periodic (every cyclic shift of positions remains Costas) if and only if it is a Welch sequence (`n + 1` prime and `(f i).val + 1 ≡ α^(i + c) (mod n + 1)` for a primitive root `α` modulo `n + 1` and shift `c : Fin n`). Edge cases (`n ≥ 1` via `[NeZero n]`, including `n = 1` where `p = 2, α = 1`) and `IsCostas` (signed integer differences at each lag) match Definition 1, Proposition 2, and Conjecture 3 of the paper, and the conjecture remains open."
+    }
+]

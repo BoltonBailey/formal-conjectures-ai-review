@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the $r = 3$ lower bound for Erdős Problem 367 (verified against Palomar entry `PALOMAR-2026-12-09-000004` and erdosproblems.com/367): for every $k \\ge 2$ and $\\varepsilon > 0$, infinitely many $n$ satisfy $\\prod_{n \\le m < n+k} B_3(m) \\ge n^{3/2 - \\varepsilon}$. All types, quantifiers, and `@[category research solved]` match the source and mathematical statement."
+    }
+]

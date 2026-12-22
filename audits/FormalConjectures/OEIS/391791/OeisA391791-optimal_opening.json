@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Ruediger Jehn's open conjecture from OEIS A391791 (\"For n>9 the optimal strategy is to put coin floor((n+3)/2) in the first basket\"). The definitions of `continuation`, `openingScore`, and `a` accurately model the two-basket coin game (with `a(n)/2^(n-1)` as the optimal expected payout, verified against the OEIS terms 1, 5, 20, 65, 190 for n=1..5), Lean natural number division `(n + 3) / 2` matches `floor((n+3)/2)`, and `openingScore n ((n + 3) / 2) = a n` for `9 < n` faithfully expresses that opening with coin `floor((n+3)/2)` achieves the optimal expected payout."
+    }
+]

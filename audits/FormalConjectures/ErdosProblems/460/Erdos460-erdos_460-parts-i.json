@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the main question of Erdős Problem #460 (erdosproblems.com/460; [Er77c] p. 64): with a_0 = 0, a_1 = 1, and greedy selection of a_k > a_{k-1} with gcd(n - a_k, n - a_i) = 1 for all 0 ≤ i < k, does ∑_{0 < a_i < n} 1/a_i → ∞ as n → ∞. In greedyPrefix true n (n - 1), all candidates t + 1 ≤ n - 1 and previous elements b < n avoid natural-number subtraction underflow, selected true n retains exactly {a_i : 0 < a_i < n}, and the open status and @[question] convention match the source."
+    }
+]

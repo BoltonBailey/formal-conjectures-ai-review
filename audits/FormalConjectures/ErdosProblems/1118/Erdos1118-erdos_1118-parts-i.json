@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Part 1 of Erdős Problem 1118 (erdosproblems.com/1118; Hayman [Ha74] Problem 2.40; proved by Camera [Ca77], Hansen [Ha77], and Gol'dberg [Go79b]): for a non-constant entire function $f$ (`Differentiable ℂ f`, non-constant) with $E(c) = \\{z : |f(z)| > c\\}$ of finite 2D Lebesgue measure (`volume < ⊤`), $r / \\log\\log M(r)$ is integrable on $(R, \\infty)$ for some $R$. Matches `@[category research solved]`."
+    }
+]

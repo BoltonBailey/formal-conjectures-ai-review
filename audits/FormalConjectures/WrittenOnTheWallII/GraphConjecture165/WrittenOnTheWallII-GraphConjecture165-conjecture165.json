@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Written on the Wall II (Graffiti.pc) Conjecture 165 as cited (confirmed via Palomar Registry entry PALOMAR-2026-11-28-000019 and Hexagon / Wolfram references): for any finite connected simple graph G, the maximum number of leaves in a spanning tree Ls(G) satisfies Ls(G) >= ceil(sqrt(2 * |N(M) \\ M|)), where M is the set of maximum-degree vertices and N(M) is the open neighborhood of M. The custom definition `SimpleGraph.Ls` in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/SpanningTree.lean` accurately captures the maximum leaf number over all spanning trees (including the edge cases |V| = 1, 2 where |N(M) \\ M| = 0), and `@[category research solved]` matches the resolved status and formal proof citation."
+    }
+]

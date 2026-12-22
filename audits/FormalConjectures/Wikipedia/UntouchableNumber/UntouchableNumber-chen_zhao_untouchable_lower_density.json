@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the theorem of Chen and Zhao (2011, \"Nonaliquot numbers\", Publ. Math. Debrecen 78, 439–442; also cited on Wikipedia \"Untouchable number\" and OEIS A005114) that the lower asymptotic density of untouchable numbers is at least 0.06 (they prove there are at least 0.06x + o(x) even untouchable numbers below x). Both `Nat.IsUntouchable` (in `FormalConjecturesForMathlib/NumberTheory/Untouchable.lean`) and `Set.lowerDensity` (in `FormalConjecturesForMathlib/Data/Set/Density.lean`) match the standard mathematical definitions, and `@[category research solved]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the open Alaoglu–Erdős conjecture from Alaoglu–Erdős (1944, p. 455) and Wikipedia (\"Colossally abundant number\"): if `p ≠ q` are primes and `x : ℝ` satisfies `p^x ∈ ℚ` and `q^x ∈ ℚ`, then `x ∈ ℤ`. Edge cases (`x = 0`, `x < 0`) are properly handled by quantifying over `x : ℝ` and concluding `∃ k : ℤ, x = k`. Status `@[category research open]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Verified against Palomar Registry entry PALOMAR-2026-12-04-000003 (\"Thirteen points on a rectangular hyperbola\") and the definitions in FormalConjecturesForMathlib/Geometry/2d.lean and 827.lean. The Lean statement accurately formalizes that 13 is the least size of a finite point set S in general position (no three collinear via NonTrilinear, no four concyclic via NoFourConcyclic) on the Euclidean rectangular hyperbola xy = 1 (p 0 * p 1 = 1) guaranteeing a 5-point subset T whose 10 triangles have pairwise distinct circumradii (HasDistinctCircumradii T). The category `@[category research solved]` matches the machine-checked proof in the cited Palomar Registry entry."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches OEIS A181078 (and the Palomar Registry entry for A181078): `hannaLog` and `hannaExp` accurately formalize exp(∑_{n ≥ 1} [∑_{k ≥ 0} C(n+k-1, k)^(n+k-1) x^k] x^n / n) over ℚ (with no natural-number subtraction underflow since n ≥ 1 in `Finset.Icc 1 m`), and `∀ m, ∃ z : ℤ, a m = z` faithfully captures Paul D. Hanna's 2010 integrality conjecture. The `@[category research solved]` tag matches the fact that the conjecture has been formally proved."
+    }
+]

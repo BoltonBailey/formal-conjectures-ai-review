@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Lovett's theorem [Lo16] (*Communication is bounded by root of rank*, J. ACM 2016) that $D(f) = O(\\sqrt{\\operatorname{rank}_{\\mathbb{R}}(M_f)} \\log_2 \\operatorname{rank}_{\\mathbb{R}}(M_f))$ for all finite two-party Boolean functions. The additive `+ C` term cleanly handles the degenerate cases $\\operatorname{rank}_{\\mathbb{R}}(M_f) \\in \\{0, 1\\}$ (where $\\log_2(\\operatorname{rank}) = 0$ and $D(f) \\le 2$), and quantifying over `X Y : Type` with `[Fintype X] [Fintype Y]` is mathematically equivalent to arbitrary finite sets. Category `@[category research solved]` is appropriate."
+    }
+]

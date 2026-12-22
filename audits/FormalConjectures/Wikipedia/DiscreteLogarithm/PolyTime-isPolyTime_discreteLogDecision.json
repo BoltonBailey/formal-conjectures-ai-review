@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated. Compared against Wikipedia's \"List of unsolved problems in computer science\" (\"Can the discrete logarithm be computed in polynomial time on a classical computer?\") and \"Discrete logarithm\". The declaration formalizes the canonical prime-modulus instantiation in (ℤ/pℤ)ˣ as a decision problem `discreteLogDecision (g, h, p, k)` asking whether `p` is prime, `0 < g, h < p`, and `∃ x ≤ k, g^x % p = h`, using binary `BitstringEncoding` on `ℕ × ℕ × ℕ × ℕ` and `IsPolyTime` (`TM2ComputableInPolyTime`). Since primality testing is in P (AKS) and binary search reduces the search problem to the decision problem in O(log p) queries (and vice versa), polynomial-time decidability of `discreteLogDecision` is equivalent to polynomial-time computability of the discrete logarithm in (ℤ/pℤ)ˣ. The `@[category research open, question]` attributes and docstring match the cited sources and repository conventions."
+    }
+]

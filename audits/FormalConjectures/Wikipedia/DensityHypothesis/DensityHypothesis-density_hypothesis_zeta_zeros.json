@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Density Hypothesis as stated on Wikipedia (Lindelöf hypothesis § The density hypothesis): for every `ε > 0`, there is `C > 0` such that `N(σ, T) ≤ C * T^(2*(1 - σ) + ε)` uniformly for `1/2 ≤ σ ≤ 1` and `T ≥ 2`. Counting zeros with multiplicity in `σ ≤ Re(s) ≤ 1` and `0 < Im(s) ≤ T` is equivalent to `Re(s) ≥ σ` and `|Im(s)| ≤ T` up to a factor of 2 (since `ζ` has no zeros for `Re(s) ≥ 1` or on `[1/2, 1]` and is conjugate-symmetric), and `riemannZeta` is analytic on the region (`Im(s) > 0` avoids the pole at `1`). Status `@[category research open]` is accurate."
+    }
+]

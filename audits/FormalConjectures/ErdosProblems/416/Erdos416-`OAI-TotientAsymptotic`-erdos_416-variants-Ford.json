@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Kevin Ford's (1998, Theorem 1; arXiv:1104.3264) exact order-of-magnitude result V(x) ≍ (x / log x) * exp(C₁ (log₃ x - log₄ x)² + C₂ log₃ x - C₃ log₄ x) as cited on erdosproblems.com/416, where C₁ = C ≈ 0.8178146 > 0, C₂ = D ≈ 2.1769687 > 0, and C₃ = D + 1/2 - 2C ≈ 1.0413394 > 0. Using V =Θ[atTop] G with @[category research solved, question value] uniquely determines (C₁, C₂, C₃)."
+    }
+]

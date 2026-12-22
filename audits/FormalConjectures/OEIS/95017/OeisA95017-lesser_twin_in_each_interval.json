@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research open]` conjecture matching OEIS A095017 (offset 1,4; number of lesser twin primes A001359 in `(2^n, 2^(n+1)]`): `∀ n : ℕ, 1 ≤ n → 0 < a n` accurately expresses `a(n) > 0` for all `n ≥ 1`, which is open (it implies the Twin Prime Conjecture)."
+    }
+]

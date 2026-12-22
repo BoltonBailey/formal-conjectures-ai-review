@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Swanepoel's exact eventual values for Erdős Problem #223 (erdosproblems.com/223; Swanepoel, arXiv:0707.0213, Corollary 3): for every `d ≥ 4` and all sufficiently large `n`, `extremal d n` equals `exactValue d n`, matching all four cases (`d = 4` with the `n % 4 = 3` exception, `d = 5`, even `d ≥ 6`, and odd `d ≥ 7`), with `SimpleGraph.turanGraph n p` giving `t_p(n)` edges, `ceilDiv` exact for `p > 0`, and no natural-subtraction underflow. Status `@[category research solved]` is accurate."
+    }
+]

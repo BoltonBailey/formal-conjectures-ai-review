@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` lemma proved without `sorry`. Correctly characterizes `IsIntegerValue n` (`A n ∣ B n`) as `∃ m : ℤ, x n = (m : ℚ)` under the necessary hypothesis `A n ≠ 0` (avoiding Lean's `b / 0 = 0` junk value)."
+    }
+]

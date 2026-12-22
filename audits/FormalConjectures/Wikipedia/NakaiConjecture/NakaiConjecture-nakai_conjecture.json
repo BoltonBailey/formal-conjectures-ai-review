@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research open]` statement matching Wikipedia's \"Nakai conjecture\" page and Nakai (1961): if $R$ is a finitely generated $\\mathbb{C}$-domain (coordinate ring of an irreducible complex affine variety) whose ring of Grothendieck differential operators is generated over $R$ by $\\operatorname{Der}_{\\mathbb{C}}(R, R)$, then $R$ is regular (`IsRegularRing R`). The conjecture remains open in general."
+    }
+]

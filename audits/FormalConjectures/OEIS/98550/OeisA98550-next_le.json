@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved `@[category API]` lemma. Correctly establishes that the bounded search minimum `next s` is the global minimum over all admissible natural numbers `m`."
+    }
+]

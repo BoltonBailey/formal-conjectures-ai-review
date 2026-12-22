@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Boyd's 1981 conjecture (\"Speculations concerning the range of Mahler's measure\", Canad. Math. Bull. 24(4), 453–469; also on Wikipedia's \"Mahler measure\" page) that `L_1 ⊊ L_2 ⊊ L_3 ⊊ ⋯`. Properly restricts to `1 ≤ n` (excluding the unconditional `L_0 ⊊ L_1`) and uses strict subset `⊂` on `intLogMahlerSet`. Category `@[category research open]` is accurate."
+    }
+]

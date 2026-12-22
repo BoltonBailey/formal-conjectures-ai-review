@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the result proved independently by Andersen [An92] (\"The strong chromatic index of a cubic graph is at most 10\", Discrete Math. 1992) and Horák, He, and Trotter [HHT93] (\"Induced matchings in cubic graphs\", J. Graph Theory 1993) that every finite graph with Δ ≤ 3 has strong chromatic index at most 10. The @[category research solved] tag is accurate."
+    }
+]

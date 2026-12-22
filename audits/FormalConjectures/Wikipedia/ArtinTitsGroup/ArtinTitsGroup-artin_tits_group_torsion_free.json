@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the torsion-freeness of finite-rank Artin–Tits groups. `ofMatrix M` accurately presents the Artin–Tits group $A(M)$ from `M : CoxeterMatrix B` (with `0` encoding $\\infty$ and `2 ≤ M i j` selecting finite off-diagonal braid relations while omitting $s_i^2 = 1$), and `Monoid.IsTorsionFree` is the right Mathlib predicate (`∀ g ≠ 1, ¬ IsOfFinOrder g`). The `[Finite B]` hypothesis and `@[category research solved]` tag match the cited source: OpenAI, *Harmonic heights and the Artin $K(\\pi, 1)$ conjecture* (September 2026), Corollary 10.1(i), whose Lean formalization (`HarmonicArtin`) passed verification, as well as the statement on Wikipedia's Artin–Tits group page."
+    }
+]

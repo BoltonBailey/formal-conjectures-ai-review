@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma (fully proved in `835.lean`) supporting `property_iff_chromaticNumber`. Given a `(k + 1)`-subset `A` of `Fin (2 * k)`, it accurately states and proves that every `k`-subset contained in `A` is a strict subset of `A`, there are `k + 1` such subsets, and any two distinct such subsets are adjacent in the Johnson graph `J(2 * k, k)` (defined in `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Johnson.lean` with `Adj s t := #(s.val ∩ t.val) + 1 = k`, which avoids natural-number subtraction issues). The docstring, statement, and proof are all consistent and mathematically correct."
+    }
+]

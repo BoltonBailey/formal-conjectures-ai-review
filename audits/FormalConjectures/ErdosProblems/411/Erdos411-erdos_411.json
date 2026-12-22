@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős Problem #411 from erdosproblems.com/411 (Erdős–Graham 1980, p. 81): determining all pairs of positive integers (n, r) such that g_{k+r}(n) = 2 g_k(n) for all sufficiently large k, where g(n) = n + φ(n). The positivity constraints `0 < p.1 ∧ 0 < p.2` exclude the trivial n = 0 case, `∀ᶠ k in atTop` captures \"for all large k\", and the `@[category research open, AMS 11, question value]` convention with `erdos_411.answer` matches the open status of the problem."
+    }
+]

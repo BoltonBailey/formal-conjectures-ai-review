@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved API helper lemma: every vector in an `IsVectorSystem` has unit Euclidean norm (`v i ⬝ᵥ v i = 1`), hence is nonzero (`v i ≠ 0`). Consistent with Definition 1 of Li, Bright, and Ganesh (arXiv:2306.13319)."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the general-interval form of Montgomery's Pair Correlation Conjecture for all `α ≤ β` (Wikipedia, \"Montgomery's pair correlation conjecture\"; Montgomery 1973). Because `zetaPairCorrelationCount T α β` includes diagonal pairs `γ₁ = γ₂` with multiplicity weight `m(γ)²` whenever `0 ∈ [α, β]`, adding the point-mass indicator `if 0 ∈ Set.Icc α β then 1 else 0` to `∫ u in α..β, guePairKernel u` is exact, including at the degenerate case `α = β` (giving `1` at `0` and `0` elsewhere). Properly tagged `@[category research open]`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the unconditional prime-or-squarefree-semiprime ratio theorem from Alaoglu–Erdős (1944, p. 455) and Wikipedia (\"Colossally abundant number\"), proved via the six exponentials theorem (Siegel / Lang 1966 / Ramachandra 1968). Appropriately uses the one-sided strict tie-breaker `AreConsecutiveAlaogluErdosColossallyAbundant`, which matches Alaoglu–Erdős's definition and avoids the `q/p` consecutive ratio that would occur under two-sided `≤` if a four-way tie `N, pN, qN, pqN` existed. Status `@[category research solved]` is accurate."
+    }
+]

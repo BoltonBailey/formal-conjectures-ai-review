@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated against Cohen–Lenstra [CL84] and Cohen [Co93, §5.10]. For an odd prime p and a finite abelian p-group G, `realQuadRadicandsUpTo X` enumerates squarefree radicands d ≥ 2 with 0 < quadFundDisc d ≤ X (bijecting with positive fundamental discriminants 0 < D ≤ X), `HasQuadPSylowIso p G d` checks that the p-Sylow subgroup of Cl(O_{Q(sqrt(d))}) is isomorphic to G (which coincides with the narrow class group's p-Sylow subgroup for odd p), and `cohenLenstraWeight p 1 G` gives the exact unit-rank-1 Cohen–Lenstra weight (∏_{k=1}^∞ (1 - p^{-(k+1)})) / (|G| · |Aut(G)|). The conjecture is genuinely open (`@[category research open]`)."
+    }
+]

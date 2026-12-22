@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the textbook fact J_2 = ∅ (for every n ≥ 1, the reduced numerator of H_n is odd), matching Wikipedia (Harmonic number § Arithmetic properties) and Eswarathasan & Levine (1991). The definition of harmonicNumDivisibleSet properly excludes n = 0, and the theorem is proved in the file with @[category textbook]."
+    }
+]

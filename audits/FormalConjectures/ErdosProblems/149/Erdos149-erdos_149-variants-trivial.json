@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the standard greedy upper bound sq(G) ≤ 2Δ² - 2Δ + 1 (also noted on erdosproblems.com/149). Natural-number subtraction does not underflow for any Δ : ℕ (since 2Δ² ≥ 2Δ for all Δ ∈ ℕ), and the theorem is proved without sorry via strongChromaticIndex_le_two_mul_sq."
+    }
+]

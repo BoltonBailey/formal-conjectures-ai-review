@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the first question of Erdős Problem #790 (erdosproblems.com/790; [Er65], [Er73]) asking to estimate l(n), interpreted as determining its order of growth via `=Θ[atTop]` against `erdos_790.parts.i.answer` under the `@[question value]` convention. The helper definitions `DistinctSubsetSumFree`, `Guarantees`, and `l` (via `Nat.findGreatest`) accurately capture the maximal k such that every n-element subset of ℤ contains a subset B of size at least k with no solutions to a₁ = a₂ + ⋯ + aᵣ in distinct elements of B. Status `@[category research open]` matches the source."
+    }
+]

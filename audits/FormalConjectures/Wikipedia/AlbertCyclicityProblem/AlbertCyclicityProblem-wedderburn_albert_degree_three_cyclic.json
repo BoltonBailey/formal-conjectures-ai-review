@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Wedderburn–Albert theorem ([We21] for $\\operatorname{char} K \\neq 3$, [Al39] for $\\operatorname{char} K = 3$, also cited on Wikipedia's 'Brauer group#Cyclic algebras') that every central division algebra of degree 3 ($\\dim_K D = 9$) over an arbitrary field $K$ is cyclic. The hypotheses (`Field K`, `DivisionRing D`, `Algebra.IsCentral K D`, `FiniteDimensional K D`, `finrank K D = 9`) and `@[category research solved]` tag accurately match the theorem."
+    }
+]

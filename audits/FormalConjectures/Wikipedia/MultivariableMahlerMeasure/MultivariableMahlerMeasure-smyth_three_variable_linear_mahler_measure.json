@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Smyth's 1981 formula (\"On measures of polynomials in several variables\", Bull. Austral. Math. Soc. 23(1), 49–63; also on Wikipedia's \"Mahler measure\" page): `m(1 + x + y + z) = 7 / (2 * π^2) * ζ(3)`. `logMahlerMeasure` uses the natural logarithm over `[0,1]^3`, and `(riemannZeta 3).re` correctly extracts the real value `ζ(3)`. Category `@[category research solved]` is accurate."
+    }
+]

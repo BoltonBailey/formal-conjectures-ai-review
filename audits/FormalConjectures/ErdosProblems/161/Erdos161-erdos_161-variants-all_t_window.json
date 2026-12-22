@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the universal exact-exponent window for all t ≥ 4 near 1/2 from [Ren26] (PALOMAR-2026-12-08-000005). For t ≥ 4, `erdos161PowerSum` sums k from 0 to t - 3 as documented and `0 < erdos161UniversalGap t < 1/2`, ensuring α, β ∈ (0, 1/2); the asymptotic equivalences with (log n)^{1/(t-1)} and between α and β match the docstring and source, and `@[category research solved]` is accurate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the negation of Kaplansky's direct finiteness conjecture (`¬ ∀ K G, IsDedekindFiniteMonoid (MonoidAlgebra K G)`, without assuming G is torsion-free), matching Wikipedia, Kaplansky [Ka69], and the disproof in [OAI26c]. Follows the repository's convention of negating disproved conjectures and tagging them `@[category research solved]`."
+    }
+]

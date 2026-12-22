@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the stronger open variant of Erdős Problem #132 (erdosproblems.com/132) asking whether `minLowMultiplicityDistances n ≥ n^(1 - o(1))`. The condition `∃ E : ℕ → ℝ, E =o[atTop] (fun _ => (1 : ℝ)) ∧ ∀ᶠ n in atTop, (n : ℝ) ^ (1 - E n) ≤ (minLowMultiplicityDistances n : ℝ)` is mathematically equivalent to `∀ ε > 0, ∀ᶠ n, n^(1 - ε) ≤ minLowMultiplicityDistances n`, and `@[category research open, question]` is accurate."
+    }
+]

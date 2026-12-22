@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research solved, question]` statement asserting the existence of a periodic Golay pair of length $106$. Matches the open length-$106$ existence question identified in Lumsden, Kotsireas, and Bright (arXiv:2408.15611), which has since been resolved affirmatively with a Lean 4 formal proof registered at `PALOMAR-2026-12-10-000003`; the positive statement and `solved` category follow `formal-conjectures` conventions."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized against erdosproblems.com/1015 and Erdős (1971), which notes `f(t) ≪ 4^t` via comparison with the diagonal Ramsey number `R(t, t) ≤ 4^t`. The statement `∃ C : ℝ, ∀ t ≥ 1, ∀ᶠ n in atTop, (f t n : ℝ) ≤ C * 4 ^ t` holds (even for all `n` with `C = 1`, including `t = 1, 2` where `f(1, n) = 0` and `f(2, n) ≤ 1`), and `@[category research solved]` is appropriate."
+    }
+]

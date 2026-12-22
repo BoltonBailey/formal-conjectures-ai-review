@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Kunen's theorem [Ku87] (\"Partitioning Euclidean space\", Math. Proc. Cambridge Philos. Soc. 102 (1987), 379–383, cited on erdosproblems.com/1127) that under the Continuum Hypothesis (`𝔠 = ℵ_ 1`), `ℝ^n` can be decomposed into countably many sets with pairwise distinct distances for every `n`."
+    }
+]

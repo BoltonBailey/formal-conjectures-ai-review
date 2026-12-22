@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` equivalence lemma for `IsLMRuler` (defined in this file). Correctly proves that checking `differenceCount A d ≤ d - 1` for `d ∈ Finset.Icc 1 (A.sup id)` is equivalent to checking it for all positive integers `d > 0`, matching the definition of linear-multiplicity (LM) rulers in arXiv:2605.14229 and OEIS A392517."
+    }
+]

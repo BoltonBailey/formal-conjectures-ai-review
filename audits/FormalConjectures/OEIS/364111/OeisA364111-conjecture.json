@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Peter Bala's 2023 supercongruence conjecture from OEIS A364111: a(n * p^r) ≡ a(n * p^(r-1)) (mod p^(3r)) for all primes p ≥ 5 and positive integers n, r, where a(n) = ∑_{k=0}^n C(n+k-1, k)^2 C(2n-2k, n-k) C(2k, k). Natural-number subtraction does not underflow for n ≥ 1 (and agrees at n = 0 where a(0) = 1), and the @[category research solved] tag matches the Lean-verified proof by Wentao Li (PALOMAR-2026-11-16-000004)."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Basic API lemma stating that every permutation lies within Kendall tau distance one of itself (`WithinOne c c`), matching the definition of the closed radius-1 ball `WithinOne` (and Definition 2.8 of arXiv:2303.02349). Proved directly by `Or.inl rfl`."
+    }
+]

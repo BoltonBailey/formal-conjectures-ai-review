@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Erdős Problem #112 on erdosproblems.com/112: `dirRamsey n m` is the least `N` such that every directed graph on `Fin N` contains an independent set of size `n` (no edge in either direction, via `toSimpleGraphInclusive`) or a transitive tournament of size `m` (`l.Nodup ∧ l.Pairwise G.Adj`). Allowing loops and 2-cycles in `Digraph` does not change `k(n,m)` relative to oriented graphs because deleting loops and one arc from each 2-cycle preserves independent sets and can only destroy transitive tournaments. Uses the `@[question value]` and `@[category research open]` conventions appropriately."
+    }
+]

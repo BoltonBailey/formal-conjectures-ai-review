@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős's upper-bound conjecture in [Er79d] and erdosproblems.com/451 that `n_k < e^{o(k)}`, i.e., `n_k < e^{ε k}` for every `ε > 0` and all sufficiently large `k`. The `@[category research open]` tag is accurate as this upper bound remains open."
+    }
+]

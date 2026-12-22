@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and tagged @[category research solved]. Matches OEIS A007593 and the cited Palomar Registry entry PALOMAR-2026-11-28-000002 (Alexander Violette's June 2026 four-prime-factor counterexample), refuting the claim that every 2-hyperperfect number has the form 3^m * (3^(m+1) - 2) with m ≥ 1 and 3^(m+1) - 2 prime. For m ≥ 1, 3^(m+1) ≥ 9 so ℕ subtraction does not underflow, and m = 0 would yield 1 which is neither prime nor 2-hyperperfect."
+    }
+]

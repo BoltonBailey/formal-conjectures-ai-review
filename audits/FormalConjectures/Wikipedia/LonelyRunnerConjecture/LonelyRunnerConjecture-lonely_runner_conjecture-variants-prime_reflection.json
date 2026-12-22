@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the prime-reflection theorem (`hasLR_of_prime_reflection`) in Palomar Registry entry PALOMAR-2026-12-08-000046 (`BoundedLRC.lean`, Silver 2026). The hypotheses `q.Prime`, `3 * n + 4 ≤ 2 * q`, and `q ≤ 2 * n + 1` accurately encode `(3n + 4)/2 ≤ q ≤ 2n + 1` and implicitly enforce `n ≥ 2` (avoiding `n = 0`), and `v : Fin n ↪ ℤ` with `1 ≤ v i ≤ q - 1` accurately encodes `n` distinct speeds in `{1, ..., q - 1}`."
+    }
+]

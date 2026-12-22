@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and categorized (`research open, question`): the decidability of the 3-pair Post correspondence problem remains open, and under `formal-conjectures` conventions an open `@[question]` states the positive proposition `ComputablePred (HasFixedSizePCPSolution 3)` directly."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the Sudakov–Tomon theorem [ST23] (*Matrix discrepancy and the log-rank conjecture*, arXiv:2311.18524) that $D(f) = O(\\sqrt{\\operatorname{rank}_{\\mathbb{R}}(M_f)})$ for all finite two-party Boolean functions. The additive `+ C` handles $\\operatorname{rank}_{\\mathbb{R}}(M_f) = 0$ (and absorbs constants for rank 1), and all definitions match the paper's setting for $\\{0, 1\\}$-matrices. Category `@[category research solved]` is appropriate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the \"almost all $N$\" variant from erdosproblems.com/468 (Erdős–Graham 1980, p. 93) as the existence of a single exceptional set `E : Set ℕ` with natural density `0` (`Set.HasDensity E 0`) outside of which `SmallWitness N ε` holds for all sufficiently large $N$ and every $\\varepsilon > 0$. By standard diagonalization, this is equivalent to requiring the failure set for each $\\varepsilon > 0$ to have natural density $0$."
+    }
+]

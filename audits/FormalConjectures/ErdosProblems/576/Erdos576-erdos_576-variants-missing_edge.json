@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Erdős–Simonovits [ErSi70] result (cited on erdosproblems.com/576) that removing one edge from the 3-cube Q_3 yields extremal number Θ(n^(3/2)), quantified over all edges `e ∈ (hypercube 3).edgeSet` via `deleteEdges {e}` with `@[category research solved]`."
+    }
+]

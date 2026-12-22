@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Erdős Problem 1127 (erdosproblems.com/1127) as the ZFC equivalence between the Continuum Hypothesis (`𝔠 = ℵ_ 1`) and `∀ n : ℕ, Decomposable n`. `Decomposable n` asks for a countable cover of `EuclideanSpace ℝ (Fin n)` by sets with `PairwiseDistinctDistances` (equivalent to a countable partition since the property is hereditary), and `n = 0` holds trivially. Matches the solved/independent status via Kunen [Ku87] and Erdős–Hajnal."
+    }
+]

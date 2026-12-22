@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Faithfully formalizes the second question of Erdős Problem 919 (erdosproblems.com/919): whether there is a graph on the ordinal ω₂² with chromatic number ℵ₁ such that every subgraph on a vertex set of order type < ω₂² has chromatic number ≤ ℵ₀. The induced-subgraph formulation is equivalent to all subgraphs, and `@[category research open, question]` accurately reflects that the question remains open in ZFC (known to hold under CH, while consistency of its negation is open)."
+    }
+]

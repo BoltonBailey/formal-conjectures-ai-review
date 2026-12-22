@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the standard sharpness construction for Erdős Problem #149 (erdosproblems.com/149): the blow-up C₅[t] achieves sq(C₅[t]) = (5/4)Δ² for all t : ℕ (with arbitrarily large even Δ = 2t), proved without sorry. The @[category textbook] tag is appropriate."
+    }
+]

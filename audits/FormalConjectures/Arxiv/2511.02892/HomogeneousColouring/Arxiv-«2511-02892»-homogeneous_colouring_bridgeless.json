@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Problem 5.2 of B. Lužar and R. Soták in arXiv:2511.02892 (Open problems of the 33rd Workshop on Cycles and Colourings): \"There is a finite number of connected bridgeless cubic graphs that do not admit a 2-homogeneous coloring.\" Since there are only finitely many simple graphs of bounded order up to isomorphism, stating `∃ N : ℕ` such that every connected (`G.Connected`), cubic (`G.IsRegularOfDegree 3`), bridgeless (`∀ u v, G.Adj u v → ¬ G.IsBridge s(u, v)`) finite simple graph with `N < Fintype.card V` admits a 2-homogeneous colouring (`∃ c : V → ℕ, IsHomogeneousColoring G 2 c`) is mathematically equivalent to the stated open problem, and `@[category research open]` is appropriate."
+    }
+]

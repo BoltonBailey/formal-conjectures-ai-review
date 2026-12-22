@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Problem 1.1 of arXiv:2511.02892 (J. Barát, \"Non-nested matching\", in A. Onderko (ed.), Open problems of the 33rd Workshop on Cycles and Colourings, 2025). The definitions Nested, IsMatching, IsNonNestedMatching, and HasMonoNonNestedMatching accurately capture 2-colorings of the ordered complete graph K_m on Fin m (canonicalizing each edge as (i, j) with i < j) and monochromatic non-nested matchings of size n. For n ≥ 1, IsLeast {m | HasMonoNonNestedMatching m n} (ramsey_non_nested.answer n) accurately captures the open value question asking for the smallest such m, and the @[category research open, question value] attributes match the source."
+    }
+]

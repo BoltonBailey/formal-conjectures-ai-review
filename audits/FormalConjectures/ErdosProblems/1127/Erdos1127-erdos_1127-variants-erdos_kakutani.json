@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Erdős–Kakutani theorem [ErKa43] (\"On non-denumerable graphs\", Bull. Amer. Math. Soc. 49 (1943), 457–461, cited on erdosproblems.com/1127) that the Continuum Hypothesis (`𝔠 = ℵ_ 1`) is equivalent to `ℝ \\ {0}` being a countable union of `ℚ`-linearly independent sets (`LinearIndepOn ℚ id (A i)`), properly excluding `0`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the equal-part corollary of Nikiforov's theorem for 2-graphs [Ni08] (as formalized in [Ren26] / PALOMAR-2026-12-08-000005): `HypergraphNikiforovAt 2 d` for d ≥ 2 asserts that an N-vertex graph with at least ε N^d copies of K_d contains a balanced complete d-partite subgraph K_d(m) with m ≥ c log N. The docstring accurately notes that this is the equal-part corollary without the polynomial-size part, and `@[category research solved]` is accurate."
+    }
+]

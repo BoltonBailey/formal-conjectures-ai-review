@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the sandwich bound $\\lfloor (N - 1)/2 \\rfloor \\le K(N) \\le \\lceil N/2 \\rceil$ for all $N \\ge 7$, matching Chen [Ch26] and Palomar Registry entry `PALOMAR-2026-11-29-000018` (v2). In `ℕ`, `(N - 1) / 2` and `(N + 1) / 2` faithfully represent $\\lfloor (N - 1)/2 \\rfloor$ and $\\lceil N/2 \\rceil$ without underflow for $N \\ge 7$, and the bound is consistent with all known exact values ($N \\le 11$ and $N \\ge 13$)."
+    }
+]

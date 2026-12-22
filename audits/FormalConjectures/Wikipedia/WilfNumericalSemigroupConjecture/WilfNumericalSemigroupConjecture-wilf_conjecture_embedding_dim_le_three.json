@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches Fröberg, Gottlieb, and Häggkvist [FGH87, Theorem 20] (and its linked Palomar Registry entry PALOMAR-2026-11-29-000048), which establishes Wilf's inequality $c(S) \\le e(S) n(S)$ for all numerical semigroups with embedding dimension $e(S) \\le 3$. All definitions and edge cases ($e(S) = 1, 2, 3$; $e(S) = 0$ vacuous) are accurately formalized, and `@[category research solved]` is appropriate."
+    }
+]

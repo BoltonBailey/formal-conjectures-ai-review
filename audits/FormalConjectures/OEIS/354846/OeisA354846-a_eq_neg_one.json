@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Purely self-contained API lemma proved in the file; accurately characterizes the fallback branch `a n = -1` when no composite `k` satisfies `primeSumCount k = n`."
+    }
+]

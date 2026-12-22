@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the quantitative core of Open Quantum Problem 14 (IQOQI Vienna `oqp.iqoqi.oeaw.ac.at/tough-error-models`; Krüger & Werner, arXiv:quant-ph/0504166, Problem 14): determining the maximum guaranteed code dimension `c(e, n)` for all `e`-dimensional error spaces on `ℂ^n` (`e ≤ n^2`) under the Knill–Laflamme condition `P_C A^* B P_C = λ(A, B) P_C`, without assuming `I ∈ E`. Properly uses `@[category research open, question value]` with a uniquely determined answer function, and clearly documents that the qualitative part asking for explicit tough error models is omitted."
+    }
+]

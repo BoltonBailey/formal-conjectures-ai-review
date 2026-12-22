@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalized open conjecture matching OEIS A230022 Conjecture (i) and Z.-W. Sun, arXiv:1402.6641, Conjecture 2.10: for all `n > 0`, `a(n) ≥ √(n - 1)` with equality only for `n = 2` or `n = 26`. `Nat.primeCounting` counts primes `≤ x` and is monotone, so `Nat.primeCounting ((k + 1) * n) - Nat.primeCounting (k * n)` accurately counts primes in `(kn, (k+1)n]` for `0 ≤ k < n`. Since `n > 0` and both `a n` and `√(n - 1)` are nonnegative, squaring both sides (`n - 1 ≤ a n ^ 2` and `a n ^ 2 = n - 1 → n = 2 ∨ n = 26`) is an exact equivalence."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes the classical Mehlhorn–Schmidt log-rank lower bound $D(f) \\ge \\log_2 \\operatorname{rank}_{\\mathbb{R}}(M_f)$ cited from Wikipedia (Log-rank conjecture). The hypothesis `∃ x y, f x y = true` ensures $M_f \\ne 0$ (so $\\operatorname{rank}_{\\mathbb{R}}(M_f) \\ge 1$ and $X, Y$ are nonempty), and the protocol tree definition (`Protocol`, `Protocol.depth`, `detCommComplexity`) yields at most $2^{D(f)}$ monochromatic leaves, so $\\operatorname{rank}_{\\mathbb{R}}(M_f) \\le 2^{D(f)}$. Category `@[category textbook]` is appropriate."
+    }
+]

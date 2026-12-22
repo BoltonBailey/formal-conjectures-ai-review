@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The declaration accurately formalizes Cramér's $O(N (\\log N)^4)$ upper bound on the sum of squares of the first $N$ prime gaps unconditionally. Using `primeGap n = (n + 1).nth Nat.Prime - n.nth Nat.Prime` (0-indexed, strictly increasing so no `ℕ` subtraction underflow), the sum over `Finset.range N` casts to `ℝ` and compares via `=O[atTop]` against `N * (log N)^4`. This matches the conclusion of `erdos_233.variants.upper_bound` (Cramér's conditional bound under RH cited from erdosproblems.com/233, which has a linked Lean 4 proof) with the RH hypothesis dropped based on Alpöge's Lean-verified proof of the Riemann Hypothesis ([Al26], alpo.ge/remark.pdf, Nov 2026), matching the `@[category research solved]` tag."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the infinite-order consequence of Hayman [Ha60] (cited in Hayman–Lingham Problem 2.6 and erdosproblems.com/514): there exists an entire transcendental function of infinite order (with M(r) → ∞) that has finite order (log log |f(z)| = O(log |z|), i.e., |f(z)| ≤ exp(|z|^C) eventually) on every asymptotic path where f → ∞. The docstring transparently notes that this states the infinite-order consequence rather than the full arbitrary-growth version."
+    }
+]

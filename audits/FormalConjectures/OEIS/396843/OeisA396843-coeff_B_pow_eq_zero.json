@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly states and proves that `coeff e (B ^ d) = 0` for `e < 2 * d`, reflecting that `B` has valuation at least 2."
+    }
+]

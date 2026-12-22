@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved API lemma showing that IsNormalLatticeDefinable G (defined via Mathlib's Set.Definable₁ over ∅) is equivalent to the existence of a single Language.order formula φ satisfying DefinesNormal φ G."
+    }
+]

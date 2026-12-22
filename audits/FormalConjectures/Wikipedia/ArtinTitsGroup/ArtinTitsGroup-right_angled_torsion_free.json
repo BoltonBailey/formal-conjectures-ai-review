@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes torsion-freeness of finite-rank right-angled Artin–Tits groups as in Charney (2007), *An introduction to right-angled Artin groups* (Geom. Dedicata 125, 141–158), and Wikipedia's Artin–Tits group page. The condition `∀ i j : B, i ≠ j → M i j = 2 ∨ M i j = 0` accurately encodes $m_{ij} \\in \\{2, \\infty\\}$ under Mathlib's `CoxeterMatrix` convention, and `@[category research solved]` is appropriate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma stating `(state t).earlier.length = t`. It is mathematically accurate, proved directly by induction on `t`, and completely consistent with the definitions of `State`, `step`, and `state` in the file."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Problem 3 (odd factors part) from D. Borwein, J. M. Borwein, P. B. Borwein, and R. Girgensohn, \"Giuga's conjecture on primality\" (Amer. Math. Monthly 103, 1996, §4): \"Find a Giuga sequence which consists of odd factors (or odd primes) only, or prove that none exist.\" `IsGiugaSequence S v` accurately encodes a finite strictly increasing sequence of integers > 1 with positive integer value ∑ 1/x - ∏ 1/x = v (pairwise coprimality and distinctness follow automatically). Matches the `@[category research solved, question]` convention (settled positively by D. Phillips, 2026, with a 26-term odd Giuga sequence of value 1)."
+    }
+]

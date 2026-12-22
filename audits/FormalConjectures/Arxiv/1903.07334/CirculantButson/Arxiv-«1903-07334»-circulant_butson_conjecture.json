@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Conjecture 3.1 of Tai Do Duc (arXiv:1903.07334, *Necessary Conditions for the Existence of Group-Invariant Butson Matrices and a New Family of Perfect Arrays*, Designs, Codes and Cryptography, 2020), equivalent to Mow's minimum-alphabet conjecture for perfect polyphase sequences. For positive integers `n` and `h`, `∃ v : Fin n → ℂ, IsButsonHadamard h (Matrix.circulant v)` accurately captures the existence of a circulant Butson Hadamard matrix $\\mathrm{BH}(\\mathbb{Z}_n, h)$, and `Admissible n h` (`n ∣ h ^ 2 ∧ (n % 4 = 2 → 4 ∣ h)`) is mathematically equivalent to the two conditions $\\nu_p(h) \\ge \\lceil \\nu_p(n)/2 \\rceil$ for all primes $p \\mid n$ and $\\nu_2(h) \\ge 2$ when $n \\equiv 2 \\pmod 4$. The conjecture remains open in general (`@[category research open]`)."
+    }
+]

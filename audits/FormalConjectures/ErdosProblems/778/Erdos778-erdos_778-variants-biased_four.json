@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Malekshahian and Spiro (arXiv:2410.18304 revised/published version, Theorem 3): for all sufficiently large n, Bob has a winning strategy in the biased clique game Clique_{(1,4)}(n) where Bob claims 4 edges per turn and must achieve a strictly larger clique than Alice. Matches Filter.atTop and @[category research solved] status."
+    }
+]

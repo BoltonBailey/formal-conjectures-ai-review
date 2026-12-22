@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated solved variant of Brandão et al. (2015, arXiv:1305.5278, Appendix B, Proposition 5) and Klimesh (2007, arXiv:0709.3680, Theorem 2) where the majorizing vector `q` is approximated in `ℓ¹` rather than `p`. The hypothesis `hzero : ¬ ((∃ i, p i = 0) ∧ (∃ i, q i = 0))` is necessary and sufficient for equivalence with `∀ r : ℝ, klimeshFnEReal r p ≤ klimeshFnEReal r q` (as documented in the docstring), and all edge cases (uniform `q`, pure `q`, `d = 0, 1`) hold. Category `research solved` is accurate."
+    }
+]

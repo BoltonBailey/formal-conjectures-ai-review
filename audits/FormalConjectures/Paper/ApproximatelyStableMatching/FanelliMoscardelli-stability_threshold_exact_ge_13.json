@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the exact universal rank-improvement stability threshold $K(N) = \\lceil N/2 \\rceil - 1$ for all $N \\ge 13$ (both even and odd), matching the Lean-verified result in Palomar Registry entry `PALOMAR-2026-11-28-000033` (v1). The underlying definitions in `FormalConjecturesForMathlib/Combinatorics/Roommates.lean` (`CompleteProfile`, `IsKBlockingPair`, `IsKStable`, `stabilityThreshold`) faithfully capture Fanelli and Moscardelli's (ECAI 2025, `10.3233/FAIA251234`) complete strict preference model with singles ranked $N$, and `(N + 1) / 2 - 1` equals $\\lceil N/2 \\rceil - 1$ in `ℕ` without underflow for $N \\ge 13$."
+    }
+]

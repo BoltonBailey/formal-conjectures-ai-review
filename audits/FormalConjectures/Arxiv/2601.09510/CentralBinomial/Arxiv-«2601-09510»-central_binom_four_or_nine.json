@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Conjecture 1.1 of Holdum, Klausen, and Rasmussen (arXiv:2601.09510, \"Powers in prime bases and a problem on central binomial coefficients\"). Conjecture 1.1 asserts that 4 or 9 divides binom(2n, n) for all n > 4 except n = 64 and n = 256; restricting to 256 < n (as noted in the docstring) is mathematically equivalent since all non-exceptional cases with 4 < n <= 256 hold, and the conjecture is open (`@[category research open]`)."
+    }
+]

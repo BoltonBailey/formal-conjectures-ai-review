@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the existence of a finite translational tile `F ⊆ ℤ³` that tiles `ℤ³` but admits no fully periodic tiling, answering the `ℤ³` part of Question 10.2 of Greenfeld–Tao (arXiv:2211.15847) negatively as proved and Lean-formalized in OpenAI's September 2026 preprint [OAI26] (`openai/math`, `lean/docs/155.md`). Properly marked `@[category research solved]`."
+    }
+]

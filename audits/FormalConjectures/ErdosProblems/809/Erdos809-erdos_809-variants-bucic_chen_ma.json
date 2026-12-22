@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the k ≥ 4 case of the Burr–Erdős–Graham–Sós conjecture proved by Bucić, Chen, and Ma ([BCM26], arXiv:2603.18952): χ_S(n, ⌊n²/4⌋ + 1, C_{2k+1}) ~ n²/8 as n → ∞ for every k ≥ 4. Tags and definitions match the source."
+    }
+]

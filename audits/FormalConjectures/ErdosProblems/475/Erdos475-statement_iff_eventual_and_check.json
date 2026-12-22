@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained proved API lemma correctly stating that `Statement` is equivalent to the existence of a threshold `N` with both a tail proof and `checkBelow N = true`."
+    }
+]

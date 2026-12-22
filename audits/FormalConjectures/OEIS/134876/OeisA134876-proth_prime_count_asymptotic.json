@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Verified against OEIS A134876 (and Wolfram MathWorld's Proth prime entry citing Ordowski's 2014 conjecture on A134876). `OeisA134876.a n` accurately counts odd integers `k < 2^n` for which `k * 2^n + 1` is prime (matching initial values 1, 2, 1, 3, 4 for n = 1..5). `proth_prime_count_asymptotic` faithfully formalizes the open conjecture `a(n) ~ 2^n / (2 * n * log 2)` (with `Real.log` being the natural logarithm) as `Filter.Tendsto` to `nhds 1` along `Filter.atTop`, and `@[category research open]` is accurate."
+    }
+]

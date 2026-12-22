@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated solved research theorem matching Higman [Hi40], Bass–Milnor–Serre [BMS67], Cohen [Co73, §11], and Wikipedia (Whitehead torsion): for n ≥ 1, `Multiplicative (ZMod n)` is the finite cyclic group C_n, and Wh(C_n) = 0 iff n ∈ {1, 2, 3, 4, 6}. The hypothesis `1 ≤ n` properly excludes `ZMod 0 ≅ ℤ`. Category `@[category research solved]` is appropriate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "The API helper lemma is correctly stated and proved without sorry: for any finite nonempty simple graph `G`, `G.exists_eccent_eq_radius` yields a vertex in `centerFinset G`, so `radialCircleOrders G` (the image of `centerFinset G` under `(radialCircle G ·).card`) is nonempty."
+    }
+]

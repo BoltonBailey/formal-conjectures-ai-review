@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Erdős–Hajnal impossibility result (cited on erdosproblems.com/1127) that when the Continuum Hypothesis fails (`ℵ_ 1 < 𝔠`), `ℝ` cannot be decomposed into countably many sets with `PairwiseDistinctDistances`. The docstring accurately notes this is the immediate corollary of their four-points/four-distances theorem."
+    }
+]

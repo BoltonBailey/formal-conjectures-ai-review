@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "Matches the definition of $|D_n \\setminus \\bigcup_{m < n} D_m|$ and the open status on erdosproblems.com/468 (from Erdős–Graham 1980, p. 93), and follows the upstream `@[question value]` convention. Minor caveat: the source's open-ended question (\"What is the size of $D_n \\setminus \\bigcup_{m < n} D_m$?\") asks for the asymptotic/qualitative behavior of the sequence rather than an exact formula, so `newCount = erdos_468.parts.i.answer` (where `newCount : ℕ → ℕ` is already explicitly defined) leaves unspecified what constitutes a non-trivial answer."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulates the linear-shift correlation form of Chowla's conjecture on the Liouville function (a special case of Chowla [Ch65, p. 96], and the standard statement in Matomäki–Radziwiłł–Tao [MRT15] and Tao [Ta16]). Using Mathlib's `ArithmeticFunction.liouville`, `1 ≤ k` excludes the empty product, `Function.Injective h` excludes repeated shifts, and `n ∈ Finset.Icc 1 N` ensures `n + h i ≥ 1` so `liouville 0 = 0` is never hit. Correctly tagged `@[category research open]` since the conjecture is open for all `k ≥ 2`."
+    }
+]

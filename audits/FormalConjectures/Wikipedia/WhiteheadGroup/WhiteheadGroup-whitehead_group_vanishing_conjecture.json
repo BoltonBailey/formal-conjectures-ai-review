@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated open research conjecture matching Wikipedia (Whitehead torsion) and Milnor [Mi66]: for every torsion-free group G (accurately formalized via `Monoid.IsTorsionFree G`), the Whitehead group Wh(G) vanishes (`HasTrivialWhiteheadGroup G`). Category `@[category research open]` is appropriate."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Open Quantum Problem 36 (oqp.iqoqi.oeaw.ac.at/composition-of-decoherence-functionals; Boës & Navascués, Phys. Rev. A 95, 022114, 2017, arXiv:1609.09723) in its equivalent tensor-power form, stating the negative answer as `¬ ∃ ...` in accordance with `@[question]` and `@[category research solved]` conventions. Weak positivity (`0 ≤ eventValue D A` under `ComplexOrder`), Hermiticity, normalization, `PosSemidef`, and tensor powers are all faithfully defined, and edge cases (`n = 0`, `m = 0`, `d x = 0`) behave properly. Requiring decoherence only on single-experiment partitions is explicitly documented and yields a strictly stronger negative theorem that follows from Dowker & Wilkes (2022, arXiv:2011.06120, Lemma 12) combined with Boës & Navascués (2017, Section III)."
+    }
+]

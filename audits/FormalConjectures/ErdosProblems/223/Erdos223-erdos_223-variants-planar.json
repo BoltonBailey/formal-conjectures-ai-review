@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the planar diameter-pair theorem (erdosproblems.com/223; Swanepoel arXiv:0707.0213 §1.2): for all `n ≥ 3`, the maximum number of diameter pairs among `n` points in `ℝ^2` is `n`. The `3 ≤ n` hypothesis appropriately excludes `n = 2`. Status `@[category research solved]` is accurate."
+    }
+]

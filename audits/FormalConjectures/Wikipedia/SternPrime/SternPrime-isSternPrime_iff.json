@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the Wikipedia article \"Stern prime\" and OEIS A042978, which list `2, 3, 17, 137, 227, 977, 1187, 1493` as the eight known Stern primes and note it is open whether this list is complete (equivalently, whether 1493 is the largest Stern prime). The bidirectional characterization `∀ q : ℕ, IsSternPrime q ↔ q ∈ ({2, 3, 17, 137, 227, 977, 1187, 1493} : Set ℕ)` with `@[category research open, question]` accurately formalizes this open problem."
+    }
+]

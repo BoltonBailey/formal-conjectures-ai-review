@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Accurately formalizes Corollary 5 / the exact evaluation P(4) = 7 over every field F from Singh (\"Lower Bounds for Naslund's Crossing Problem\", Arth-Singh/crossing-lower-bounds), asserting both the existence of a splitting of S_4 with rank B + rank R(C) = 7 and the lower bound 7 ≤ rank B + rank R(C) for all splittings. Category `research solved` is accurate."
+    }
+]

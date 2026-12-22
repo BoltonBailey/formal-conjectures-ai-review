@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the classical planar square-grid upper bound `F_2(n) ≪ n^{1/2} / (log n)^{1/4}` (via Landau's bound on sums of two squares) cited from erdosproblems.com/1208."
+    }
+]

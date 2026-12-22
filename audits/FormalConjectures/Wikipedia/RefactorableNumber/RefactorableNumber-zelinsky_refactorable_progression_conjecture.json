@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Zelinsky's (2002) Conjecture 32 (\"Any arithmetic progression of positive integers which contains a tau number contains infinitely many tau numbers\"). Requiring for every modulus `m ≥ 1` and refactorable `n₀` that there exists a refactorable `n > n₀` with `n ≡ n₀ [MOD m]` is directly equivalent (as noted in the docstring) to every arithmetic progression containing a refactorable number containing infinitely many, and the file includes a complete Lean proof via Dirichlet's theorem and `n₀ * p ^ (p - 1)`, justifying `@[category research solved]`."
+    }
+]

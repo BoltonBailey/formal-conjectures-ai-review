@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved API helper lemma for the OEIS A087207 sequence `a`: for any prime `p` and nonzero `k`, `a (p ^ k) = 2 ^ (Nat.primeCounting p - 1)`. This matches the definition of A087207 on OEIS (https://oeis.org/A087207), where `a(n)` is the sum of `2^(π(p) - 1)` over distinct prime factors `p` of `n`, and the docstring accurately reflects the `k ≠ 0` hypothesis."
+    }
+]

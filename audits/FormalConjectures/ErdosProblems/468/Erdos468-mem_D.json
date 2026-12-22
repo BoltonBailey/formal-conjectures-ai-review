@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly characterizes membership in `D n` in terms of a divisor `t ∣ n` with `n ≠ 0`, `1 < t`, and `prefixSum n t = N`, and is proved without `sorry`. Matches the definition of $D_n$ on erdosproblems.com/468."
+    }
+]

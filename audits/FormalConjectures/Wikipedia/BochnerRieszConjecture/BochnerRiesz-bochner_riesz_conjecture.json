@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "Matches the Bochner–Riesz conjecture for n ≥ 4 on Wikipedia (https://en.wikipedia.org/wiki/Bochner%E2%80%93Riesz_mean#Bochner%E2%80%93Riesz_conjecture): `bochnerRieszSymbol` defines (1 - |ξ|²)_+^δ, `bochnerRieszMean` matches the inverse Fourier transform of the multiplied `𝓕 f` under Mathlib's `2π` Fourier convention, `1 < p` with `p : NNReal` captures 1 < p < ∞, and `eLpNorm` boundedness on Schwartz functions is equivalent to L^p(ℝⁿ) boundedness (uniformly in R > 0 by dilation invariance). Minor documentation error in the module docstring (line 31), which reverses the known and open directions by claiming δ > max{0, n|1/2 - 1/p| - 1/2} is already known to imply L^p-boundedness when in fact necessity is known and sufficiency (which the theorem states) is the open conjecture."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Verified against arXiv:2406.03497 (\"Divisor Functions: Train-like Structure and Density Properties\" by Evelina Dubovski) and Wolke (1977). Wolke's conjecture states that for every real a ≥ 1 and every ε > 0, the inequality |σ(n)/n - a| ≤ n^{-(1 - ε)} (equivalently < n^{-(1 - ε)}) has infinitely many positive integer solutions n. In Lean, `σ 1 n` is Mathlib's sum-of-divisors function, `0 < n` restricts to positive integers (avoiding n = 0), and `Set.Infinite` accurately captures having infinitely many solutions. The `@[category research open]` tag accurately reflects that the conjecture remains open for general real a ≥ 1 (arXiv:2406.03497 proves it only for points in the range of f_s)."
+    }
+]

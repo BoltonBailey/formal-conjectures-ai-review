@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained proved API lemma correctly computing coeff 2 (egf a)⁻¹ = -5 / 2 from a(0) = 1, a(1) = 1, a(2) = 7."
+    }
+]

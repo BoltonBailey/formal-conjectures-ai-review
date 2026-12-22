@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Euclidean counterexample in `ℝ³` from [OAI26]: there exists a finite set `F ⊆ ℤ³` whose unit-cube thickening `Thickening F = ⋃_{z ∈ F} (z + [0, 1]³)` tiles `ℝ³` up to null sets (`AETiles`) but admits no tiling invariant under a rank-3 lattice (`EuclideanFullyPeriodic`). Properly marked `@[category research solved]`."
+    }
+]

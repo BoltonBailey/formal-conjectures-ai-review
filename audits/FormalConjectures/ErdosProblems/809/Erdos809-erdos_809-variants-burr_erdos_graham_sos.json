@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the quadratic lower bound of Burr, Erdős, Graham, and Sós ([BEGS89]): for every k ≥ 3, there exists c > 0 such that χ_S(n, ⌊n²/4⌋ + 1, C_{2k+1}) ≥ c n² for all sufficiently large n. Tags and definitions match the source."
+    }
+]

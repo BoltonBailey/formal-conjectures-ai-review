@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and proved API lemma: every element of an ideal I lies in its tight closure I^* (witnessed by c = 1 \\in R^\\circ), matching the standard property I \\subseteq I^* in [HH90]."
+    }
+]

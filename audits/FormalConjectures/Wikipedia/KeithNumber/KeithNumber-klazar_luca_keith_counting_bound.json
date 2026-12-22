@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated `@[category research solved]` theorem matching Theorem 1.2 of Klazar and Luca (2007, \"Counting Keith numbers\", J. Integer Seq. 10, Article 07.2.2; arXiv:math/0608419), which proves `#K(x) ≪ x / √(log x)` for `x ≥ 2`. The domain condition `2 ≤ x` ensures `Real.log (x : ℝ) > 0`, and `{N : ℕ | N ≤ x ∧ IsKeithNumber N}.ncard` accurately counts base-10 Keith numbers up to `x`."
+    }
+]

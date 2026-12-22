@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the Erdős–Oler conjecture as cited in Graham and Lubachevsky (arXiv:math/0406252), Oler (1961), and Amore (arXiv:2212.12287). Using the standard equivalent center formulation (removing the `√3` margin of unit-diameter disks), any `Nat.triangular k - 1 = k(k+1)/2 - 1` points in `ℝ²` at pairwise Euclidean distance `≥ 1` lying in a closed equilateral triangle of side length `s` require `k - 1 ≤ s` for `k ≥ 2`. The `IsTriangularPacking` predicate accurately encodes 3-vertex equilateral triangles in `ℝ²` via `convexHull`, and the conjecture remains `@[category research open]`."
+    }
+]

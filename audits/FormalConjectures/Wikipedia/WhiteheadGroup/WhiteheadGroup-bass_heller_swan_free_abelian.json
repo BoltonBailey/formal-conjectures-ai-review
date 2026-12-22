@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated solved research theorem matching Bass–Heller–Swan [BHS64] and Wikipedia (Whitehead torsion): `Multiplicative (Fin d → ℤ)` represents the finitely generated free abelian group Z^d for all d : ℕ, and `HasTrivialWhiteheadGroup` faithfully expresses Wh(Z^d) = 0. Category `@[category research solved]` is appropriate."
+    }
+]

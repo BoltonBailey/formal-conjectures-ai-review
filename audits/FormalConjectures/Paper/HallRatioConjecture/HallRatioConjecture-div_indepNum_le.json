@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained @[category API] helper lemma (fully proved without sorry). Correctly formalizes |S| / α(G[S]) ≤ ∑_T w(T) for any fractional coloring w and vertex subset S (handling the empty S case cleanly via Lean's division by zero returning 0 ≤ ∑_T w(T)), directly supporting the proof of ρ(G) ≤ χ_f(G)."
+    }
+]

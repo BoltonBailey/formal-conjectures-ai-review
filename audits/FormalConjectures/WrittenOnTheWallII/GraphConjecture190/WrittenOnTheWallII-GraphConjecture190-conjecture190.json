@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "The Lean statement of `conjecture190` accurately formalizes WOWII Conjecture 190: for a finite simple connected graph $G$ on $n > 1$ vertices (`[Nontrivial α]`), `(G.Ls + 1) / 2 ≤ G.secondSmallestDegree` (using real division since `G.Ls : ℝ` is the maximum number of leaves of a spanning tree, and `G.secondSmallestDegree : ℕ` is the second entry of the nondecreasing degree sequence, matching DeLaViña's $\\sigma(G)$) implies the existence of a Hamiltonian path (`∃ a b, ∃ p : G.Walk a b, p.IsHamiltonian`). However, the `@[category research open]` tag is outdated relative to the literature: since $L_s(G) = n - \\gamma_c(G)$ for connected graphs on $n \\ge 3$ vertices (and $n = 2$ is vacuous), the inequality is equivalent to $\\gamma_c(G) \\ge n - 2\\delta' + 1$, which was proved to imply traceability by P. Mafuta in \"On a conjecture of Chellali and Favaron regarding connected domination numbers\" (Electronic Journal of Mathematics, 2024; following the minimum-degree case proved by Mafuta, Mukwembi, and Munyira in Discrete Applied Mathematics 255, 2019). There is also a minor typo (\"hBcfree\") in the module docstring."
+    }
+]

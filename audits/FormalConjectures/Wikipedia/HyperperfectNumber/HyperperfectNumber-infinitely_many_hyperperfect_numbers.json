@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated and tagged @[category research open]. Matches the open problem of whether there are infinitely many non-perfect hyperperfect numbers (k ≥ 2, OEIS A007592), consistent with the docstring and standard literature (Guy 2004, §B2)."
+    }
+]

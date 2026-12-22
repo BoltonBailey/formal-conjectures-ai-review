@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (proved in-file without sorry): correctly characterizes invariance of `orbitDist` under `k`-fold amplification (`[Nonempty ι]`, `[NeZero k]`) in terms of minimizing the intertwining residual `‖B * U - U * A‖`."
+    }
+]

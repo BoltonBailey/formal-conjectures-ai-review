@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the disproof of the Fiz Pontiveros–Griffiths–Morris [PGM20] conjecture that R(3, k) * log k / k^2 → 1/4 as k → ∞, which was disproved by the ≥ 1/3 lower bound of Campos–Jenssen–Michelen–Sahasrabudhe [CJMS25] (arXiv:2505.13371) and further by the ≥ 1/2 lower bound of Hefty–Horn–King–Pfender [HHKP25] (arXiv:2510.19718). Category @[category research solved] is accurate."
+    }
+]

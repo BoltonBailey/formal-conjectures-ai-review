@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained API lemma (proved in the file). Correctly shows that the unit lower bound `1 ≤ x j - x i` for `i < j` in `IsRuler` implies `StrictMono x` in any strictly ordered ring, matching Definition 1 of Notik (arXiv:2611.22656v3)."
+    }
+]

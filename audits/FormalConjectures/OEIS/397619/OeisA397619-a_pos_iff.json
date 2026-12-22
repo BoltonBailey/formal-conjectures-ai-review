@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Self-contained `@[category API]` helper lemma whose meaning is completely defined inside `397619.lean` in terms of `OeisA397619.a` and standard Mathlib/Lean definitions (`List.range'`, `List.permutations'`, `List.countP`, `List.Perm`, `List.IsChain`, `Nat.Prime`). It accurately characterizes `0 < a n` as the existence of a permutation `p` of `[1, ..., n]` satisfying the adjacent-product prime chain condition, and is proved without `sorry`."
+    }
+]

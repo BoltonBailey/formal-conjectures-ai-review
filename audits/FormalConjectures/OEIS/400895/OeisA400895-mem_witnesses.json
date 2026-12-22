@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Purely self-contained `@[category API]` lemma completely defined inside `FormalConjectures/OEIS/400895.lean`. It accurately characterizes membership in `witnesses n` by unfolding `Finset.mem_filter` and `Nat.mem_primesBelow` (with `p < 2 * n` ensuring exact `ℕ` subtraction for both `2 * n - p` and `4 * n - p`) and is proved directly by `simp only`."
+    }
+]

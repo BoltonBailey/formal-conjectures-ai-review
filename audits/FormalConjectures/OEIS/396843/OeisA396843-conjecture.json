@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Paul D. Hanna's conjecture on OEIS A396843 (\"all terms are odd\") over its offset-1 domain (`1 ≤ n`), using Mathlib's `Odd (a n)`. The `@[category research solved]` tag accurately reflects that the conjecture has been proved (including the cited Lean 4 proof in the Palomar Registry `PALOMAR-2026-11-13-000016`)."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the exact values of `Roommates.stabilityThreshold N` for $0 \\le N \\le 10$ as $1, 1, 1, 2, 2, 3, 3, 3, 3, 4, 4$, matching Fanelli–Moscardelli [FM25] ($3 \\le N \\le 6$), the vacuous/trivial small cases ($N \\in \\{0, 1, 2\\}$, where `0 < k` forces $K(0) = 1$), and Chen [Ch26] / Palomar Registry entry `PALOMAR-2026-11-29-000018` (v2) ($7 \\le N \\le 10$, showing the phase transition at $N = 7$)."
+    }
+]

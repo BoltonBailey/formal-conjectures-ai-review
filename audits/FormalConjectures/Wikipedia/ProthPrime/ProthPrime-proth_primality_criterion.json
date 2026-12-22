@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formulated textbook theorem matching Proth's theorem (Wikipedia: Proth's theorem / Proth prime; Crandall & Pomerance 2005). `IsProthNumber N` requires `Odd k`, `1 ≤ n`, `k < 2 ^ n`, and `N = k * 2 ^ n + 1`, which guarantees `N ≥ 3` is odd (so `(N - 1) / 2` is exact and `-1 ≠ 1` in `ZMod N`), and both directions of `N.Prime ↔ ∃ a : ZMod N, a ^ ((N - 1) / 2) = -1` hold for all such `N`."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes the inequality part of the Strong Breuillard–Green conjecture ([JTZ23], arXiv:2304.09619, Conjecture 1.3): for every open `A ⊆ SO(3)`, `min 1 (4 * μ.real A * (1 - μ.real A)) ≤ μ.real (A * A)`. The docstring explicitly notes that only the inequality (and not the equality characterization) is stated, and `@[category research open]` matches the open status of Conjecture 1.3."
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 2,
+        "explanation": "The Lean statement `∀ n, 2 < n → ¬ IsMCycle 101 n` is correctly formalized, but its `@[category research open]` status and docstring appear outdated: Justin Alick's Lean 4 formalization (`justinalick/collatz-m-cycles-101-lean`) proves that no nontrivial Collatz `m`-cycle exists for `m ≤ 101` (conditional on Bařina's `2^71` verification and Rhin's bound, both established results), so this may now belong in `@[category research solved]`."
+    }
+]

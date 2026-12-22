@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Matches the k = 2 specialization of Erdős Problem 881 (erdosproblems.com/881) and the cited Lean 4 formalization (PALOMAR-2026-11-09-000017). `IsMinimalAsymptoticAddBasisOfOrder 2 A` correctly captures an asymptotic additive basis of order 2 on ℕ (using `Set.IsAsymptoticAddBasisOfOrder`, which requires cofinite representation as a sum of exactly 2 elements, with this standard additive-combinatorics convention explicitly documented in the file) such that deleting any infinite subset `B ⊆ A` destroys the order-2 basis property, and the conclusion asserts the existence of an infinite `B ⊆ A` leaving an asymptotic additive basis of order 3. The `@[category research solved]` attribute and formal proof citation are accurate."
+    }
+]

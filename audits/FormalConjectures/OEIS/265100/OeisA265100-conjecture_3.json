@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Jeffery's Conjecture 3 from OEIS A265100: if `catalan n % 3 = 0`, then `catalan (3 * n - 1) % 3 = 0`. Since `catalan 0 = 1`, the hypothesis forces `n ≥ 1` (in fact `n ≥ 5`), avoiding natural-number subtraction underflow, and the result follows directly from Conjecture 5. Category `@[category research solved]` is accurate."
+    }
+]

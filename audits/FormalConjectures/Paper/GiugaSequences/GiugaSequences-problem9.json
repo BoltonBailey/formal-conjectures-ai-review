@@ -1,0 +1,9 @@
+[
+    {
+        "hash": "7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14",
+        "model": "gemini-4-neon",
+        "effort": "medium",
+        "severity": 1,
+        "explanation": "Correctly formalizes Problem 9 from Borwein, Borwein, Borwein, and Girgensohn (1996), §4: \"Can each integer be a factor in a Giuga sequence?\" In the paper's terminology (and confirmed by their remark that a positive answer implies Problems 7 and 8 by substituting {2, 3, 5} for 30), \"factor in a Giuga sequence\" means an element `n ∈ S`, and `2 ≤ n` matches the domain of Giuga sequence elements (`x > 1`). Matches `@[category research open, question]`."
+    }
+]
