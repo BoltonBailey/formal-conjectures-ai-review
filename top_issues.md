@@ -2,7 +2,91 @@
 
 The issues that audits currently report, ranked as described in the [Prioritizing Issues](README.md#prioritizing-issues) section of the README: each entry is a model's most recent audit of a declaration that is still present in `formal-conjectures`, with severity at least 3, sorted by severity and then by how recent the audited commit is.
 
-1. `Erdos975.erdos_975.variants.quadratic`: severity 5, misformulated (provability differs)
+1. `Arxiv.«2602.02349».minimum_surface_box_unique`: severity 5, misformulated (provability differs)
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [Arxiv-«2602-02349»-minimum_surface_box_unique.json](audits/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness/Arxiv-«2602-02349»-minimum_surface_box_unique.json)
+
+   The Lean statement (`SideTuple`, `halfSurfaceArea`, `IsAdmissible`, `IsMinimizer`, `1 ≤ n`, `2 ≤ k`, `∃!`) faithfully captures the question left open by Rotgé and Tenenbaum in *On integral boxes of minimal surface* (arXiv:2602.02349, Introduction, following eq. (1.1)). However, the question has since been disproved (Robert Smith, Nov 2026): for `n = 3232819590` (`2 * 3 * 5 * 7^3 * 11 * 13^4`) and `k = 3`, both `(1183, 1617, 1690)` and `(1274, 1365, 1859)` are distinct admissible minimizers achieving the minimum `halfSurfaceArea = 6644911`. Under `formal-conjectures` conventions, a negatively answered `@[question]` must be tagged `@[category research solved]` and negated (`¬ (...)`); as currently stated, the theorem is false and unprovable.
+
+   </details>
+
+2. `Erdos327.erdos_327.parts.ii`: severity 5, misformulated (provability differs)
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/ErdosProblems/327.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/ErdosProblems/327.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [Erdos327-erdos_327-parts-ii.json](audits/FormalConjectures/ErdosProblems/327/Erdos327-erdos_327-parts-ii.json)
+
+   Compared against erdosproblems.com/327, Erdős–Graham (1980), and Will Sawin's preprint 'Sets of unit fractions without two members whose average is a unit fraction' (arXiv:2607.15419, July 2026). While Admissible2 and Question2 faithfully formalize the original question ('if a + b ∤ 2ab for distinct a, b ∈ A ⊆ {1,...,N}, must |A| = o(N)?'), Will Sawin disproved this question by proving there exists c > 0 such that for all sufficiently large N there is an Admissible2 subset A ⊆ {1,...,N} of size > cN (i.e. PositiveDensity2, hence ¬ Question2). Because the theorem is tagged @[category research open] and states Question2 un-negated rather than @[category research solved] with ¬ Question2 (per formal-conjectures @[question] conventions for negative answers), the stated proposition is false/unprovable instead of the true resolved statement.
+
+   </details>
+
+3. `Erdos589.erdos_589.lower_bound`: severity 5, misformulated (provability differs)
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/ErdosProblems/589.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/ErdosProblems/589.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [Erdos589-erdos_589-lower_bound.json](audits/FormalConjectures/ErdosProblems/589/Erdos589-erdos_589-lower_bound.json)
+
+   Compared against erdosproblems.com/589, which asks to estimate the asymptotic growth rate of `g(n)` (currently open between `√(n log n)` and `n^{5/6 + o(1)}`). Because this declaration splits out only a one-sided asymptotic lower bound `answer =O[atTop] g` with an unconstrained `erdos_589.lower_bound.answer : ℕ → ℝ`, it is trivially provable by setting `answer := fun _ => 0` (or `fun _ => 1`, or Füredi's already-known `√(n log n)`), making the stated theorem trivially solvable rather than equivalent to the open problem.
+
+   </details>
+
+4. `Erdos589.erdos_589.upper_bound`: severity 5, misformulated (provability differs)
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/ErdosProblems/589.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/ErdosProblems/589.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [Erdos589-erdos_589-upper_bound.json](audits/FormalConjectures/ErdosProblems/589/Erdos589-erdos_589-upper_bound.json)
+
+   Compared against erdosproblems.com/589, which asks to estimate the asymptotic growth rate of `g(n)` (currently open between `√(n log n)` and `n^{5/6 + o(1)}`). Because this declaration splits out only a one-sided asymptotic upper bound `g =O[atTop] answer` with an unconstrained `erdos_589.upper_bound.answer : ℕ → ℝ`, it is trivially provable by setting `answer := fun n => (n : ℝ)` (using `g_le`), or Balogh–Solymosi's already-known `n^{5/6 + ε}`, making the stated theorem trivially solvable rather than equivalent to the open problem.
+
+   </details>
+
+5. `Erdos663.erdos_663.variants.growing_k`: severity 5, misformulated (provability differs)
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/ErdosProblems/663.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/ErdosProblems/663.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [Erdos663-erdos_663-variants-growing_k.json](audits/FormalConjectures/ErdosProblems/663/Erdos663-erdos_663-variants-growing_k.json)
+
+   Compared against erdosproblems.com/663 (and related summaries of Erdős's 1979/1997 papers on q(n,k)). While the Lean statement faithfully translates the docstring ("q(n, k(n)) < (1 + o(1)) log n whenever k(n) = o(log n) and k(n) >= 2 eventually"), it is tagged `@[category research open]` even though the stated theorem is provably false by an elementary CRT + pigeonhole + PNT argument. Specifically, for large X, let k = floor(X^{1/2}), M = prod_{k < p <= X} p (log M = (1+o(1))X), and S = {x in [0, M-1] : x mod p in {0,...,k-1} for all primes k < p <= X}. By CRT, |S| = k^{pi(X) - pi(k)}, so log |S| = (1/2 + o(1))X. Thinning S to a subset S' with minimum spacing N_0 = floor(e^{0.01 X}) yields |S'| >= |S|/N_0 = e^{(0.49+o(1))X}; by pigeonhole, there exist x_j < x_{j+1} in S' with N_0 <= m := x_{j+1} - x_j < M/(|S'|-1) = e^{(0.51+o(1))X}. Setting n = m - k and K = 2k - 1, every prime p <= X divides prod_{i=1}^K (n+i) (trivially for p <= K, and for K < p <= X since x_{j+1} - x_j = b_p - a_p (mod p) with |b_p - a_p| <= k-1 gives p | (n+i) for i = k - (b_p - a_p) in [1, K]). Hence q(n, K) > X > 1.92 log n while K <= 22 sqrt(log n) and n -> infinity as X -> infinity. Thus k*(n) = max(2, floor(22 sqrt(log n))) satisfies k*(n) >= 2 and k*(n) = o(log n), yet q(n, k*(n)) >= q(n, K) > 1.92 log n for infinitely many n, disproving the theorem (more generally, k(n) = Theta((log n)^alpha) for 0 < alpha < 1 gives limsup q(n, k(n))/log n >= 1/(1-alpha); plausibility requires k(n) = (log n)^{o(1)}).
+
+   </details>
+
+6. `PostCorrespondenceProblem.pcp_four_decidable`: severity 5, misformulated (provability differs)
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [PostCorrespondenceProblem-pcp_four_decidable.json](audits/FormalConjectures/Wikipedia/PostCorrespondenceProblem/PostCorrespondenceProblem-pcp_four_decidable.json)
+
+   The declaration is marked `@[category research open, question]` and asserts `ComputablePred (HasFixedSizePCPSolution 4)`, which is now known to be false: Vesa Halava and Ville Salo (*The Post Correspondence Problem with Four Pairs*, arXiv:2612.09469, Dec 2026) proved—with a machine-checked Lean 4 formalization—that PCP with 4 pairs of binary words is undecidable (`¬ ComputablePred (HasFixedSizePCPSolution 4)`). Per upstream conventions, a `@[question]` answered in the negative must be negated (`¬ P`) and marked `@[category research solved]`; as written, the stated theorem is false/unprovable.
+
+   </details>
+
+7. `Erdos975.erdos_975.variants.quadratic`: severity 5, misformulated (provability differs)
 
    <details>
    <summary>Details</summary>
@@ -17,7 +101,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-2. `Erdos503.erdos_503`: severity 5, misformulated (provability differs)
+8. `Erdos503.erdos_503`: severity 5, misformulated (provability differs)
 
    <details>
    <summary>Details</summary>
@@ -32,7 +116,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-3. `Erdos506.erdos_506`: severity 5, misformulated (provability differs)
+9. `Erdos506.erdos_506`: severity 5, misformulated (provability differs)
 
    <details>
    <summary>Details</summary>
@@ -47,7 +131,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-4. `Erdos525.erdos_525.parts.ii`: severity 5, misformulated (provability differs)
+10. `Erdos525.erdos_525.parts.ii`: severity 5, misformulated (provability differs)
 
    <details>
    <summary>Details</summary>
@@ -61,7 +145,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-5. `Erdos552.erdos_552.parts.i`: severity 5, misformulated (provability differs)
+11. `Erdos552.erdos_552.parts.i`: severity 5, misformulated (provability differs)
 
    <details>
    <summary>Details</summary>
@@ -76,7 +160,21 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-6. `Arxiv.«2406.10319».pittel_hyperbola_threshold`: severity 4, essentially misformalized
+12. `Erdos432.erdos_432`: severity 4, essentially misformalized
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/ErdosProblems/432.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/ErdosProblems/432.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [Erdos432-erdos_432.json](audits/FormalConjectures/ErdosProblems/432/Erdos432-erdos_432.json)
+
+   Compared against erdosproblems.com/432 (citing Erdős & Graham 1980, p. 85), which asks: "Let A, B ⊆ ℕ be two infinite sets. How dense can A + B be if all elements of A + B are pairwise relatively prime?" The Lean statement formalizes this as a `@[question value]` asking to identify the exact set of all eventually nonnegative functions `f : ℕ → ℝ` such that `sumsetCounting A B =Θ[atTop] f` for some infinite `A, B` with pairwise coprime `A + B`. This misformalizes the intended extremal question ("how dense can A + B be?"): characterizing the entire set of all attainable `=Θ[atTop]` classes of `sumsetCounting A B` is a much broader, non-equivalent problem. In particular, because `sumsetCounting A B` is non-decreasing, 1-Lipschitz (increasing by at most 1 per integer step), and constrained by additive sumset structure, even arbitrarily slow-growing non-decreasing unbounded functions (for instance, a step function `f(n) = k!` on `[N_k, N_{k+1})` for rapidly growing `N_k`) cannot be `=Θ[atTop]` to any `sumsetCounting A B`, for reasons completely unrelated to maximal density. Determining the maximal density of `A + B` therefore does not determine `erdos_432.answer`.
+
+   </details>
+
+13. `Arxiv.«2406.10319».pittel_hyperbola_threshold`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -90,7 +188,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-7. `Erdos422.erdos_422.variants.growth_rate`: severity 4, essentially misformalized
+14. `Erdos422.erdos_422.variants.growth_rate`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -104,7 +202,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-8. `Erdos897.erdos_897.variants.log_growth`: severity 4, essentially misformalized
+15. `Erdos897.erdos_897.variants.log_growth`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -118,7 +216,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-9. `DiophantineTuple.hasUniqueExtension_of_forall`: severity 4, essentially misformalized
+16. `DiophantineTuple.hasUniqueExtension_of_forall`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -132,7 +230,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-10. `DiophantineTuple.noIntegralDiophantineFiveTuple`: severity 4, essentially misformalized
+17. `DiophantineTuple.noIntegralDiophantineFiveTuple`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -146,7 +244,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-11. `DiophantineTuple.rational_7_tuple`: severity 4, essentially misformalized
+18. `DiophantineTuple.rational_7_tuple`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -160,7 +258,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-12. `Erdos142.erdos_142`: severity 4, essentially misformalized
+19. `Erdos142.erdos_142`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -174,7 +272,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-13. `Erdos142.erdos_142.variants.isTheta`: severity 4, essentially misformalized
+20. `Erdos142.erdos_142.variants.isTheta`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -188,7 +286,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-14. `Erdos319.erdos_319`: severity 4, essentially misformalized
+21. `Erdos319.erdos_319`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -202,7 +300,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-15. `Erdos321.erdos_321`: severity 4, essentially misformalized
+22. `Erdos321.erdos_321`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -216,7 +314,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-16. `OeisA103425.conjecture`: severity 4, essentially misformalized
+23. `OeisA103425.conjecture`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -230,7 +328,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-17. `OeisA103425.conjecture.variants.nonconstant`: severity 4, essentially misformalized
+24. `OeisA103425.conjecture.variants.nonconstant`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -244,7 +342,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-18. `OeisA103425.conjecture.variants.nonconstant_distinct_coeffs`: severity 4, essentially misformalized
+25. `OeisA103425.conjecture.variants.nonconstant_distinct_coeffs`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -258,35 +356,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-19. `Erdos1017.erdos_1017.lower_bound`: severity 4, essentially misformalized
-
-   <details>
-   <summary>Details</summary>
-
-   - **File:** [FormalConjectures/ErdosProblems/1017.lean](https://github.com/google-deepmind/formal-conjectures/blob/d995ef5d306637c0a2e489c7e579647168d7df2f/FormalConjectures/ErdosProblems/1017.lean)
-   - **Commit:** [`d995ef5d3066`](https://github.com/google-deepmind/formal-conjectures/commit/d995ef5d306637c0a2e489c7e579647168d7df2f) (2026-11-01)
-   - **Model:** claude-opus-5-5
-   - **Audit file:** [Erdos1017-erdos_1017-lower_bound.json](audits/FormalConjectures/ErdosProblems/1017/Erdos1017-erdos_1017-lower_bound.json)
-
-   The source at erdosproblems.com/1017 says 'Estimate f(n,k) for k>n²/4', a vague request (the page says Erdős asks vaguely). Discrepancy: the Lean statement only asks for some function answer with answer n k≤f n k, so answer≡0 proves it with no content. Upstream STATEMENTS.md asks that a value statement constrain the unknown. Whether this is a correct formulation of the problem is therefore unclear, and proving it says nothing about the estimate.
-
-   </details>
-
-20. `Erdos1017.erdos_1017.upper_bound`: severity 4, essentially misformalized
-
-   <details>
-   <summary>Details</summary>
-
-   - **File:** [FormalConjectures/ErdosProblems/1017.lean](https://github.com/google-deepmind/formal-conjectures/blob/d995ef5d306637c0a2e489c7e579647168d7df2f/FormalConjectures/ErdosProblems/1017.lean)
-   - **Commit:** [`d995ef5d3066`](https://github.com/google-deepmind/formal-conjectures/commit/d995ef5d306637c0a2e489c7e579647168d7df2f) (2026-11-01)
-   - **Model:** claude-opus-5-5
-   - **Audit file:** [Erdos1017-erdos_1017-upper_bound.json](audits/FormalConjectures/ErdosProblems/1017/Erdos1017-erdos_1017-upper_bound.json)
-
-   The source at erdosproblems.com/1017 says 'Estimate f(n,k) for k>n²/4'. Discrepancy: the Lean statement only needs f n k≤answer n k, so taking answer n k:=f n k, or n²/4-type bounds from the Erdős-Goodman-Pósa theorem quoted on the page, proves it. It therefore does not capture any sharpening, which the page says is what Erdős was asking about.
-
-   </details>
-
-21. `Erdos328.erdos_328`: severity 4, essentially misformalized
+26. `Erdos328.erdos_328`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -300,7 +370,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-22. `Erdos918.erdos_918.variants.eq_aleph_0.parts.i`: severity 4, essentially misformalized
+27. `Erdos918.erdos_918.variants.eq_aleph_0.parts.i`: severity 4, essentially misformalized
 
    <details>
    <summary>Details</summary>
@@ -314,7 +384,35 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-23. `Erdos409.erdos_409.parts.iii`: severity 3, edge cases or discrepancies, but still equivalent
+28. `Erdos404.erdos_404.parts.ii`: severity 3, edge cases or discrepancies, but still equivalent
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/ErdosProblems/404.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/ErdosProblems/404.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [Erdos404-erdos_404-parts-ii.json](audits/FormalConjectures/ErdosProblems/404/Erdos404-erdos_404-parts-ii.json)
+
+   Compared against Erdős Problem #404 (erdosproblems.com/404; Erdős–Graham 1980, p. 79), which asks: "If f(a, p) is the greatest such k, how does this function behave?" The domain (`ℕ+` for `a ≥ 1`, `Nat.Primes` for prime `p`) and codomain (`ℕ∞`, allowing unbounded exponents) of `f` are correctly modeled, and the open status and `@[question value]` pattern follow upstream conventions. However, there is a discrepancy between the source's open-ended qualitative/asymptotic question ("how does this function behave?") and the formalization `(fun a p => f a p) = erdos_404.parts.ii.answer`, which asks for an exact extensional function equality for `f` rather than asymptotic or behavioral bounds.
+
+   </details>
+
+29. `WrittenOnTheWallII.GraphConjecture389a.conjecture389a`: severity 3, edge cases or discrepancies, but still equivalent
+
+   <details>
+   <summary>Details</summary>
+
+   - **File:** [FormalConjectures/WrittenOnTheWallII/GraphConjecture389a.lean](https://github.com/google-deepmind/formal-conjectures/blob/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14/FormalConjectures/WrittenOnTheWallII/GraphConjecture389a.lean)
+   - **Commit:** [`7b465cb0ddde`](https://github.com/google-deepmind/formal-conjectures/commit/7b465cb0ddde5a4b2c23aad4f2c545ce8600ae14) (2026-12-14)
+   - **Model:** gemini-4-neon (medium)
+   - **Audit file:** [WrittenOnTheWallII-GraphConjecture389a-conjecture389a.json](audits/FormalConjectures/WrittenOnTheWallII/GraphConjecture389a/WrittenOnTheWallII-GraphConjecture389a-conjecture389a.json)
+
+   Matches WOWII Conjecture 389a (DeLaViña, Graffiti.pc / Written on the Wall II: for a connected graph G on n > 2 vertices, γ₂(G) ≤ |M|(q + |A₂|) - 1, where γ₂ is the 2-domination number, M is the set of vertices of modemin degree, q is the 1st quartile degree, and A₂ is the set of vertices of degree at most 2) on all invariants: kDominationNumber 2 equals γ₂(G), degreeSequenceMultiplicity G equals |M| (the multiplicity of any mode, including the smallest mode, is the maximum degree multiplicity), A2.card equals |A₂|, sortedDegree G (n / 4) equals d_{n/4}, and the ℤ coercion avoids ℕ subtraction underflow. However, the theorem adds the extra hypothesis `h4 : 4 ∣ Fintype.card α`, restricting the conjecture to graphs whose order is divisible by 4 rather than all n > 2 (motivated in the docstring by WOWII's unspecified rounding rule for d_{n/4}, with the general n > 2 cases split into the floor and ceil variants).
+
+   </details>
+
+30. `Erdos409.erdos_409.parts.iii`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -328,7 +426,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-24. `Erdos507.erdos_507.lower`: severity 3, edge cases or discrepancies, but still equivalent
+31. `Erdos507.erdos_507.lower`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -342,7 +440,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-25. `Erdos507.erdos_507.upper`: severity 3, edge cases or discrepancies, but still equivalent
+32. `Erdos507.erdos_507.upper`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -356,7 +454,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-26. `Erdos70.erdos_70.variants.omega_one`: severity 3, edge cases or discrepancies, but still equivalent
+33. `Erdos70.erdos_70.variants.omega_one`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -370,7 +468,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-27. `Erdos897.erdos_897.parts.i`: severity 3, edge cases or discrepancies, but still equivalent
+34. `Erdos897.erdos_897.parts.i`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -384,7 +482,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-28. `Erdos897.erdos_897.parts.ii`: severity 3, edge cases or discrepancies, but still equivalent
+35. `Erdos897.erdos_897.parts.ii`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -398,7 +496,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-29. `FanelliMoscardelli.stability_threshold_tight`: severity 3, edge cases or discrepancies, but still equivalent
+36. `FanelliMoscardelli.stability_threshold_tight`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -412,7 +510,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-30. `Erdos462.erdos_462`: severity 3, edge cases or discrepancies, but still equivalent
+37. `Erdos462.erdos_462`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -426,7 +524,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-31. `Erdos601.erdos_601.variants.omega_1_omega_plus_2`: severity 3, edge cases or discrepancies, but still equivalent
+38. `Erdos601.erdos_601.variants.omega_1_omega_plus_2`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -440,7 +538,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-32. `Erdos918.erdos_918.variants.all_subgraphs.parts.i`: severity 3, edge cases or discrepancies, but still equivalent
+39. `Erdos918.erdos_918.variants.all_subgraphs.parts.i`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -454,7 +552,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-33. `Erdos887.erdos_887.parts.i`: severity 3, edge cases or discrepancies, but still equivalent
+40. `Erdos887.erdos_887.parts.i`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -468,35 +566,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-34. `Andrica.andrica_conjecture.ferreira_large_n`: severity 3, edge cases or discrepancies, but still equivalent
-
-   <details>
-   <summary>Details</summary>
-
-   - **File:** [FormalConjectures/Wikipedia/Andrica.lean](https://github.com/google-deepmind/formal-conjectures/blob/7bdc4a42f24c0316f81c73b26121794b2bed96a3/FormalConjectures/Wikipedia/Andrica.lean)
-   - **Commit:** [`7bdc4a42f24c`](https://github.com/google-deepmind/formal-conjectures/commit/7bdc4a42f24c0316f81c73b26121794b2bed96a3) (2026-11-02)
-   - **Model:** claude-opus-5-5
-   - **Audit file:** [Andrica-andrica_conjecture-ferreira_large_n.json](audits/FormalConjectures/Wikipedia/Andrica/Andrica-andrica_conjecture-ferreira_large_n.json)
-
-   States Andrica's inequality for all sufficiently large n and tags it `research solved`, citing Ferreira, arXiv:2307.08725. That preprint (four versions 2023–2026, "submitted to Annals of Mathematics", no journal reference) claims an asymptotic count of primes in (x, x + x^λ] for every λ ∈ (0,1). That would vastly exceed the established short-interval results (exponent 7/12, Huxley/Heath-Brown). It is not an accepted result, and the abstract does not even mention Andrica's conjecture; it only claims Legendre's conjecture for large x. The eventual form of Andrica's conjecture (equivalent to p_{n+1} − p_n < 2√p_n + 1 eventually) is still open: the best unconditional gap bound is p^{0.525} (Baker–Harman–Pintz), and even RH gives only O(√p log p). The formal statement is fine as a weakening of Andrica, but the category should be `research open` and the attribution to Ferreira removed or qualified.
-
-   </details>
-
-35. `Brocard.brocard_conjecture.ferreira_large_n`: severity 3, edge cases or discrepancies, but still equivalent
-
-   <details>
-   <summary>Details</summary>
-
-   - **File:** [FormalConjectures/Wikipedia/BrocardConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/7bdc4a42f24c0316f81c73b26121794b2bed96a3/FormalConjectures/Wikipedia/BrocardConjecture.lean)
-   - **Commit:** [`7bdc4a42f24c`](https://github.com/google-deepmind/formal-conjectures/commit/7bdc4a42f24c0316f81c73b26121794b2bed96a3) (2026-11-02)
-   - **Model:** claude-opus-5-5
-   - **Audit file:** [Brocard-brocard_conjecture-ferreira_large_n.json](audits/FormalConjectures/Wikipedia/BrocardConjecture/Brocard-brocard_conjecture-ferreira_large_n.json)
-
-   States Brocard's conjecture for all large n, tagged `research solved` and attributed to Ferreira (arXiv:2307.08725). That is an unrefereed preprint claiming the prime number theorem in (x, x + x^λ] for every λ ∈ (0,1). This would far exceed established short-interval results, and it is not an accepted theorem. The eventual statement needs primes in intervals of length ≍ √x near x = p_n², which is beyond current knowledge (even Legendre's conjecture is open). The statement is fine as a weakening, but it should be tagged `research open` rather than solved.
-
-   </details>
-
-36. `Green29.green_29`: severity 3, edge cases or discrepancies, but still equivalent
+41. `Green29.green_29`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -510,35 +580,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-37. `LegendreConjecture.legendre_conjecture.ferreira_large_n`: severity 3, edge cases or discrepancies, but still equivalent
-
-   <details>
-   <summary>Details</summary>
-
-   - **File:** [FormalConjectures/Wikipedia/LegendreConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/7bdc4a42f24c0316f81c73b26121794b2bed96a3/FormalConjectures/Wikipedia/LegendreConjecture.lean)
-   - **Commit:** [`7bdc4a42f24c`](https://github.com/google-deepmind/formal-conjectures/commit/7bdc4a42f24c0316f81c73b26121794b2bed96a3) (2026-11-02)
-   - **Model:** claude-opus-5-5
-   - **Audit file:** [LegendreConjecture-legendre_conjecture-ferreira_large_n.json](audits/FormalConjectures/Wikipedia/LegendreConjecture/LegendreConjecture-legendre_conjecture-ferreira_large_n.json)
-
-   Legendre's conjecture for all large n, tagged `research solved` and attributed to Ferreira (arXiv:2307.08725). That preprint is unrefereed ("submitted to Annals") and claims asymptotics for primes in (x, x + x^λ] for every λ > 0. That would be far beyond the established short-interval results (λ > 7/12), and it is not an accepted result. The eventual Legendre statement remains open: it would need prime gaps O(√p), which is unknown even under RH. The category should be `research open`.
-
-   </details>
-
-38. `Oppermann.oppermann_conjecture.ferreira_large_x`: severity 3, edge cases or discrepancies, but still equivalent
-
-   <details>
-   <summary>Details</summary>
-
-   - **File:** [FormalConjectures/Wikipedia/Oppermann.lean](https://github.com/google-deepmind/formal-conjectures/blob/7bdc4a42f24c0316f81c73b26121794b2bed96a3/FormalConjectures/Wikipedia/Oppermann.lean)
-   - **Commit:** [`7bdc4a42f24c`](https://github.com/google-deepmind/formal-conjectures/commit/7bdc4a42f24c0316f81c73b26121794b2bed96a3) (2026-11-02)
-   - **Model:** claude-opus-5-5
-   - **Audit file:** [Oppermann-oppermann_conjecture-ferreira_large_x.json](audits/FormalConjectures/Wikipedia/Oppermann/Oppermann-oppermann_conjecture-ferreira_large_x.json)
-
-   Oppermann's conjecture for all large x, tagged `research solved` and attributed to Ferreira's unrefereed preprint arXiv:2307.08725. That preprint claims prime asymptotics in (x, x + x^λ] for all λ > 0, far beyond accepted results (λ > 7/12), and is not an accepted proof. Even eventual Oppermann requires primes in intervals of length ≈ √y near y, which is open (stronger than eventual Legendre). The statement is fine, but the category should be `research open`.
-
-   </details>
-
-39. `Bugeaud06.problem_10_6_variant_1`: severity 3, edge cases or discrepancies, but still equivalent
+42. `Bugeaud06.problem_10_6_variant_1`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -552,7 +594,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-40. `Equidistribution.isAccumulationPoint_three_halves_pow`: severity 3, edge cases or discrepancies, but still equivalent
+43. `Equidistribution.isAccumulationPoint_three_halves_pow`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -566,7 +608,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-41. `Erdos1000.erdos_1000`: severity 3, edge cases or discrepancies, but still equivalent
+44. `Erdos1000.erdos_1000`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -580,7 +622,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-42. `Erdos108.erdos_108`: severity 3, edge cases or discrepancies, but still equivalent
+45. `Erdos108.erdos_108`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -594,7 +636,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-43. `Erdos143.erdos_143.parts.ii`: severity 3, edge cases or discrepancies, but still equivalent
+46. `Erdos143.erdos_143.parts.ii`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -608,7 +650,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-44. `Erdos29.erdos_29`: severity 3, edge cases or discrepancies, but still equivalent
+47. `Erdos29.erdos_29`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -622,7 +664,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-45. `Erdos42.erdos_42.variants.constructive`: severity 3, edge cases or discrepancies, but still equivalent
+48. `Erdos42.erdos_42.variants.constructive`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
@@ -636,7 +678,7 @@ The issues that audits currently report, ranked as described in the [Prioritizin
 
    </details>
 
-46. `Erdos923.erdos_923`: severity 3, edge cases or discrepancies, but still equivalent
+49. `Erdos923.erdos_923`: severity 3, edge cases or discrepancies, but still equivalent
 
    <details>
    <summary>Details</summary>
