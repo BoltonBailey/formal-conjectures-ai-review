@@ -15,6 +15,7 @@ We therefore take the philosophy that if any model assigns a high severity score
 
 1. We consider all (declaration, model) pairs for which the declaration is still present in the most recent version of `formal-conjectures` and there is at least one review of the declaration by the model.
 2. For all such (declaration, model) pairs, we consider the most recent review of that declaration by that model.
-3. We sort such audits by severity and then by recency, and write these results to [top_issues.md](top_issues.md) with a CI hook.
+3. Any review that has been explicitly dismissed by a human reviewer under `dismissals/` (matching the declaration, model, and commit hash) is excluded from the main ranked list and placed in a collapsed "Dismissed issues" section at the bottom of [top_issues.md](top_issues.md).
+4. We sort the remaining audits by severity and then by recency, and write these results to [top_issues.md](top_issues.md) with a CI hook.
 
 Updating this file should be done using the [scripts/top_issues.py](scripts/top_issues.py) script. If a change is made to `formal-conjectures` to address an audit, then ideally, a re-review of that fixed declaration can be made with all available models (indeed, declarations that have had issue before perhaps deserve high scrutiny in general).

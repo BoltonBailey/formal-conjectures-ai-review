@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 AUDITS = ROOT / "audits"
+DISMISSALS = ROOT / "dismissals"
 MODELS = ROOT / "models.json"
 MODEL_FIELDS = {"id", "effort", "matharena", "score", "as_of"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -60,6 +61,25 @@ def model_score(models, model, effort):
 
 def audit_files():
     return sorted(p for p in AUDITS.rglob("*") if p.is_file()) if AUDITS.is_dir() else []
+
+
+def dismissal_files():
+    if not DISMISSALS.is_dir():
+        return []
+    return sorted(
+        p for p in DISMISSALS.rglob("*")
+        if p.is_file() and p != DISMISSALS / "README.md"
+    )
+
+
+def load_dismissals():
+    """Return a dict mapping `(audit_rel_posix, model, hash)` to `(path, entry)`."""
+    dismissals = {}
+    for path in dismissal_files():
+        rel = path.relative_to(DISMISSALS).as_posix()
+        for entry in json.loads(path.read_text(encoding="utf-8")):
+            dismissals[(rel, entry["model"], entry["hash"])] = (path, entry)
+    return dismissals
 
 
 def lean_file_for(audit_path):
