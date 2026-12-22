@@ -65,6 +65,38 @@ For example
 ]
 ```
 
+## Dismissing false-positive audits
+
+Sometimes a model's audit reports an issue (severity 3–5) that a human reviewer verifies is a false positive. Humans can explicitly mark such model audits as non-issues by adding a JSON file under `dismissals/` at the exact same relative path as the corresponding file under `audits/`. For example:
+
+`dismissals/FormalConjectures/ErdosProblems/508/Erdos508-HadwigerNelsonProblem.json`
+
+dismisses one or more audit entries from `audits/FormalConjectures/ErdosProblems/508/Erdos508-HadwigerNelsonProblem.json`.
+
+Each dismissal file contains a non-empty JSON list of entries. If the file already exists, append a new entry rather than replacing existing ones. Each entry targets a specific `(hash, model)` audit entry and has the following fields:
+
+* `hash`: The 40-character lowercase hex commit hash of the dismissed audit entry (must match an entry in the corresponding audit file).
+* `model`: The model ID of the dismissed audit entry (must appear in [models.json](models.json) and match an entry in the corresponding audit file).
+* `reviewer`: Name or GitHub handle of the human reviewer.
+* `date`: Date of the human review (`YYYY-MM-DD`).
+* `reason`: Non-empty explanation of why the model's audit is a non-issue.
+
+For example:
+
+```json
+[
+    {
+        "hash": "e750f777b32aeae464c01809e0d223dd62e99fab",
+        "model": "claude-opus-5-5",
+        "reviewer": "BoltonBailey",
+        "date": "2026-12-21",
+        "reason": "The model misread Mathlib's definition of `chromaticNumber`; the formalization matches the source."
+    }
+]
+```
+
+Dismissals are scoped to a specific `(hash, model)` pair: if the declaration is later modified and re-audited by the same model at a newer commit, that newer audit is not automatically dismissed. In [top_issues.md](top_issues.md), dismissed audits are excluded from the main ranked list and listed in a collapsed "Dismissed issues" section at the bottom.
+
 ## CI
 
-CI on this repo enforces the consistency of the JSON by running [scripts/validate_audits.py](scripts/validate_audits.py), which checks file paths, field names and types, severity range, that every model appears in [models.json](models.json), and the format of models.json itself.
+CI on this repo enforces the consistency of the JSON by running [scripts/validate_audits.py](scripts/validate_audits.py), which checks file paths, field names and types, severity range, that every model appears in [models.json](models.json), that every dismissal references an existing `(hash, model)` audit entry, and the format of models.json itself.

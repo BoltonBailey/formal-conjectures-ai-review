@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "audits/**"
+      - "dismissals/**"
       - "models.json"
       - "scripts/**"
   workflow_dispatch:

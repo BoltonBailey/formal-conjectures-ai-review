@@ -25,7 +25,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
-from common import audit_files, lean_file_for
+from common import AUDITS, audit_files, lean_file_for, load_dismissals
 
 UPSTREAM_URL = "https://github.com/google-deepmind/formal-conjectures"
 SEVERITY = {
@@ -124,18 +124,35 @@ def current_assessments(upstream):
     return current
 
 
-def prioritized(current, upstream, min_severity):
-    """Assessments of at least `min_severity` for declarations still present, most urgent first."""
-    issues = [
+def dismissal_for(assessment, dismissals):
+    """Return `(dismissal_path, dismissal_entry)` if `assessment` has been dismissed, else None."""
+    key = (
+        assessment.path.relative_to(AUDITS).as_posix(),
+        assessment.entry["model"],
+        assessment.entry["hash"],
+    )
+    return dismissals.get(key)
+
+
+def prioritized(current, upstream, min_severity, dismissals):
+    """Return `(active, dismissed)` assessments of at least `min_severity` still present upstream."""
+    matching = [
         a for by_model in current.values() for a in by_model.values()
         if a.entry["severity"] >= min_severity
         and upstream.has_declaration(lean_file_for(a.path).as_posix(), a.name)
     ]
-    return sorted(issues, key=lambda a: (-a.entry["severity"], -(a.time or -1), a.name,
-                                         a.entry["model"]))
+    matching.sort(key=lambda a: (-a.entry["severity"], -(a.time or -1), a.name, a.entry["model"]))
+    active, dismissed = [], []
+    for a in matching:
+        d = dismissal_for(a, dismissals)
+        if d is None:
+            active.append(a)
+        else:
+            dismissed.append((a, d[0], d[1]))
+    return active, dismissed
 
 
-def render(issues, current, min_severity, out_dir):
+def render(issues, dismissed, current, min_severity, out_dir, dismissals):
     lines = [
         "# Top issues",
         "",
@@ -143,7 +160,8 @@ def render(issues, current, min_severity, out_dir):
         "[Prioritizing Issues](README.md#prioritizing-issues) section of the README: each "
         "entry is a model's most recent audit of a declaration that is still present in "
         f"`formal-conjectures`, with severity at least {min_severity}, sorted by severity and "
-        "then by how recent the audited commit is.",
+        "then by how recent the audited commit is. Audits explicitly dismissed by human reviewers "
+        "under `dismissals/` are excluded from the main list.",
         "",
     ]
     if not issues:
@@ -166,9 +184,45 @@ def render(issues, current, min_severity, out_dir):
             f"   - **Audit file:** [{a.path.name}]({audit_link})",
         ]
         if others:
-            lines.append("   - **Other models:** " + ", ".join(
-                f"{o.entry['model']} severity {o.entry['severity']}" for o in others))
+            other_strs = []
+            for o in others:
+                tag = " (dismissed)" if dismissal_for(o, dismissals) is not None else ""
+                other_strs.append(f"{o.entry['model']} severity {o.entry['severity']}{tag}")
+            lines.append("   - **Other models:** " + ", ".join(other_strs))
         lines += ["", "   " + e["explanation"], "", "   </details>", ""]
+
+    if dismissed:
+        lines += [
+            "## Dismissed issues",
+            "",
+            "Audits that reported an issue but were reviewed by a human and marked as non-issues "
+            "under `dismissals/`.",
+            "",
+            "<details>",
+            f"<summary>{len(dismissed)} dismissed issue(s)</summary>",
+            "",
+        ]
+        for rank, (a, d_path, d_entry) in enumerate(dismissed, 1):
+            e = a.entry
+            lean_file = lean_file_for(a.path).as_posix()
+            audit_link = Path(os.path.relpath(a.path, out_dir)).as_posix()
+            dismissal_link = Path(os.path.relpath(d_path, out_dir)).as_posix()
+            lines += [
+                f"{rank}. `{a.name}`: severity {e['severity']}, {SEVERITY[e['severity']]} "
+                f"(dismissed by {d_entry['reviewer']} on {d_entry['date']})",
+                "",
+                f"   - **File:** [{lean_file}]({UPSTREAM_URL}/blob/{e['hash']}/{lean_file})",
+                f"   - **Commit:** [`{e['hash'][:12]}`]({UPSTREAM_URL}/commit/{e['hash']})"
+                + (f" ({a.date})" if a.date else ""),
+                f"   - **Model:** {e['model']}" + (f" ({e['effort']})" if e["effort"] else ""),
+                f"   - **Audit file:** [{a.path.name}]({audit_link})",
+                f"   - **Dismissal file:** [{d_path.name}]({dismissal_link})",
+                f"   - **Dismissal reason:** {d_entry['reason']}",
+                f"   - **Model explanation:** {e['explanation']}",
+                "",
+            ]
+        lines += ["</details>", ""]
+
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -187,11 +241,15 @@ def main():
         print(f"error: {args.upstream} is not a git repository with a HEAD", file=sys.stderr)
         return 1
     upstream = Upstream(args.upstream)
+    dismissals = load_dismissals()
     current = current_assessments(upstream)
-    issues = prioritized(current, upstream, args.min_severity)[:args.n]
-    args.output.write_text(render(issues, current, args.min_severity,
-                                  args.output.resolve().parent), encoding="utf-8")
-    print(f"Wrote {len(issues)} issue(s) to {args.output}")
+    issues, dismissed = prioritized(current, upstream, args.min_severity, dismissals)
+    issues = issues[:args.n]
+    args.output.write_text(
+        render(issues, dismissed, current, args.min_severity, args.output.resolve().parent, dismissals),
+        encoding="utf-8",
+    )
+    print(f"Wrote {len(issues)} issue(s) ({len(dismissed)} dismissed) to {args.output}")
     return 0
 
 
